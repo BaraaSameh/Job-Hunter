@@ -1,0 +1,290 @@
+{
+  "maxAgeDays": 21,
+  "email": {
+    "enabled": false,
+    "subjectPrefix": "[JobHunter]"
+  },
+  "sources": {
+    "remotive": {
+      "enabled": true
+    },
+    "arbeitnow": {
+      "enabled": true,
+      "pages": 2
+    },
+    "remoteok": {
+      "enabled": true
+    },
+    "jobicy": {
+      "enabled": true,
+      "pages": 3
+    },
+    "himalayas": {
+      "enabled": true,
+      "pages": 8
+    },
+    "weworkremotely": {
+      "enabled": true
+    },
+    "hn": {
+      "enabled": true,
+      "maxComments": 400
+    },
+    "jooble": {
+      "enabled": true,
+      "domain": "eg",
+      "resultOnPage": 50,
+      "queries": [
+        {
+          "keywords": "software developer",
+          "location": "Egypt"
+        },
+        {
+          "keywords": "backend developer",
+          "location": "Egypt"
+        },
+        {
+          "keywords": "technical support",
+          "location": "Egypt"
+        },
+        {
+          "keywords": ".NET developer",
+          "location": "Egypt"
+        }
+      ]
+    },
+    "careerjet": {
+      "enabled": true,
+      "pageSize": 50,
+      "queries": [
+        {
+          "keywords": "software developer",
+          "location": "Egypt"
+        },
+        {
+          "keywords": "backend developer",
+          "location": "Egypt"
+        },
+        {
+          "keywords": "technical support",
+          "location": "Egypt"
+        },
+        {
+          "keywords": "software engineer",
+          "location": "United Arab Emirates"
+        }
+      ]
+    }
+  },
+  "locations": {
+    "egypt": [
+      "egypt",
+      "cairo",
+      "alexandria",
+      "giza",
+      "new cairo",
+      "maadi",
+      "nasr city",
+      "6th of october",
+      "sheikh zayed",
+      "smouha"
+    ],
+    "gulf": [
+      "uae",
+      "united arab emirates",
+      "dubai",
+      "abu dhabi",
+      "sharjah",
+      "saudi",
+      "riyadh",
+      "jeddah",
+      "dammam",
+      "qatar",
+      "doha",
+      "kuwait",
+      "bahrain",
+      "manama",
+      "oman",
+      "muscat",
+      "gcc"
+    ],
+    "worldwide": [
+      "worldwide",
+      "anywhere",
+      "global",
+      "africa",
+      "emea",
+      "mena",
+      "middle east",
+      "remote"
+    ],
+    "blocked": [
+      "usa only",
+      "us only",
+      "u.s. only",
+      "us-based",
+      "us based",
+      "united states",
+      "(us)",
+      "(usa)",
+      "us canada",
+      "usa canada",
+      "canada only",
+      "(canada)",
+      "uk only",
+      "(uk)",
+      "europe only",
+      "(europe)",
+      "eu only",
+      "(eu)",
+      "americas",
+      "latam",
+      "apac",
+      "india only",
+      "(india)",
+      "philippines only",
+      "australia only",
+      "new zealand",
+      "south america",
+      "brazil only",
+      "mexico only"
+    ]
+  },
+  "noise": {
+    "excludeTitle": [
+      "sales",
+      "account executive",
+      "account manager",
+      "business development",
+      "marketing",
+      "growth",
+      "recruiter",
+      "talent acquisition",
+      "customer success",
+      "customer service",
+      "customer support",
+      "call center",
+      "call centre",
+      "support agent",
+      "nurse",
+      "doctor",
+      "driver",
+      "warehouse",
+      "accountant",
+      "bookkeeper",
+      "finance",
+      "payroll",
+      "lawyer",
+      "legal counsel",
+      "paralegal",
+      "copywriter",
+      "content writer",
+      "social media",
+      "graphic designer",
+      "video editor",
+      "product manager",
+      "project manager",
+      "scrum master",
+      "office manager",
+      "executive assistant",
+      "teacher",
+      "tutor",
+      "translator",
+      "photographer",
+      "chef",
+      "barista",
+      "cleaner",
+      "security guard"
+    ],
+    "techSignals": [
+      "developer",
+      "engineer",
+      "engineering",
+      "software",
+      "backend",
+      "back-end",
+      "back end",
+      "frontend",
+      "front-end",
+      "full stack",
+      "fullstack",
+      "full-stack",
+      ".net",
+      "dotnet",
+      "c#",
+      "csharp",
+      "asp.net",
+      "java",
+      "python",
+      "node",
+      "nodejs",
+      "php",
+      "laravel",
+      "ruby",
+      "golang",
+      "rust",
+      "kotlin",
+      "swift",
+      "sql",
+      "database",
+      "data engineer",
+      "data analyst",
+      "data scientist",
+      "analytics",
+      "devops",
+      "sre",
+      "cloud",
+      "aws",
+      "azure",
+      "gcp",
+      "kubernetes",
+      "docker",
+      "qa",
+      "quality assurance",
+      "tester",
+      "test automation",
+      "sdet",
+      "it support",
+      "technical support",
+      "help desk",
+      "helpdesk",
+      "service desk",
+      "sysadmin",
+      "system administrator",
+      "network",
+      "security",
+      "cybersecurity",
+      "infosec",
+      "automation",
+      "integration",
+      "api",
+      "erp",
+      "odoo",
+      "salesforce",
+      "servicenow",
+      "sharepoint",
+      "dynamics",
+      "power platform",
+      "machine learning",
+      "artificial intelligence",
+      "ai engineer",
+      "ml engineer",
+      "android",
+      "ios",
+      "mobile",
+      "embedded",
+      "firmware",
+      "technical",
+      "programmer",
+      "intern",
+      "internship",
+      "graduate",
+      "junior",
+      "trainee"
+    ]
+  },
+  "digest": {
+    "perSection": 30,
+    "maxTotal": 120
+  }
+}
