@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T20:30:53.653Z",
+  "generatedAt": "2026-12-07T21:55:55.406Z",
   "date": "2026-12-07",
   "stats": {
-    "collected": 1974,
+    "collected": 1975,
     "sourcesOk": 8,
     "sources": [
       {
@@ -44,7 +44,7 @@
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 183,
+        "count": 184,
         "error": null
       },
       {
@@ -62,8 +62,54 @@
     ]
   },
   "count": 244,
-  "newCount": 244,
+  "newCount": 3,
   "jobs": [
+    {
+      "id": "caf63dfe359d",
+      "title": "Join IHRB’s Board of Trustees",
+      "company": "Institute for Human Rights and Business",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/institute-for-human-rights-and-business/jobs/join-ihrb-s-board-of-trustees?utm_source=api",
+      "postedAt": "2026-12-07T20:44:13.000Z",
+      "salary": null,
+      "tags": [
+        "Trustees",
+        "Nonprofit-Trustee",
+        "Board-Member",
+        "Director"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2b4303c5d88a",
+      "title": "OIC Java Consultant",
+      "company": "ASSYSTEM",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/assystem/jobs/oic-java-consultant?utm_source=api",
+      "postedAt": "2026-12-07T20:25:18.000Z",
+      "salary": null,
+      "tags": [
+        "Java-Consultant",
+        "Integration-Consultant",
+        "Oracle-Integration-Consultant",
+        "Software-Developer"
+      ],
+      "isNew": true
+    },
     {
       "id": "61f527139b8f",
       "title": "Senior Android Developer",
@@ -80,29 +126,7 @@
       "postedAt": "2026-12-07T19:04:57.710Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "77d5f720975b",
-      "title": "Compliance Head of Business Advisory",
-      "company": "Binance",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Singapore, United Arab Emirates",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/binance/jobs/compliance-head-of-business-advisory?utm_source=api",
-      "postedAt": "2026-12-07T18:44:34.000Z",
-      "salary": null,
-      "tags": [
-        "Head-Of-Compliance",
-        "Compliance-Director",
-        "Regulatory-Compliance-Lead"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b79d38848f45",
@@ -122,7 +146,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4a737eb7fe73",
@@ -142,7 +166,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cee55afc19b4",
@@ -162,7 +186,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6549bf210134",
@@ -182,7 +206,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c00c1d060675",
@@ -202,7 +226,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dcaac3ef28c9",
@@ -223,7 +247,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "137407fb7466",
@@ -241,33 +265,7 @@
       "postedAt": "2026-12-07T18:30:15.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "ffb538276c4d",
-      "title": ".NET Optimizely CMS Developer",
-      "company": "Bluegrass Digital",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/bluegrass-digital/jobs/net-optimizely-cms-developer?utm_source=api",
-      "postedAt": "2026-12-07T16:53:15.000Z",
-      "salary": null,
-      "tags": [
-        "Development",
-        ".NET-Development",
-        "CMS-Development",
-        "Web-Development",
-        "Optimizely",
-        "Senior-.NET-CMS-Developer",
-        "Optimizely-Development"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7d849ac2316f",
@@ -285,7 +283,7 @@
       "postedAt": "2026-12-07T14:49:55.915Z",
       "salary": "135000 - 155000 USD per year",
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "071b73a2ab26",
@@ -303,7 +301,7 @@
       "postedAt": "2026-12-07T14:49:55.902Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "105272792869",
@@ -321,7 +319,7 @@
       "postedAt": "2026-12-07T13:10:03.721Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0b5be3aa7caf",
@@ -342,7 +340,7 @@
         "HyPlus Solutions",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4da07231b6d7",
@@ -363,7 +361,7 @@
         "HyPlus Solutions",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7da931c03284",
@@ -384,7 +382,7 @@
         "DE - SDDC",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "745cf9797833",
@@ -402,7 +400,7 @@
       "postedAt": "2026-12-07T06:59:50.028Z",
       "salary": "20000 EGP per month",
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "51b7b6e788fb",
@@ -422,7 +420,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f0c1a589be67",
@@ -442,7 +440,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1fe621185ee9",
@@ -462,7 +460,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1585cf6540c3",
@@ -482,7 +480,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "99eb6fee3150",
@@ -502,7 +500,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "633f823ce7c2",
@@ -522,7 +520,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f4e993c60e49",
@@ -542,7 +540,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3155dff4cfc2",
@@ -562,7 +560,7 @@
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2eb4f9aaa30",
@@ -582,7 +580,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0bacf0d11bf2",
@@ -602,7 +600,7 @@
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d069e40edf52",
@@ -622,7 +620,7 @@
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "14b1c90d5938",
@@ -642,7 +640,7 @@
       "tags": [
         "Marketing & Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30dfc95c9258",
@@ -662,7 +660,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "12372a39c768",
@@ -682,7 +680,7 @@
       "tags": [
         "HR & Recruiting"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "19f74d2b87c8",
@@ -702,7 +700,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ddd582c4dfbd",
@@ -722,7 +720,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c97a59e8a5e",
@@ -746,7 +744,7 @@
         "electrical",
         "engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "808a2f2cb47a",
@@ -764,7 +762,7 @@
       "postedAt": "2026-12-07T01:32:17.968Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a170b66ba519",
@@ -782,7 +780,7 @@
       "postedAt": "2026-12-07T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c81fdc9356d4",
@@ -800,7 +798,7 @@
       "postedAt": "2026-12-06T20:49:56.156Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bbd4d479b6ea",
@@ -820,7 +818,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ee8427b17c00",
@@ -840,7 +838,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "443ef137e8a2",
@@ -860,7 +858,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9e0c43f3f918",
@@ -880,7 +878,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "35c94619abcc",
@@ -900,7 +898,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "81c4a80710ef",
@@ -918,7 +916,7 @@
       "postedAt": "2026-12-06T16:31:42.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b37dbc4e46d4",
@@ -945,7 +943,7 @@
         "testing",
         "marketing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e74d5c7f680",
@@ -972,7 +970,7 @@
         "education",
         "full stack"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2cc176942d8e",
@@ -992,7 +990,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3e2181fd1028",
@@ -1012,7 +1010,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "94798155cde2",
@@ -1032,7 +1030,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0df0e312302e",
@@ -1052,7 +1050,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "296f2ce99571",
@@ -1070,7 +1068,7 @@
       "postedAt": "2026-12-06T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "81a12bd230b9",
@@ -1088,7 +1086,7 @@
       "postedAt": "2026-12-05T23:48:37.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fbcbcb8b66d7",
@@ -1108,7 +1106,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "13eb58b71ef1",
@@ -1128,7 +1126,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f0a80a610e3d",
@@ -1148,7 +1146,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d78273343bc1",
@@ -1168,7 +1166,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9c6548a7019a",
@@ -1188,7 +1186,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "744a08a474a5",
@@ -1208,7 +1206,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c4fc50a9682",
@@ -1229,7 +1227,7 @@
         "Software Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "590610f73f17",
@@ -1249,7 +1247,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e70c66ae9e07",
@@ -1269,7 +1267,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "98ed64b7ddb2",
@@ -1289,7 +1287,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8829de44b395",
@@ -1309,7 +1307,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f112376fe746",
@@ -1329,7 +1327,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "783bbaf7c873",
@@ -1349,7 +1347,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "106a71a75786",
@@ -1369,7 +1367,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "167ce4b9e1be",
@@ -1389,7 +1387,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3121c5d31a75",
@@ -1407,7 +1405,7 @@
       "postedAt": "2026-12-05T01:36:54.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "09d339d7dfbc",
@@ -1427,7 +1425,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "80b917fe78e4",
@@ -1447,7 +1445,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3b7582951a51",
@@ -1467,7 +1465,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8e445f94b958",
@@ -1487,7 +1485,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "35afdd3c67de",
@@ -1507,7 +1505,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9d8d654a2180",
@@ -1525,7 +1523,7 @@
       "postedAt": "2026-12-04T16:54:16.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3cc37f3cf512",
@@ -1543,7 +1541,7 @@
       "postedAt": "2026-12-04T13:29:11.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ec415ec1f3d9",
@@ -1561,7 +1559,7 @@
       "postedAt": "2026-12-04T12:14:57.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9ba637e8c336",
@@ -1579,7 +1577,7 @@
       "postedAt": "2026-12-04T10:50:03.973Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ca02e5791af6",
@@ -1597,7 +1595,7 @@
       "postedAt": "2026-12-04T09:00:28.729Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9e7c6fb10f7b",
@@ -1617,7 +1615,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4420e9ccf303",
@@ -1637,7 +1635,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7674071f0783",
@@ -1657,7 +1655,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8e6035d3340f",
@@ -1677,7 +1675,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6d57d0fdc4da",
@@ -1697,7 +1695,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d97e6bc8f6e7",
@@ -1717,7 +1715,7 @@
       "tags": [
         "programming"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0791ebb85d7f",
@@ -1744,7 +1742,7 @@
         "customer support",
         "testing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8218cc502d30",
@@ -1771,7 +1769,7 @@
         "customer support",
         "testing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4e1f68d82e0e",
@@ -1789,7 +1787,7 @@
       "postedAt": "2026-12-04T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b73e31dab3e4",
@@ -1809,7 +1807,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4e657e786337",
@@ -1827,7 +1825,7 @@
       "postedAt": "2026-12-03T20:15:27.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e4feff328928",
@@ -1847,7 +1845,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1bc372f6fc31",
@@ -1867,7 +1865,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "10f0a2e5c715",
@@ -1887,7 +1885,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c301a7508c2",
@@ -1905,7 +1903,7 @@
       "postedAt": "2026-12-03T16:50:03.510Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0b5e582e6070",
@@ -1923,7 +1921,7 @@
       "postedAt": "2026-12-03T14:57:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "86b0da426c41",
@@ -1941,7 +1939,7 @@
       "postedAt": "2026-12-03T14:26:34.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bc724c40030c",
@@ -1959,7 +1957,7 @@
       "postedAt": "2026-12-03T10:17:48.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bf9300242e92",
@@ -1977,7 +1975,7 @@
       "postedAt": "2026-12-03T08:57:10.881Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0a93435a594c",
@@ -1995,7 +1993,7 @@
       "postedAt": "2026-12-03T07:54:32.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5693d457aaa6",
@@ -2015,7 +2013,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "467b40b1a107",
@@ -2035,7 +2033,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "00e19db466d9",
@@ -2055,7 +2053,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "12f10efe1dc7",
@@ -2075,7 +2073,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "355a8ca04a0d",
@@ -2093,7 +2091,7 @@
       "postedAt": "2026-12-03T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16126d3f7e5b",
@@ -2111,7 +2109,7 @@
       "postedAt": "2026-12-02T18:56:46.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5661db98d418",
@@ -2131,7 +2129,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "139bf5956678",
@@ -2151,7 +2149,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "108fd1097edf",
@@ -2171,7 +2169,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bcc7d168ce66",
@@ -2191,7 +2189,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ca454080c680",
@@ -2209,7 +2207,7 @@
       "postedAt": "2026-12-02T17:53:03.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cedffbe23c81",
@@ -2227,7 +2225,7 @@
       "postedAt": "2026-12-02T15:50:14.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a1da1aaabf52",
@@ -2245,7 +2243,7 @@
       "postedAt": "2026-12-02T13:59:17.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7c0bd7ac15ca",
@@ -2263,7 +2261,7 @@
       "postedAt": "2026-12-02T12:44:01.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bfc202c4c505",
@@ -2281,7 +2279,7 @@
       "postedAt": "2026-12-02T07:23:13.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dd24b891aa28",
@@ -2301,7 +2299,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "da0d1534e6bd",
@@ -2321,7 +2319,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a87a08eb2ccc",
@@ -2341,7 +2339,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d9760b58b586",
@@ -2359,7 +2357,7 @@
       "postedAt": "2026-12-02T00:17:23.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "73118a48bdf1",
@@ -2377,7 +2375,7 @@
       "postedAt": "2026-12-02T00:11:40.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9444d07e8f91",
@@ -2395,7 +2393,7 @@
       "postedAt": "2026-12-01T23:09:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c93a8b911ed1",
@@ -2413,7 +2411,7 @@
       "postedAt": "2026-12-01T20:17:05.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "827a33aef05c",
@@ -2433,7 +2431,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6e5072654c5a",
@@ -2453,7 +2451,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2b1117a68d63",
@@ -2471,7 +2469,7 @@
       "postedAt": "2026-12-01T17:58:24.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6633f81f8323",
@@ -2489,7 +2487,7 @@
       "postedAt": "2026-12-01T17:54:28.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b1d6e60dc1c7",
@@ -2507,7 +2505,7 @@
       "postedAt": "2026-12-01T17:01:29.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fbe218ad785c",
@@ -2525,7 +2523,7 @@
       "postedAt": "2026-12-01T16:35:07.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30572639032b",
@@ -2543,7 +2541,7 @@
       "postedAt": "2026-12-01T16:31:18.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "32b23d47203a",
@@ -2561,7 +2559,7 @@
       "postedAt": "2026-12-01T16:25:07.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a9e2a22188bf",
@@ -2579,7 +2577,7 @@
       "postedAt": "2026-12-01T16:23:46.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "34d1554a6357",
@@ -2597,7 +2595,7 @@
       "postedAt": "2026-12-01T16:03:27.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "538a0858fec3",
@@ -2615,7 +2613,7 @@
       "postedAt": "2026-12-01T16:02:53.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9d04463c16cc",
@@ -2633,7 +2631,7 @@
       "postedAt": "2026-12-01T16:02:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3da1e51431ef",
@@ -2651,7 +2649,7 @@
       "postedAt": "2026-12-01T12:54:37.070Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e73640c1ab92",
@@ -2671,7 +2669,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8fc6f03caae1",
@@ -2689,7 +2687,7 @@
       "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c8f89704b4ed",
@@ -2707,7 +2705,7 @@
       "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1d121078e923",
@@ -2725,7 +2723,7 @@
       "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e9fd8bb43a12",
@@ -2745,7 +2743,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f1f9bf700b45",
@@ -2765,7 +2763,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bdb6d5d14f9a",
@@ -2785,7 +2783,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2cc1a32cc23",
@@ -2805,7 +2803,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a5feac05af74",
@@ -2825,7 +2823,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "263f3508e9d7",
@@ -2843,7 +2841,7 @@
       "postedAt": "2026-11-30T16:18:27.361Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "241ad66cf6da",
@@ -2861,7 +2859,7 @@
       "postedAt": "2026-11-30T16:18:27.350Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c78f24354242",
@@ -2881,7 +2879,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1330d50edcf7",
@@ -2901,7 +2899,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "32ad89e5c744",
@@ -2921,7 +2919,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5b4719a1ad5f",
@@ -2941,7 +2939,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4d0e36a2c59f",
@@ -2961,7 +2959,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c08b94a908cb",
@@ -2981,7 +2979,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "faee1fc6f1e3",
@@ -3008,7 +3006,7 @@
         "frontend",
         "fullstack"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e90cd1f2b8f",
@@ -3028,7 +3026,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9f2c5b87c1d5",
@@ -3048,7 +3046,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ad72c703e75a",
@@ -3068,7 +3066,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "58f8349fff58",
@@ -3086,7 +3084,7 @@
       "postedAt": "2026-11-29T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "094f38af302e",
@@ -3104,7 +3102,7 @@
       "postedAt": "2026-11-29T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f7241fdfa5e1",
@@ -3122,7 +3120,7 @@
       "postedAt": "2026-11-28T22:50:04.003Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2589c0a51a8",
@@ -3142,7 +3140,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a9b2091d008b",
@@ -3162,7 +3160,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "13dfb2f63029",
@@ -3182,7 +3180,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5af6ed9c7db3",
@@ -3200,7 +3198,7 @@
       "postedAt": "2026-11-28T16:49:56.050Z",
       "salary": "186000 USD per year",
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d7e0db029d1f",
@@ -3218,7 +3216,7 @@
       "postedAt": "2026-11-28T11:14:16.616Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eebd9d075a23",
@@ -3236,7 +3234,7 @@
       "postedAt": "2026-11-28T08:59:07.808Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8cedee9fce18",
@@ -3256,7 +3254,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "51baa233002b",
@@ -3276,7 +3274,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a5b469425f77",
@@ -3296,7 +3294,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e9cfd87e16ac",
@@ -3316,7 +3314,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ed94efea9739",
@@ -3336,7 +3334,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "55f82722fbcf",
@@ -3354,7 +3352,7 @@
       "postedAt": "2026-11-27T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4c89b6e7d864",
@@ -3374,7 +3372,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "48903e3fd8e4",
@@ -3394,7 +3392,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5fc26ee8db4b",
@@ -3414,7 +3412,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9f23d0a72696",
@@ -3434,7 +3432,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1a8646203e17",
@@ -3454,7 +3452,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "46a5208628a6",
@@ -3474,7 +3472,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f17ba5a872a2",
@@ -3494,7 +3492,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3981cf270cbb",
@@ -3514,7 +3512,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "31c88d335fe7",
@@ -3534,7 +3532,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c1fb2dec7186",
@@ -3554,7 +3552,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3a1269cf3319",
@@ -3574,7 +3572,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f5c9cd622897",
@@ -3594,7 +3592,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6aef2b0606b7",
@@ -3612,7 +3610,7 @@
       "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aa6fac8b3ba2",
@@ -3630,7 +3628,7 @@
       "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "34a93298aee7",
@@ -3648,7 +3646,7 @@
       "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "be936d1c45d8",
@@ -3666,7 +3664,7 @@
       "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b491481258ee",
@@ -3684,7 +3682,7 @@
       "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4d50bd1bc4f7",
@@ -3702,7 +3700,7 @@
       "postedAt": "2026-11-25T15:01:01.365Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d3e58b8bb239",
@@ -3720,7 +3718,7 @@
       "postedAt": "2026-11-25T05:20:25.013Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e55e79f668c4",
@@ -3738,7 +3736,7 @@
       "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3d875ba596bc",
@@ -3756,7 +3754,7 @@
       "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e0080c0b781c",
@@ -3774,7 +3772,7 @@
       "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "884202f516fb",
@@ -3792,7 +3790,7 @@
       "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bbaa4bd22f38",
@@ -3812,7 +3810,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "df6b7ffcd19d",
@@ -3832,7 +3830,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9850f850c261",
@@ -3852,7 +3850,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fb66b79cd167",
@@ -3872,7 +3870,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e9a16d92ba42",
@@ -3892,7 +3890,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b7ff3042cc05",
@@ -3910,25 +3908,7 @@
       "postedAt": "2026-11-24T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "0893b62909f6",
-      "title": "ETIC, Full Stack Developer (Python+React) - Senior Associate",
-      "company": "PwC IT Services Egypt LLC",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-6249269877814724329",
-      "postedAt": "2026-11-24T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "613abc6f1bc9",
@@ -3948,7 +3928,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "355596c7738d",
@@ -3968,7 +3948,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4a2bd326698b",
@@ -3988,7 +3968,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5362a37442c7",
@@ -4008,7 +3988,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "89756bf623a2",
@@ -4028,7 +4008,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "afb2bebcdd5f",
@@ -4048,7 +4028,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5caac2d95c44",
@@ -4068,7 +4048,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6298605e758a",
@@ -4088,7 +4068,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "07ce2e40f0f3",
@@ -4108,7 +4088,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7e2a3dc156dd",
@@ -4128,7 +4108,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "687c8b20ca95",
@@ -4146,7 +4126,7 @@
       "postedAt": "2026-11-23T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a80d26beda97",
@@ -4164,7 +4144,7 @@
       "postedAt": "2026-11-23T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4daf6b9eff35",
@@ -4184,7 +4164,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c130ea4f7cd",
@@ -4204,7 +4184,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f987c69e8858",
@@ -4224,7 +4204,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "01ad318db8cd",
@@ -4244,7 +4224,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6bf389ec1eb8",
@@ -4262,7 +4242,7 @@
       "postedAt": "2026-11-22T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7fa173facc0e",
@@ -4280,7 +4260,7 @@
       "postedAt": "2026-11-22T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16e2c3210728",
@@ -4300,7 +4280,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7aab4f31972c",
@@ -4320,7 +4300,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3ab899649b87",
@@ -4340,7 +4320,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9330d00a93b6",
@@ -4360,7 +4340,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "48c080a569b4",
@@ -4380,7 +4360,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "45c0bb94e1df",
@@ -4400,7 +4380,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "724df9af79ed",
@@ -4420,7 +4400,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0e366102e3cb",
@@ -4440,7 +4420,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5f583f69ea8b",
@@ -4458,7 +4438,7 @@
       "postedAt": "2026-11-20T08:37:06.566Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "735a443669ad",
@@ -4478,7 +4458,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "85f01b422a50",
@@ -4498,7 +4478,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "94b662f2446a",
@@ -4518,7 +4498,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cf32fe08908e",
@@ -4538,6 +4518,24 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
+      "isNew": false
+    },
+    {
+      "id": "83a95528ab78",
+      "title": "Mobile Developer",
+      "company": "Luscii",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-3215732315530482746",
+      "postedAt": "2026-11-20T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
       "isNew": true
     },
     {
@@ -4556,7 +4554,7 @@
       "postedAt": "2026-11-20T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "493aa83c3fe2",
@@ -4576,7 +4574,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "66c6c0386ee2",
@@ -4596,7 +4594,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c8c61fd96aff",
@@ -4616,7 +4614,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5def66d7eb44",
@@ -4636,7 +4634,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fbe30b480224",
@@ -4656,7 +4654,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "efe6217dd428",
@@ -4674,7 +4672,7 @@
       "postedAt": "2026-11-19T08:30:13.422Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aa938ba251f4",
@@ -4694,7 +4692,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "674ea49c58c1",
@@ -4714,7 +4712,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cad11eee1164",
@@ -4734,7 +4732,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "160a72a28c0d",
@@ -4754,7 +4752,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bb520a33d335",
@@ -4774,7 +4772,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "708a5a8e01c7",
@@ -4792,7 +4790,7 @@
       "postedAt": "2026-11-17T13:58:06.200Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cb016b0efb30",
@@ -4810,7 +4808,7 @@
       "postedAt": "2026-11-17T08:32:16.249Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "435cc58e9ead",
@@ -4828,7 +4826,7 @@
       "postedAt": "2026-11-17T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     }
   ]
 }
