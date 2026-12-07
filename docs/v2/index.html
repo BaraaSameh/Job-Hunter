@@ -390,8 +390,14 @@ window.JH_CONFIG = {
       if (error) throw new Error(error.message);
       const runs = await sb.from('ingest_runs').select('finished_at,collected,kept,new_count').order('id', { ascending: false }).limit(1);
       const last = (runs.data && runs.data[0]) || null;
+      let generatedAt = last ? last.finished_at : null;
+      if (!generatedAt) {
+        // The run log is a nicety; the newest last_seen_at is the honest fallback.
+        const latest = await sb.from('jobs').select('last_seen_at').order('last_seen_at', { ascending: false }).limit(1);
+        generatedAt = (latest.data && latest.data[0] && latest.data[0].last_seen_at) || null;
+      }
       return {
-        generatedAt: last ? last.finished_at : null,
+        generatedAt,
         count: data.length,
         jobs: data.map(rowToJob),
         stats: { collected: last ? last.collected : null, sources: [] },
