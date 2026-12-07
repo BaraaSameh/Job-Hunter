@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobHunter — وظايف تقنية</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #171a21;
+    --line: #262b36;
+    --text: #e8ecf3;
+    --muted: #9aa4b2;
+    --accent: #4f8cff;
+    --new: #2ecc71;
+    --star: #f5b301;
+    --egypt: #e8b04b;
+    --gulf: #6ee7b7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  header { padding: 18px 16px 8px; max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .summary { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .summary span {
+    border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px;
+    font-size: 12px; color: var(--muted);
+  }
+  .filters {
+    position: sticky; top: 0; z-index: 5;
+    background: rgba(15,17,21,.96);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+    padding: 10px 16px 12px;
+  }
+  .filters-inner { max-width: 900px; margin: 0 auto; display: grid; gap: 8px; }
+  .row { display: grid; gap: 8px; grid-template-columns: 1fr 1fr; }
+  input, select {
+    font: inherit; color: var(--text);
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 10px 12px; min-height: 42px;
+  }
+  input::placeholder { color: var(--muted); }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    border-radius: 999px; padding: 7px 12px; font-size: 13px; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  main { max-width: 900px; margin: 0 auto; padding: 12px 16px 60px; }
+  .count { color: var(--muted); font-size: 13px; margin: 6px 0 4px; }
+  section { margin-top: 22px; }
+  .sec-head {
+    display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+    border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 12px;
+  }
+  .sec-head h2 { font-size: 17px; margin: 0; }
+  .sec-head .n { font-size: 13px; color: var(--muted); }
+  .sec-head .hint { font-size: 12px; color: var(--muted); }
+  .sec-egypt h2 { color: var(--egypt); }
+  .sec-gulf h2 { color: var(--gulf); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 13px; margin-bottom: 10px;
+  }
+  .card h3 { font-size: 16px; margin: 0 0 4px; line-height: 1.35; font-weight: 650; }
+  .card h3 a { color: var(--text); text-decoration: none; }
+  .card h3 a:hover { color: var(--accent); }
+  .company { color: var(--muted); font-size: 14px; }
+  .place { font-size: 13px; margin: 6px 0 8px; color: var(--text); }
+  .place b { color: var(--muted); font-weight: 400; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+  .tag { border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; color: var(--muted); }
+  .tag.new { color: var(--new); border-color: rgba(46,204,113,.4); }
+  .tag.junior { color: #7cc4ff; border-color: rgba(79,140,255,.4); }
+  .card .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 8px; }
+  .src { color: var(--muted); font-size: 12px; }
+  .star {
+    background: transparent; border: 1px solid var(--line); border-radius: 10px;
+    padding: 6px 10px; cursor: pointer; font-size: 16px; line-height: 1; color: var(--muted);
+  }
+  .star[aria-pressed="true"] { color: var(--star); border-color: rgba(245,179,1,.5); }
+  .empty { color: var(--muted); padding: 8px 0 14px; font-size: 14px; }
+  footer { max-width: 900px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 520px) { .row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>JobHunter</h1>
+  <div class="sub" id="sub">بيحمّل...</div>
+  <div class="summary" id="summary"></div>
+</header>
+
+<div class="filters">
+  <div class="filters-inner">
+    <input id="q" type="search" placeholder="دور بالاسم أو الشركة أو الكلمة (مثال: .NET)">
+    <div class="row">
+      <select id="role">
+        <option value="">كل الأنواع</option>
+        <option value="backend">Backend</option>
+        <option value="support">دعم فني / IT</option>
+        <option value="qa">QA</option>
+        <option value="data">Data / AI</option>
+        <option value="devops">DevOps / Cloud</option>
+        <option value="fullstack">Full stack</option>
+        <option value="frontend">Frontend</option>
+        <option value="mobile">Mobile</option>
+        <option value="other-tech">تقني (عام)</option>
+      </select>
+      <select id="age">
+        <option value="">أي وقت</option>
+        <option value="1">آخر 24 ساعة</option>
+        <option value="3">آخر 3 أيام</option>
+        <option value="7">آخر أسبوع</option>
+      </select>
+    </div>
+    <div class="chips">
+      <button class="chip" id="junior" aria-pressed="false">junior / تدريب</button>
+      <button class="chip" id="fresh" aria-pressed="false">جديد بس</button>
+      <button class="chip" id="starred" aria-pressed="false">المحفوظة ★</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="count" id="count"></div>
+  <div id="sections"></div>
+</main>
+
+<footer>
+  البيانات من APIs رسمية مجانية (Remotive، Arbeitnow، Remote OK، Jobicy، Himalayas، We Work Remotely، HN).
+  النجوم محفوظة في المتصفح ده بس، مش متزامنة بين الموبايل واللاب.
+</footer>
+
+<script>
+const STAR_KEY = 'jobhunter:stars';
+const state = { jobs: [], stars: new Set(JSON.parse(localStorage.getItem(STAR_KEY) || '[]')) };
+
+// Egypt first, then the Gulf, then everything remote from outside Egypt.
+const SECTIONS = [
+  { key: 'egypt', label: 'وظايف في مصر', hint: 'مكتوب عليها مصر أو مدينة مصرية', cls: 'sec-egypt', buckets: ['egypt'] },
+  { key: 'gulf', label: 'وظايف في الخليج', hint: 'السعودية، الإمارات، قطر، الكويت، البحرين، عمان', cls: 'sec-gulf', buckets: ['gulf'] },
+  { key: 'abroad', label: 'برا مصر — ريموت عالمي', hint: 'مفتوح من أي مكان أو من غير بلد محدد', cls: '', buckets: ['worldwide', 'remote-unknown'] },
+];
+
+const $ = (id) => document.getElementById(id);
+
+function saveStars() {
+  localStorage.setItem(STAR_KEY, JSON.stringify([...state.stars]));
+}
+
+function daysAgo(iso) {
+  if (!iso) return null;
+  return Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+}
+
+function ageLabel(iso) {
+  const d = daysAgo(iso);
+  if (d === null) return 'تاريخ غير معروف';
+  if (d <= 0) return 'النهاردة';
+  if (d === 1) return 'امبارح';
+  return `من ${d} يوم`;
+}
+
+function placeLabel(job) {
+  if (job.location) return job.location;
+  if (job.bucket === 'remote-unknown') return 'مش مذكور — ريموت';
+  return 'مش مذكور';
+}
+
+function toggleChip(el) {
+  el.setAttribute('aria-pressed', el.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+  render();
+}
+
+function matches(job) {
+  const q = $('q').value.trim().toLowerCase();
+  if (q) {
+    const hay = `${job.title} ${job.company} ${job.location} ${(job.tags || []).join(' ')}`.toLowerCase();
+    if (!hay.includes(q)) return false;
+  }
+  if ($('role').value && job.role !== $('role').value) return false;
+  const age = Number($('age').value || 0);
+  if (age) {
+    const d = daysAgo(job.postedAt);
+    if (d === null || d > age) return false;
+  }
+  if ($('junior').getAttribute('aria-pressed') === 'true' && !job.junior) return false;
+  if ($('fresh').getAttribute('aria-pressed') === 'true' && !job.isNew) return false;
+  if ($('starred').getAttribute('aria-pressed') === 'true' && !state.stars.has(job.id)) return false;
+  return true;
+}
+
+function sortJobs(list) {
+  return list.sort((a, b) => String(b.postedAt || '').localeCompare(String(a.postedAt || '')));
+}
+
+function card(job) {
+  const el = document.createElement('article');
+  el.className = 'card';
+  const starred = state.stars.has(job.id);
+  el.innerHTML = `
+    <h3><a href="${job.url}" target="_blank" rel="noopener noreferrer">${escapeHtml(job.title)}</a></h3>
+    <div class="company">${escapeHtml(job.company || 'شركة غير مذكورة')}</div>
+    <div class="place"><b>المكان:</b> ${escapeHtml(placeLabel(job))}</div>
+    <div class="meta">
+      ${job.isNew ? '<span class="tag new">جديد</span>' : ''}
+      <span class="tag">${escapeHtml(job.roleLabel || job.role)}</span>
+      ${job.junior ? '<span class="tag junior">junior</span>' : ''}
+      <span class="tag">${ageLabel(job.postedAt)}</span>
+      ${job.salary ? `<span class="tag">${escapeHtml(job.salary)}</span>` : ''}
+    </div>
+    <div class="foot">
+      <span class="src">${escapeHtml(job.sourceName)}</span>
+      <button class="star" aria-pressed="${starred}" aria-label="حفظ">★</button>
+    </div>`;
+  el.querySelector('.star').addEventListener('click', (event) => {
+    if (state.stars.has(job.id)) state.stars.delete(job.id);
+    else state.stars.add(job.id);
+    saveStars();
+    event.currentTarget.setAttribute('aria-pressed', state.stars.has(job.id));
+    if ($('starred').getAttribute('aria-pressed') === 'true') render();
+  });
+  return el;
+}
+
+function escapeHtml(value = '') {
+  return String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function render() {
+  const host = $('sections');
+  const visible = state.jobs.filter(matches);
+  host.innerHTML = '';
+
+  // Header counts always reflect the whole pool, so the split is visible even
+  // when a filter hides a section.
+  const totals = SECTIONS.map((section) => state.jobs.filter((j) => section.buckets.includes(j.bucket)).length);
+  $('summary').innerHTML = SECTIONS
+    .map((section, i) => `<span>${section.label}: ${totals[i]}</span>`)
+    .join('');
+  $('count').textContent = `بعد الفلتر: ${visible.length} من ${state.jobs.length}`;
+
+  for (const section of SECTIONS) {
+    const list = sortJobs(visible.filter((j) => section.buckets.includes(j.bucket)));
+    const el = document.createElement('section');
+    if (section.cls) el.className = section.cls;
+    const head = document.createElement('div');
+    head.className = 'sec-head';
+    head.innerHTML = `<h2>${section.label}</h2><span class="n">${list.length}</span><span class="hint">${section.hint}</span>`;
+    el.appendChild(head);
+
+    if (!list.length) {
+      const empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = state.jobs.some((j) => section.buckets.includes(j.bucket))
+        ? 'مفيش نتايج بالفلتر ده في القسم ده.'
+        : 'مفيش وظايف في القسم ده في التشغيلة الحالية.';
+      el.appendChild(empty);
+    } else {
+      const frag = document.createDocumentFragment();
+      for (const job of list) frag.appendChild(card(job));
+      el.appendChild(frag);
+    }
+    host.appendChild(el);
+  }
+}
+
+async function boot() {
+  try {
+    const res = await fetch('jobs.json', { cache: 'no-store' });
+    const data = await res.json();
+    state.jobs = data.jobs || [];
+    const when = new Date(data.generatedAt).toLocaleString('ar-EG', { dateStyle: 'medium', timeStyle: 'short' });
+    $('sub').textContent = `${data.count} إعلان — ${data.newCount} جديد — آخر تحديث ${when}`;
+    render();
+  } catch (err) {
+    $('sub').textContent = 'مش قادر يقرا jobs.json';
+  }
+}
+
+for (const id of ['q', 'role', 'age']) {
+  $(id).addEventListener('input', render);
+  $(id).addEventListener('change', render);
+}
+for (const id of ['junior', 'fresh', 'starred']) {
+  $(id).addEventListener('click', (event) => toggleChip(event.currentTarget));
+}
+boot();
+</script>
+</body>
+</html>
