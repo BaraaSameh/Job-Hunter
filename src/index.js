@@ -9,6 +9,7 @@ const { keep, isFresh } = require('./filter');
 const { dedupe, splitNew, updateSeen, loadSeen } = require('./dedupe');
 const { buildMarkdown, buildText, buildJson } = require('./digest');
 const { sendDigest } = require('./deliver');
+const { pushJobs, logRun, conf } = require('./supabase');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -104,6 +105,19 @@ async function main() {
   const dropped = [...reasons.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(', ');
   console.log(`\ncollected=${collected.length} kept=${jobs.length} new=${fresh.length} dropped(${dropped || 'none'})`);
   console.log(`written: out/digest-${date}.md, out/digest-${date}.json, docs/jobs.json`);
+
+  // v2: mirror the same run into Supabase (skipped silently when no keys).
+  try {
+    const pushed = await pushJobs(jobs);
+    if (pushed.skipped) console.log(`supabase skipped: ${pushed.skipped}`);
+    else console.log(`supabase: ${pushed.pushed} jobs upserted`);
+    await logRun(stats, jobs.length, fresh.length, null);
+  } catch (err) {
+    console.error(`supabase push failed: ${err.message}`);
+    await logRun(stats, jobs.length, fresh.length, err.message);
+    // A failed push must not lose the files or the email.
+    if (process.env.JOBHUNTER_STRICT === '1') process.exitCode = 1;
+  }
 
   if (!dry && (cfg.email.enabled || args.has('--email'))) {
     const subject = `${cfg.email.subjectPrefix || '[JobHunter]'} ${date} — ${fresh.length} new, ${jobs.length} total`;
