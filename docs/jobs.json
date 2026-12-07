@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:55:55.406Z",
+  "generatedAt": "2026-12-07T21:58:52.416Z",
   "date": "2026-12-07",
   "stats": {
     "collected": 1975,
@@ -62,7 +62,7 @@
     ]
   },
   "count": 244,
-  "newCount": 3,
+  "newCount": 0,
   "jobs": [
     {
       "id": "caf63dfe359d",
@@ -85,7 +85,7 @@
         "Board-Member",
         "Director"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2b4303c5d88a",
@@ -108,7 +108,7 @@
         "Oracle-Integration-Consultant",
         "Software-Developer"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "61f527139b8f",
@@ -4536,7 +4536,7 @@
       "postedAt": "2026-11-20T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "303d4998c5da",
