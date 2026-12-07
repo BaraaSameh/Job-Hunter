@@ -38,6 +38,14 @@ async function main() {
   const cfg = readJson(path.join(ROOT, 'config.json'), null);
   if (!cfg) throw new Error('config.json is missing');
 
+  // The workflow runs hourly for the free boards, but Jooble keys are capped at
+  // 100 requests a day, so those runs happen every third hour: JOBHUNTER_JOOBLE=0
+  // switches the country feeds off for the runs in between.
+  if (process.env.JOBHUNTER_JOOBLE === '0' && cfg.sources && cfg.sources.jooble) {
+    cfg.sources.jooble.enabled = false;
+    console.log('jooble: off for this run (JOBHUNTER_JOOBLE=0)');
+  }
+
   const outDir = path.join(ROOT, 'out');
   const docsDir = path.join(ROOT, 'docs');
   const stateFile = path.join(ROOT, 'state', 'seen.json');
@@ -53,6 +61,7 @@ async function main() {
       console.log(`  ${result.label || result.name}: skipped (${result.skipped})`);
       continue;
     }
+    if (result.note) console.log(`  ${result.label || result.name}: partial (${result.note})`);
     if (result.error) {
       console.error(`  ${result.label || result.name}: ${result.error}`);
       continue;
