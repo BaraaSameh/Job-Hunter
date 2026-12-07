@@ -1,11 +1,12 @@
-# انسخ الملف ده لـ .github/workflows/hourly.yml في الريبو.
-# بيشغّل نفس سكربت التشغيل كل ساعة، وبيبعت الإيميل مرة واحدة في اليوم بس.
+# .github/workflows/hourly.yml
+# كل ساعة: المصادر العالمية المجانية (مفيش حد لطلباتها).
+# كل 3 ساعات: Jooble كمان، لأن كل مفتاح بلد مسموح له 100 طلب في اليوم.
 name: hourly-ingest
 
 on:
   schedule:
-    - cron: '0 * * * *'   # كل ساعة بالظبط (UTC)
-  workflow_dispatch:       # وتقدر تشغله بإيدك من تاب Actions
+    - cron: '0 * * * *'   # كل ساعة (UTC)
+  workflow_dispatch:       # تشغيل بإيدك بيجيب كل حاجة، بما فيها Jooble
 
 permissions:
   contents: write
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   ingest:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -28,20 +29,40 @@ jobs:
 
       - run: npm ci
 
+      - name: Does this run include the Jooble country feeds?
+        id: jooble
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=1" >> "$GITHUB_OUTPUT"
+          elif [ $((10#$(date -u +%H) % 3)) -eq 0 ]; then
+            echo "run=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=0" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Fetch, filter, push
         env:
-          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
-          CAREERJET_API_KEY: ${{ secrets.CAREERJET_API_KEY }}
+          JOBHUNTER_JOOBLE: ${{ steps.jooble.outputs.run }}
+          # مفتاح لكل بلد. اللي مش موجود، البلد بتاعه بيتخطى والباقي بيكمل.
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}   # مصر
+          JOOBLE_KEY_SA: ${{ secrets.JOOBLE_KEY_SA }}     # السعودية
+          JOOBLE_KEY_AE: ${{ secrets.JOOBLE_KEY_AE }}     # الإمارات
+          JOOBLE_KEY_QA: ${{ secrets.JOOBLE_KEY_QA }}     # قطر
+          JOOBLE_KEY_KW: ${{ secrets.JOOBLE_KEY_KW }}     # الكويت
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: node src/index.js
 
-      # الإيميل مش كل ساعة: بس الدورة اللي بتبدأ 05:00 UTC (07:00 القاهرة).
+      # الإيميل مرة واحدة في اليوم، وبنجيب فيه Jooble عشان الدايجست يبقى كامل.
       - name: Email the daily digest
         if: github.event.schedule == '0 5 * * *'
         env:
+          JOBHUNTER_JOOBLE: '1'
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
-          CAREERJET_API_KEY: ${{ secrets.CAREERJET_API_KEY }}
+          JOOBLE_KEY_SA: ${{ secrets.JOOBLE_KEY_SA }}
+          JOOBLE_KEY_AE: ${{ secrets.JOOBLE_KEY_AE }}
+          JOOBLE_KEY_QA: ${{ secrets.JOOBLE_KEY_QA }}
+          JOOBLE_KEY_KW: ${{ secrets.JOOBLE_KEY_KW }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
@@ -53,6 +74,7 @@ jobs:
         run: |
           git config user.name "jobhunter-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/jobs.json state/seen.json
+          # مفيش ملف؟ نكمّل. الدورة متبقاش حمرا عشان حاجة زي دي.
+          git add -A docs state 2>/dev/null || true
           git diff --quiet --cached || git commit -m "chore: jobs $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
