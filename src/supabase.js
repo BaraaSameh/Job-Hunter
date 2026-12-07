@@ -60,7 +60,7 @@ function row(job) {
 
 async function pushJobs(jobs) {
   const c = conf();
-  if (!c.on) return { pushed: 0, skipped: 'SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not set' };
+  if (!c.on) return { pushed: 0, skipped: 'SUPABASE_URL / SUPABASE_SECRET_KEY not set' };
 
   let pushed = 0;
   for (let i = 0; i < jobs.length; i += CHUNK) {
