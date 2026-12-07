@@ -1,0 +1,15 @@
+{
+  "name": "job-hunter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily technical job digest from free, legal job APIs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "digest": "node src/index.js",
+    "digest:dry": "node src/index.js --dry --no-state",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
