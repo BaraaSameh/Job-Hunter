@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121016">
+<title>JobHunter — فرص تقنية</title>
+<style>
+/* JobHunter v2 — Material 3 Expressive, hand-built (no framework, no web fonts). */
+:root {
+  color-scheme: dark;
+  --surface: #121016;
+  --surface-1: #1a1820;
+  --surface-2: #221f29;
+  --surface-3: #2c2836;
+  --on-surface: #e8e2ee;
+  --on-variant: #a9a2b6;
+  --outline: #3a3547;
+  --primary: #c8bfff;
+  --on-primary: #241e52;
+  --primary-container: #3d3573;
+  --on-primary-container: #e4dfff;
+  --secondary: #cdc2e6;
+  --tertiary: #7fdba8;
+  --error: #ffb4ab;
+  --gold: #f2c14e;
+  --mint: #7fdba8;
+  --sky: #8fc7ff;
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --spring: cubic-bezier(.2, 0, 0, 1);
+  --pop: cubic-bezier(.34, 1.4, .64, 1);
+  --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.22);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --surface: #fbf8ff;
+  --surface-1: #f3eefb;
+  --surface-2: #ece5f7;
+  --surface-3: #e2daf0;
+  --on-surface: #1b1b21;
+  --on-variant: #5b5668;
+  --outline: #d3cbe2;
+  --primary: #5745c9;
+  --on-primary: #ffffff;
+  --primary-container: #e6e0ff;
+  --on-primary-container: #1c1350;
+  --secondary: #5d5470;
+  --tertiary: #1f7a4d;
+  --error: #b3261e;
+  --gold: #8a6100;
+  --mint: #1f7a4d;
+  --sky: #1b5fa8;
+  --shadow: 0 1px 2px rgba(30,20,60,.10), 0 10px 28px rgba(30,20,60,.10);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; }
+body {
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  line-height: 1.55;
+  padding-bottom: 92px;
+  transition: background .3s var(--spring), color .3s var(--spring);
+}
+.wrap { max-width: 780px; margin: 0 auto; padding: 0 14px; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+a { color: inherit; }
+
+/* ── app bar ─────────────────────────────────────────── */
+.appbar {
+  position: sticky; top: 0; z-index: 30;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+}
+.appbar.scrolled { border-bottom-color: var(--outline); }
+.appbar-inner { display: flex; align-items: center; gap: 10px; height: 64px; }
+.brand { font-size: 22px; font-weight: 800; letter-spacing: -.4px; display: flex; align-items: baseline; gap: 6px; }
+.brand .tag {
+  font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+  background: var(--primary-container); color: var(--on-primary-container);
+}
+.spacer { flex: 1; }
+.icon-btn {
+  width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center;
+  color: var(--on-variant); transition: background .2s var(--spring), transform .2s var(--pop);
+}
+.icon-btn:hover { background: var(--surface-2); }
+.icon-btn:active { transform: scale(.9); }
+.account-chip {
+  display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 10px;
+  border-radius: 999px; background: var(--surface-2); font-size: 13px; font-weight: 600;
+  transition: background .2s var(--spring), border-radius .3s var(--pop);
+}
+.account-chip:active { border-radius: 14px; }
+.avatar {
+  width: 26px; height: 26px; border-radius: 999px; display: grid; place-items: center;
+  background: var(--primary); color: var(--on-primary); font-size: 13px; font-weight: 800;
+}
+
+/* ── section pills ───────────────────────────────────── */
+.sections { display: flex; gap: 8px; overflow-x: auto; padding: 6px 0 10px; scrollbar-width: none; }
+.sections::-webkit-scrollbar { display: none; }
+.section-pill {
+  flex: 0 0 auto; height: 42px; padding: 0 18px; border-radius: 999px;
+  background: var(--surface-1); color: var(--on-variant); font-size: 14px; font-weight: 600;
+  border: 1px solid var(--outline);
+  transition: background .25s var(--spring), color .25s var(--spring), transform .2s var(--pop), border-radius .3s var(--pop);
+}
+.section-pill:active { transform: scale(.96); }
+.section-pill[aria-selected="true"] {
+  background: var(--primary); color: var(--on-primary); border-color: transparent;
+  border-radius: 18px; font-weight: 700;
+}
+.section-pill .n { opacity: .7; font-size: 12px; margin-inline-start: 6px; }
+
+/* ── search + chips ──────────────────────────────────── */
+.searchbar { position: relative; margin-bottom: 10px; }
+.searchbar input {
+  width: 100%; height: 56px; border-radius: 28px; border: 1px solid var(--outline);
+  background: var(--surface-1); color: var(--on-surface);
+  padding: 0 52px 0 18px; font-size: 15px; outline: none;
+  transition: border-color .2s, background .2s, border-radius .3s var(--pop);
+}
+.searchbar input:focus { border-color: var(--primary); background: var(--surface-2); border-radius: 20px; }
+.searchbar .lens { position: absolute; inset-inline-end: 16px; top: 16px; color: var(--on-variant); pointer-events: none; }
+.chiprow { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }
+.chiprow::-webkit-scrollbar { display: none; }
+.chip {
+  flex: 0 0 auto; height: 36px; padding: 0 14px; border-radius: 12px;
+  border: 1px solid var(--outline); background: transparent; color: var(--on-variant);
+  font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;
+  transition: background .2s var(--spring), color .2s, border-radius .25s var(--pop);
+}
+.chip:active { border-radius: 999px; }
+.chip[aria-pressed="true"] {
+  background: var(--primary-container); color: var(--on-primary-container); border-color: transparent;
+}
+.chip .dot { width: 7px; height: 7px; border-radius: 999px; background: currentColor; opacity: .8; }
+
+/* ── meta strip ──────────────────────────────────────── */
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--on-variant); font-size: 12.5px; padding: 0 2px 12px; }
+.meta b { color: var(--on-surface); font-weight: 700; }
+
+/* ── cards ───────────────────────────────────────────── */
+.list { display: flex; flex-direction: column; gap: 12px; }
+.card {
+  position: relative; background: var(--surface-1); border: 1px solid var(--outline);
+  border-radius: var(--radius-lg); padding: 16px 16px 14px;
+  transition: transform .22s var(--pop), border-radius .3s var(--pop), background .2s;
+  animation: rise .32s var(--spring) both;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.card:hover { background: var(--surface-2); }
+.card:active { transform: scale(.995); }
+.card.top { border-start-start-radius: var(--radius-xl); }
+.card h3 { margin: 0 0 2px; font-size: 17px; font-weight: 700; line-height: 1.35; letter-spacing: -.2px; }
+.card .co { color: var(--on-variant); font-size: 13.5px; margin-bottom: 10px; }
+.card .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pill {
+  font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+  background: var(--surface-3); color: var(--on-variant);
+}
+.pill.loc-egypt { color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); }
+.pill.loc-gulf { color: var(--mint); background: color-mix(in srgb, var(--mint) 14%, transparent); }
+.pill.loc-worldwide { color: var(--sky); background: color-mix(in srgb, var(--sky) 14%, transparent); }
+.pill.fresh { color: var(--tertiary); background: color-mix(in srgb, var(--tertiary) 14%, transparent); }
+.card-foot { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.card-foot .when { font-size: 11.5px; color: var(--on-variant); }
+.btn {
+  height: 40px; padding: 0 16px; border-radius: 999px; font-size: 13.5px; font-weight: 700;
+  display: inline-flex; align-items: center; gap: 6px;
+  transition: transform .18s var(--pop), border-radius .3s var(--pop), background .2s;
+}
+.btn:active { transform: scale(.95); border-radius: 14px; }
+.btn.tonal { background: var(--primary-container); color: var(--on-primary-container); }
+.btn.outline { border: 1px solid var(--outline); color: var(--on-surface); }
+.btn.text { color: var(--primary); padding: 0 10px; }
+.btn.small { height: 34px; font-size: 12.5px; padding: 0 12px; }
+.star { width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; color: var(--on-variant); transition: transform .2s var(--pop), color .2s; }
+.star[aria-pressed="true"] { color: var(--gold); }
+.star:active { transform: scale(.85); }
+.status-tag { font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+
+/* ── empty / skeleton ────────────────────────────────── */
+.empty { text-align: center; padding: 56px 20px; color: var(--on-variant); }
+.empty .big { font-size: 40px; margin-bottom: 10px; opacity: .6; }
+.empty p { margin: 6px 0; font-size: 14px; }
+.skeleton { height: 128px; border-radius: var(--radius-lg); background: linear-gradient(90deg, var(--surface-1), var(--surface-3), var(--surface-1)); background-size: 200% 100%; animation: shimmer 1.2s infinite linear; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+/* ── bottom nav ──────────────────────────────────────── */
+.bottomnav {
+  position: fixed; inset-inline: 0; bottom: 0; z-index: 40;
+  background: color-mix(in srgb, var(--surface-2) 92%, transparent);
+  backdrop-filter: blur(16px);
+  border-top: 1px solid var(--outline);
+  display: flex; justify-content: center;
+}
+.bottomnav-inner { display: flex; width: 100%; max-width: 780px; }
+.navitem {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px;
+  padding: 10px 0 12px; font-size: 11px; font-weight: 600; color: var(--on-variant);
+  transition: color .2s;
+}
+.navitem .ico { font-size: 19px; line-height: 1; transition: transform .25s var(--pop); }
+.navitem[aria-current="page"] { color: var(--primary); }
+.navitem[aria-current="page"] .ico { transform: translateY(-2px) scale(1.08); }
+.navitem .badge {
+  position: absolute; transform: translate(14px, -8px); min-width: 17px; height: 17px;
+  border-radius: 999px; background: var(--primary); color: var(--on-primary);
+  font-size: 10px; font-weight: 800; display: grid; place-items: center; padding: 0 4px;
+}
+
+/* ── sheet ───────────────────────────────────────────── */
+dialog {
+  border: 0; padding: 0; background: transparent; color: var(--on-surface);
+  max-width: 100vw; max-height: 100vh; width: 100%;
+}
+dialog::backdrop { background: rgba(6,4,12,.62); backdrop-filter: blur(3px); }
+.sheet {
+  padding-bottom: calc(26px + env(safe-area-inset-bottom, 0px));
+  background: var(--surface-2); border-radius: 28px 28px 0 0; padding: 10px 18px 26px;
+  max-width: 780px; margin: 0 auto; position: fixed; inset-inline: 0; bottom: 0;
+  max-height: 88vh; overflow: auto; box-shadow: var(--shadow);
+  animation: sheetup .32s var(--spring);
+}
+@keyframes sheetup { from { transform: translateY(28px); opacity: .6; } to { transform: none; opacity: 1; } }
+.grabber { width: 42px; height: 4px; border-radius: 999px; background: var(--outline); margin: 6px auto 14px; }
+.sheet h2 { font-size: 21px; margin: 0 0 4px; line-height: 1.3; letter-spacing: -.3px; }
+.sheet .sub { color: var(--on-variant); font-size: 14px; margin-bottom: 14px; }
+.sheet .kv { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.sheet .group { margin: 18px 0 8px; font-size: 12px; font-weight: 700; color: var(--on-variant); text-transform: uppercase; letter-spacing: .4px; }
+.statusgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.statusgrid .chip { justify-content: center; height: 40px; }
+textarea {
+  width: 100%; min-height: 76px; border-radius: var(--radius-md); border: 1px solid var(--outline);
+  background: var(--surface-1); color: var(--on-surface); padding: 10px 12px; font: inherit; font-size: 14px;
+  resize: vertical; outline: none;
+}
+textarea:focus { border-color: var(--primary); }
+.sheet-actions { display: flex; gap: 10px; margin-top: 16px; }
+.sheet-actions .btn { flex: 1; justify-content: center; }
+
+/* ── applied board ───────────────────────────────────── */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.stat { background: var(--surface-1); border: 1px solid var(--outline); border-radius: var(--radius-md); padding: 12px; }
+.stat .n { font-size: 22px; font-weight: 800; letter-spacing: -.5px; }
+.stat .l { font-size: 11.5px; color: var(--on-variant); }
+.account-card { background: var(--surface-1); border: 1px solid var(--outline); border-radius: var(--radius-lg); padding: 18px; margin-bottom: 14px; }
+.account-card h3 { margin: 0 0 6px; font-size: 16px; }
+.account-card p { margin: 0 0 12px; color: var(--on-variant); font-size: 13.5px; }
+.note-box { font-size: 12.5px; color: var(--on-variant); border-inline-start: 3px solid var(--primary); padding-inline-start: 10px; margin: 12px 0; }
+@media (min-width: 720px) {
+  body { padding-bottom: 104px; }
+  .bottomnav { position: fixed; inset-inline: 0; left: 0; right: 0; bottom: 0; border-top: 1px solid var(--outline); border-radius: 0; }
+  .card h3 { font-size: 18px; }
+}
+
+</style>
+</head>
+<body>
+
+<header class="appbar" id="appbar">
+  <div class="wrap appbar-inner">
+    <div class="brand">JobHunter <span class="tag">v2</span></div>
+    <div class="spacer"></div>
+    <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع الليلي" title="تبديل الوضع">◐</button>
+    <button class="account-chip" id="accountBtn">
+      <span class="avatar" id="avatar">؟</span>
+      <span id="accountName">دخول</span>
+    </button>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="sections" id="sections" role="tablist" aria-label="الأقسام">
+    <button class="section-pill" role="tab" data-bucket="all" aria-selected="true">الكل <span class="n" data-count="all"></span></button>
+    <button class="section-pill" role="tab" data-bucket="egypt">مصر <span class="n" data-count="egypt"></span></button>
+    <button class="section-pill" role="tab" data-bucket="gulf">الخليج <span class="n" data-count="gulf"></span></button>
+    <button class="section-pill" role="tab" data-bucket="worldwide">ريموت عالمي <span class="n" data-count="worldwide"></span></button>
+  </nav>
+
+  <div class="searchbar">
+    <input id="q" type="search" placeholder="دور بالاسم أو الشركة أو الكلمة (مثال: .NET)" autocomplete="off">
+    <span class="lens">⌕</span>
+  </div>
+
+  <div class="chiprow" id="chiprow">
+    <button class="chip" data-chip="junior" aria-pressed="false"><span class="dot"></span>junior / تدريب</button>
+    <button class="chip" data-chip="fresh" aria-pressed="false">آخر 24 ساعة</button>
+    <button class="chip" data-chip="saved" aria-pressed="false">★ المحفوظة</button>
+    <button class="chip" data-chip="applied" aria-pressed="false">قدّمت فيها</button>
+    <button class="chip" id="moreFilters">فلاتر أكتر ⋯</button>
+  </div>
+
+  <div class="meta" id="meta"></div>
+
+  <main id="main" class="list" aria-live="polite"></main>
+</div>
+
+<nav class="bottomnav" aria-label="التنقل">
+  <div class="bottomnav-inner">
+    <button class="navitem" data-view="jobs" aria-current="page"><span class="ico">⌂</span>الفرص</button>
+    <button class="navitem" data-view="saved"><span class="ico">★</span>المحفوظة</button>
+    <button class="navitem" data-view="applied"><span class="ico">✓</span>قدّمت</button>
+    <button class="navitem" data-view="account"><span class="ico">☺</span>حسابي</button>
+  </div>
+</nav>
+
+<dialog id="jobSheet"><div class="sheet" id="jobSheetBody"></div></dialog>
+<dialog id="filtersSheet"><div class="sheet" id="filtersBody"></div></dialog>
+
+<script>
+// JobHunter v2 — runtime config.
+// MODE: 'local'  → prototype: reads data/jobs.json, keeps saved/applied in this browser.
+//       'supabase' → real accounts + shared data. Fill the two values below once the
+//                    Supabase project exists (Settings → API). The anon key is public
+//                    by design; row-level security is what protects people's data.
+window.JH_CONFIG = {
+  MODE: 'supabase',   // 'local' = prototype; 'supabase' = real accounts (flipped after schema + auth are verified)
+  SUPABASE_URL: 'https://gswlnhznhbpdouswmqgq.supabase.co',
+  // Publishable key (sb_publishable_...). Public by design — it is the one that
+  // ships in the browser. The secret key never goes here or anywhere in the repo.
+  SUPABASE_ANON_KEY: 'sb_publishable_CF89ZkKXiiF18RZFnpKkzg_UIrwKQTP',
+  REFRESH_MS: 60000,     // how often the page re-reads the jobs file in local mode
+};
+
+</script>
+<script>
+/* JobHunter v2 — Supabase adapter.
+   Loaded always; it only switches on when config.js says MODE:'supabase' and the
+   URL + anon key are filled. In 'local' mode this file does nothing and the page
+   keeps using the bundled data + localStorage. */
+(() => {
+  'use strict';
+  const CFG = window.JH_CONFIG || {};
+  if (CFG.MODE !== 'supabase' || !CFG.SUPABASE_URL || !CFG.SUPABASE_ANON_KEY) return;
+
+  const CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js';
+  const ready = new Promise((resolve, reject) => {
+    if (window.supabase) return resolve(window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY));
+    const s = document.createElement('script');
+    s.src = CDN;
+    s.onload = () => resolve(window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY));
+    s.onerror = () => reject(new Error('failed to load supabase-js'));
+    document.head.appendChild(s);
+  });
+
+  let current = null;
+
+  const rowToJob = (r) => ({
+    id: r.id, title: r.title, company: r.company, role: r.role, roleLabel: r.role_label,
+    junior: r.junior, bucket: r.bucket, location: r.location, remote: r.remote,
+    source: r.source, sourceName: r.source_name, url: r.url, postedAt: r.posted_at,
+    salary: r.salary, tags: r.tags || [],
+  });
+
+  const recToRow = (userId, jobId, rec) => ({
+    user_id: userId,
+    job_id: jobId,
+    saved: Boolean(rec && (rec.saved || rec.status === 'saved')),
+    status: (rec && rec.status) || 'none',
+    note: (rec && rec.note) || null,
+    applied_at: (rec && rec.appliedAt) || null,
+    updated_at: new Date().toISOString(),
+  });
+
+  // After the Google redirect comes back, re-read this person's rows and repaint.
+  ready.then((sb) => {
+    sb.auth.onAuthStateChange((event) => {
+      if ((event === 'SIGNED_IN' || event === 'INITIAL_SESSION' || event === 'TOKEN_REFRESHED') && window.JH_ON_AUTH) {
+        window.JH_ON_AUTH();
+      }
+    });
+  }).catch(() => {});
+
+  window.JH_REMOTE = {
+    async loadJobs() {
+      const sb = await ready;
+      const { data, error } = await sb
+        .from('jobs')
+        .select('id,title,company,role,role_label,junior,bucket,location,remote,source,source_name,url,posted_at,salary,tags')
+        .eq('is_active', true)
+        .order('posted_at', { ascending: false })
+        .limit(3000);
+      if (error) throw new Error(error.message);
+      const runs = await sb.from('ingest_runs').select('finished_at,collected,kept,new_count').order('id', { ascending: false }).limit(1);
+      const last = (runs.data && runs.data[0]) || null;
+      return {
+        generatedAt: last ? last.finished_at : null,
+        count: data.length,
+        jobs: data.map(rowToJob),
+        stats: { collected: last ? last.collected : null, sources: [] },
+      };
+    },
+
+    async loadRecords() {
+      const sb = await ready;
+      // getSession() waits for the OAuth redirect to be parsed; getUser() alone
+      // can race it and come back empty right after sign-in.
+      const { data: sess } = await sb.auth.getSession();
+      current = sess && sess.session ? sess.session.user : null;
+      if (!current) {
+        const { data: auth } = await sb.auth.getUser();
+        current = auth && auth.user ? auth.user : null;
+      }
+      if (!current) return {};
+      const { data, error } = await sb.from('user_jobs').select('job_id,saved,status,note,applied_at,updated_at');
+      if (error) throw new Error(error.message);
+      const out = {};
+      data.forEach((r) => {
+        out[r.job_id] = { saved: r.saved, status: r.status === 'none' ? '' : r.status, note: r.note || '', appliedAt: r.applied_at, updatedAt: r.updated_at };
+      });
+      return out;
+    },
+
+    async push(jobId, rec) {
+      const sb = await ready;
+      const { data: sess } = await sb.auth.getSession();
+      const user = (sess && sess.session && sess.session.user) || (await sb.auth.getUser()).data.user;
+      if (!user) return;
+      if (!rec) {
+        await sb.from('user_jobs').delete().eq('user_id', user.id).eq('job_id', jobId);
+        return;
+      }
+      const { error } = await sb.from('user_jobs').upsert(recToRow(user.id, jobId, rec), { onConflict: 'user_id,job_id' });
+      if (error) throw new Error(error.message);
+    },
+
+    user() {
+      if (!current) return null;
+      const meta = current.user_metadata || {};
+      return { name: meta.full_name || meta.name || current.email, email: current.email, avatar: meta.avatar_url };
+    },
+
+    async signIn() {
+      const sb = await ready;
+      await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.href.split('#')[0] } });
+    },
+
+    async signOut() {
+      const sb = await ready;
+      await sb.auth.signOut();
+      location.reload();
+    },
+
+    async watch(onNewJobs) {
+      const sb = await ready;
+      sb.channel('jobs-live')
+        .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'jobs' }, (payload) => onNewJobs(rowToJob(payload.new)))
+        .subscribe();
+    },
+  };
+})();
+
+</script>
+
+<script>
+/* JobHunter v2 — prototype. Local mode: jobs.json + this browser's localStorage.
+   Supabase mode is the same UI with Store swapped; nothing else changes. */
+(() => {
+  'use strict';
+
+  const CFG = window.JH_CONFIG || { MODE: 'local' };
+  const LS = { records: 'jh2.records', theme: 'jh2.theme', prefs: 'jh2.prefs' };
+
+  const STATUS = {
+    saved:     { label: 'محفوظة',  color: 'var(--gold)' },
+    applied:   { label: 'قدّمت',   color: 'var(--sky)' },
+    replied:   { label: 'ردّوا',   color: 'var(--secondary)' },
+    interview: { label: 'انترفيو', color: 'var(--tertiary)' },
+    offer:     { label: 'أوفر',    color: 'var(--mint)' },
+    rejected:  { label: 'رفض',     color: 'var(--error)' },
+  };
+  const BUCKET = {
+    egypt:     { label: 'مصر',        cls: 'loc-egypt' },
+    gulf:      { label: 'الخليج',     cls: 'loc-gulf' },
+    worldwide: { label: 'ريموت عالمي', cls: 'loc-worldwide' },
+    'remote-unknown': { label: 'ريموت', cls: 'loc-worldwide' },
+  };
+
+  const state = {
+    view: 'jobs',
+    bucket: 'all',
+    q: '',
+    chips: { junior: false, fresh: false, saved: false, applied: false },
+    role: 'all',
+    source: 'all',
+    age: 0,
+    sort: 'newest',
+    limit: 40,
+    data: null,
+    records: {},
+  };
+
+  const $ = (sel) => document.querySelector(sel);
+  const main = $('#main');
+  const meta = $('#meta');
+
+  // ── storage ──────────────────────────────────────────────
+  const Store = {
+    async loadJobs() {
+      // Opened straight from disk (file://) fetch is blocked, so the bundled
+      // data/jobs.js copy is used. Served over http(s) the JSON file wins,
+      // which is what keeps the page fresh in production.
+      if (window.JH_REMOTE) {
+        // An empty table (before the first ingest run) must not blank the page:
+        // fall through to the published jobs file and show what we have.
+        try {
+          const remote = await window.JH_REMOTE.loadJobs();
+          if (remote && remote.jobs && remote.jobs.length) return remote;
+        } catch (err) { console.warn('remote jobs failed', err); }
+      }
+      if (location.protocol === 'file:' && window.JH_JOBS) return window.JH_JOBS;
+      // Try the copy next to the page, then the v1 file one level up, then the
+      // bundled snapshot. Any of them keeps the page useful if Supabase is down.
+      for (const url of ['./data/jobs.json', '../jobs.json']) {
+        try {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (res.ok) return await res.json();
+        } catch { /* try the next one */ }
+      }
+      if (window.JH_JOBS) return window.JH_JOBS;
+      throw new Error('مفيش بيانات متاحة');
+    },
+    async loadRecords() {
+      if (window.JH_REMOTE) {
+        try { return await window.JH_REMOTE.loadRecords(); } catch (err) { console.warn('remote records failed', err); }
+      }
+      try { return JSON.parse(localStorage.getItem(LS.records) || '{}'); } catch { return {}; }
+    },
+    saveRecords(records) {
+      localStorage.setItem(LS.records, JSON.stringify(records));
+    },
+  };
+
+  // ── helpers ──────────────────────────────────────────────
+  const esc = (s) => String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+  function timeAgo(iso) {
+    if (!iso) return '';
+    const diff = Date.now() - new Date(iso).getTime();
+    if (!isFinite(diff) || diff < 0) return '';
+    const m = Math.round(diff / 60000);
+    if (m < 60) return m <= 1 ? 'دلوقتي' : 'من ' + m + ' دقيقة';
+    const h = Math.round(m / 60);
+    if (h < 24) return 'من ' + h + ' ساعة';
+    const d = Math.round(h / 24);
+    if (d < 30) return 'من ' + d + ' يوم';
+    return 'من ' + Math.round(d / 30) + ' شهر';
+  }
+
+  const rec = (id) => state.records[id] || null;
+  const isSaved = (id) => !!(rec(id) && (rec(id).saved || rec(id).status === 'saved'));
+  const statusOf = (id) => (rec(id) && rec(id).status) || '';
+
+  function setRecord(id, patch) {
+    const next = Object.assign({}, state.records[id] || {}, patch, { updatedAt: new Date().toISOString() });
+    if (!next.saved && !next.status) delete state.records[id];
+    else state.records[id] = next;
+    Store.saveRecords(state.records);
+    if (window.JH_REMOTE) window.JH_REMOTE.push(id, state.records[id] || null).catch((e) => console.warn('push failed', e));
+    paintCounts();
+  }
+
+  // ── filtering ────────────────────────────────────────────
+  function visibleJobs() {
+    const jobs = (state.data && state.data.jobs) || [];
+    const q = state.q.trim().toLowerCase();
+    const cutoff = state.chips.fresh ? Date.now() - 24 * 3600 * 1000 : 0;
+    const ageCut = state.age ? Date.now() - state.age * 24 * 3600 * 1000 : 0;
+
+    let out = jobs.filter((j) => {
+      if (state.bucket !== 'all' && j.bucket !== state.bucket) return false;
+      if (state.role !== 'all' && j.role !== state.role) return false;
+      if (state.source !== 'all' && j.source !== state.source) return false;
+      if (state.chips.junior && !j.junior) return false;
+      if (state.chips.saved && !isSaved(j.id)) return false;
+      if (state.chips.applied && !['applied', 'replied', 'interview', 'offer', 'rejected'].includes(statusOf(j.id))) return false;
+      const t = j.postedAt ? new Date(j.postedAt).getTime() : 0;
+      if (cutoff && t < cutoff) return false;
+      if (ageCut && t < ageCut) return false;
+      if (q) {
+        const hay = [j.title, j.company, j.location, j.roleLabel, (j.tags || []).join(' '), j.sourceName].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const byDate = (a, b) => String(b.postedAt || '').localeCompare(String(a.postedAt || ''));
+    if (state.sort === 'newest') out.sort(byDate);
+    else if (state.sort === 'oldest') out.sort((a, b) => String(a.postedAt || '').localeCompare(String(b.postedAt || '')));
+    else if (state.sort === 'company') out.sort((a, b) => String(a.company || '').localeCompare(String(b.company || '')));
+    return out;
+  }
+
+  // ── card rendering ───────────────────────────────────────
+  function card(j) {
+    const b = BUCKET[j.bucket] || { label: j.location || 'ريموت', cls: '' };
+    const st = statusOf(j.id);
+    const saved = isSaved(j.id);
+    const stMeta = STATUS[st];
+    const tags = (j.tags || []).slice(0, 3).map((t) => `<span class="pill" dir="auto">${esc(String(t).replace(/-/g, ' '))}</span>`).join('');
+    return `
+      <article class="card" data-job="${esc(j.id)}">
+        <h3 dir="auto">${esc(j.title)}</h3>
+        <div class="co" dir="auto">${esc(j.company || 'شركة مش مذكورة')}</div>
+        <div class="row">
+          <span class="pill ${b.cls}" dir="auto">${esc(j.location || b.label)}</span>
+          <span class="pill" dir="auto">${esc(j.sourceName || j.source || '')}</span>
+          ${j.junior ? '<span class="pill fresh">junior</span>' : ''}
+          ${stMeta ? `<span class="status-tag" style="color:${stMeta.color};background:color-mix(in srgb, ${stMeta.color} 15%, transparent)">${stMeta.label}</span>` : ''}
+          ${tags}
+        </div>
+        <div class="card-foot">
+          <button class="star" data-save="${esc(j.id)}" aria-pressed="${saved}" aria-label="حفظ">${saved ? '★' : '☆'}</button>
+          <span class="when">${timeAgo(j.postedAt)}</span>
+          <div class="spacer"></div>
+          <button class="btn small ${st ? 'outline' : 'tonal'}" data-open="${esc(j.id)}">${st ? 'تفاصيل' : 'قدّمت؟'}</button>
+        </div>
+      </article>`;
+  }
+
+  function skeletons(n) {
+    return Array.from({ length: n }, () => '<div class="skeleton"></div>').join('');
+  }
+
+  function emptyState(title, sub, action) {
+    return `<div class="empty"><div class="big">⌕</div><p><b>${esc(title)}</b></p><p>${esc(sub)}</p>${action || ''}</div>`;
+  }
+
+  // ── views ────────────────────────────────────────────────
+  function renderJobs() {
+    const all = (state.data && state.data.jobs) || [];
+    const list = visibleJobs();
+    const counts = { egypt: 0, gulf: 0, worldwide: 0 };
+    all.forEach((j) => { if (counts[j.bucket] != null) counts[j.bucket] += 1; });
+
+    document.querySelectorAll('.section-pill').forEach((p) => {
+      const b = p.dataset.bucket;
+      const n = p.querySelector('.n');
+      n.textContent = b === 'all' ? all.length : (counts[b] || 0);
+      p.setAttribute('aria-selected', String(b === state.bucket));
+    });
+
+    const gen = state.data && state.data.generatedAt ? new Date(state.data.generatedAt) : null;
+    const shown = Math.min(state.limit, list.length);
+    meta.innerHTML = `<span>بيعرض <b>${shown}</b> من <b>${list.length}</b> فرصة</span>`
+      + `<span>مصر <b>${counts.egypt}</b></span><span>الخليج <b>${counts.gulf}</b></span><span>ريموت <b>${counts.worldwide}</b></span>`
+      + (gen ? `<span>آخر تحديث ${gen.toLocaleString('ar-EG', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}</span>` : '');
+
+    if (!list.length) {
+      main.innerHTML = emptyState('مفيش نتايج بالفلاتر دي', 'جرّب تشيل فلتر أو تدور بكلمة أوسع.');
+      return;
+    }
+    const slice = list.slice(0, state.limit);
+    main.innerHTML = slice.map(card).join('')
+      + (list.length > slice.length
+        ? `<button class="btn outline" id="moreBtn" style="align-self:center;margin:8px 0 20px">شوف ${Math.min(40, list.length - slice.length)} كمان</button>`
+        : '');
+  }
+
+  function renderSaved() {
+    const all = (state.data && state.data.jobs) || [];
+    const list = all.filter((j) => isSaved(j.id));
+    meta.innerHTML = `<span><b>${list.length}</b> فرصة محفوظة على الجهاز ده</span>`;
+    main.innerHTML = list.length
+      ? list.map(card).join('')
+      : emptyState('مفيش محفوظات لسه', 'دوس على النجمة ☆ في أي فرصة وهتلاقيها هنا.');
+  }
+
+  function renderApplied() {
+    const all = (state.data && state.data.jobs) || [];
+    const rows = all.filter((j) => {
+      const s = statusOf(j.id);
+      return ['applied', 'replied', 'interview', 'offer', 'rejected'].includes(s);
+    });
+    const order = ['applied', 'replied', 'interview', 'offer', 'rejected'];
+    const count = (s) => rows.filter((j) => statusOf(j.id) === s).length;
+
+    meta.innerHTML = `<span><b>${rows.length}</b> فرصة قدّمت فيها</span>`;
+    const stats = `<div class="stats">${order.map((s) => `
+      <div class="stat"><div class="n" style="color:${STATUS[s].color}">${count(s)}</div><div class="l">${STATUS[s].label}</div></div>`).join('')}
+    </div>`;
+
+    if (!rows.length) {
+      main.innerHTML = stats + emptyState('لسه مفيش تقديمات متسجلة', 'افتح أي فرصة ودوس "قدّمت" وهتتابعها من هنا.');
+      return;
+    }
+    const groups = order.map((s) => {
+      const items = rows.filter((j) => statusOf(j.id) === s);
+      if (!items.length) return '';
+      return `<div class="group" style="margin:18px 2px 8px;font-size:12px;font-weight:700;color:var(--on-variant)">${STATUS[s].label} (${items.length})</div>`
+        + items.map(card).join('');
+    }).join('');
+    main.innerHTML = stats + groups;
+  }
+
+  function renderAccount() {
+    const localCount = Object.keys(state.records).length;
+    const appliedCount = Object.values(state.records).filter((r) => ['applied', 'replied', 'interview', 'offer', 'rejected'].includes(r.status)).length;
+    const me = window.JH_REMOTE && window.JH_REMOTE.user();
+    meta.innerHTML = '';
+    main.innerHTML = `
+      <div class="account-card">
+        <h3>الحساب</h3>
+        ${me
+          ? `<p style="margin:0 0 4px"><b dir="auto">${esc(me.name || '')}</b></p>
+             <p style="margin:0 0 10px" dir="auto">${esc(me.email || '')}</p>
+             <p style="margin:0"><b>${localCount}</b> فرصة عندها حالة · <b>${appliedCount}</b> تقديم</p>
+             <div class="note-box">محفوظاتك وتقديماتك على حسابك، فبتظهر على الموبايل واللاب.</div>
+             <button class="btn outline" id="signOut">تسجيل الخروج</button>`
+          : `<p>دلوقتي النسخة دي بتشتغل على الجهاز ده بس: المحفوظات والتقديمات متخزنة في المتصفح، مش على سيرفر.</p>
+             <p style="margin:0"><b>${localCount}</b> فرصة عندها حالة · <b>${appliedCount}</b> تقديم</p>
+             <div class="note-box">سجّل بجوجل ومحفوظاتك وتقديماتك هتتخزن على حسابك وتظهر على الموبايل واللاب.</div>
+             <button class="btn tonal" id="fakeSignin">الدخول بجوجل</button>`}
+      </div>
+      <div class="account-card">
+        <h3>المصادر</h3>
+        <p style="margin:0 0 8px">${((state.data && state.data.stats && state.data.stats.sources) || []).map((s) => `${esc(s.label)} <span style="color:var(--on-variant)">(${s.count})</span>`).join(' · ')}</p>
+        <div class="note-box">كل البيانات من APIs مجانية رسمية. مفيش scraping.</div>
+      </div>
+      <div class="account-card">
+        <h3>بياناتي</h3>
+        <p>تمسح المحفوظات والتقديمات من المتصفح ده بس.</p>
+        <button class="btn outline" id="resetLocal">امسح بياناتي</button>
+      </div>`;
+  }
+
+  function render() {
+    document.querySelectorAll('.navitem').forEach((n) => {
+      if (n.dataset.view === state.view) n.setAttribute('aria-current', 'page');
+      else n.removeAttribute('aria-current');
+    });
+    document.querySelectorAll('.chip[data-chip]').forEach((c) => c.setAttribute('aria-pressed', String(!!state.chips[c.dataset.chip])));
+    $('#q').value = state.q;
+
+    if (state.view === 'jobs') renderJobs();
+    else if (state.view === 'saved') renderSaved();
+    else if (state.view === 'applied') renderApplied();
+    else renderAccount();
+    paintCounts();
+  }
+
+  function paintCounts() {
+    const saved = Object.values(state.records).filter((r) => r.saved || r.status === 'saved').length;
+    const applied = Object.values(state.records).filter((r) => ['applied', 'replied', 'interview', 'offer', 'rejected'].includes(r.status)).length;
+    const set = (view, n) => {
+      const btn = document.querySelector(`.navitem[data-view="${view}"]`);
+      if (!btn) return;
+      let badge = btn.querySelector('.badge');
+      if (!n) { if (badge) badge.remove(); return; }
+      if (!badge) { badge = document.createElement('span'); badge.className = 'badge'; btn.appendChild(badge); }
+      badge.textContent = n;
+    };
+    set('saved', saved);
+    set('applied', applied);
+    const av = $('#avatar');
+    const u = window.JH_REMOTE && window.JH_REMOTE.user();
+    if (av) av.textContent = u ? (u.name || 'أ').trim().charAt(0) : '؟';
+    $('#accountName').textContent = u ? (u.name || 'حسابي') : 'ضيف';
+  }
+
+  // ── job sheet ────────────────────────────────────────────
+  const jobSheet = $('#jobSheet');
+  function openJob(id) {
+    const j = ((state.data && state.data.jobs) || []).find((x) => x.id === id);
+    if (!j) return;
+    const r = rec(id) || {};
+    const b = BUCKET[j.bucket] || { label: j.location || '', cls: '' };
+    const st = r.status || '';
+    $('#jobSheetBody').innerHTML = `
+      <div class="grabber"></div>
+      <h2 dir="auto">${esc(j.title)}</h2>
+      <div class="sub" dir="auto">${esc(j.company || 'شركة مش مذكورة')}</div>
+      <div class="kv">
+        <span class="pill ${b.cls}" dir="auto">${esc(j.location || b.label)}</span>
+        <span class="pill" dir="auto">${esc(j.sourceName || j.source || '')}</span>
+        ${j.junior ? '<span class="pill fresh">junior</span>' : ''}
+        ${j.salary ? `<span class="pill" dir="auto">${esc(j.salary)}</span>` : ''}
+        <span class="pill">${timeAgo(j.postedAt)}</span>
+      </div>
+      ${(j.tags || []).length ? `<div class="kv">${j.tags.slice(0, 8).map((t) => `<span class="pill" dir="auto">${esc(String(t).replace(/-/g, ' '))}</span>`).join('')}</div>` : ''}
+      <div class="group">حالة التقديم</div>
+      <div class="statusgrid" data-status-grid="${esc(j.id)}">
+        ${Object.entries(STATUS).map(([k, v]) => `<button class="chip" data-set="${k}" aria-pressed="${st === k}">${v.label}</button>`).join('')}
+      </div>
+      <div class="group">ملاحظات</div>
+      <textarea id="noteBox" placeholder="اسم الـ recruiter، تاريخ التقديم، أي حاجة عايز تفتكرها">${esc(r.note || '')}</textarea>
+      <div class="sheet-actions">
+        <a class="btn tonal" href="${esc(j.url)}" target="_blank" rel="noopener">افتح الإعلان ↗</a>
+        <button class="btn outline" id="closeSheet">قفل</button>
+      </div>`;
+    jobSheet.showModal();
+  }
+
+  jobSheet.addEventListener('click', (e) => {
+    if (e.target === jobSheet || e.target.id === 'closeSheet') { jobSheet.close(); return; }
+    const btn = e.target.closest('[data-set]');
+    if (btn) {
+      const id = btn.parentElement.dataset.statusGrid;
+      const s = btn.dataset.set;
+      setRecord(id, { status: s, saved: s === 'saved' ? true : (rec(id) || {}).saved || false, appliedAt: s === 'applied' ? new Date().toISOString() : (rec(id) || {}).appliedAt || null });
+      document.querySelectorAll(`[data-status-grid="${id}"] .chip`).forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.set === s)));
+      render();
+    }
+  });
+  jobSheet.addEventListener('input', (e) => {
+    if (e.target.id === 'noteBox') {
+      const id = $('#jobSheetBody').querySelector('[data-status-grid]').dataset.statusGrid;
+      setRecord(id, { note: e.target.value });
+    }
+  });
+  jobSheet.addEventListener('close', () => render());
+
+  // ── filters sheet ────────────────────────────────────────
+  const filtersSheet = $('#filtersSheet');
+  function openFilters() {
+    const roleMap = {};
+    ((state.data && state.data.jobs) || []).forEach((j) => { if (j.role) roleMap[j.role] = j.roleLabel || j.role; });
+    const roles = Object.keys(roleMap);
+    const sources = [...new Set(((state.data && state.data.jobs) || []).map((j) => j.sourceName || j.source).filter(Boolean))];
+    const chip = (key, value, label, current) => `<button class="chip" data-f="${key}" data-v="${esc(value)}" aria-pressed="${String(current === value)}">${esc(label)}</button>`;
+    $('#filtersBody').innerHTML = `
+      <div class="grabber"></div>
+      <h2>فلاتر</h2>
+      <div class="sub">بتتحفظ لوحدها، فمش هتعيدها كل مرة.</div>
+      <div class="group">نوع الشغل</div>
+      <div class="kv">${chip('role', 'all', 'الكل', state.role)}${roles.map((r) => chip('role', r, roleMap[r], state.role)).join('')}</div>
+      <div class="group">المصدر</div>
+      <div class="kv">${chip('source', 'all', 'كل المصادر', state.source)}${sources.map((s) => chip('source', s, s, state.source)).join('')}</div>
+      <div class="group">تاريخ النشر</div>
+      <div class="kv">${chip('age', 0, 'أي وقت', state.age)}${chip('age', 1, 'آخر 24 ساعة', state.age)}${chip('age', 7, 'آخر أسبوع', state.age)}${chip('age', 30, 'آخر شهر', state.age)}</div>
+      <div class="group">الترتيب</div>
+      <div class="kv">${chip('sort', 'newest', 'الأحدث', state.sort)}${chip('sort', 'oldest', 'الأقدم', state.sort)}${chip('sort', 'company', 'الشركة', state.sort)}</div>
+      <div class="sheet-actions"><button class="btn tonal" id="closeFilters">تمام</button></div>`;
+    filtersSheet.showModal();
+  }
+  filtersSheet.addEventListener('click', (e) => {
+    if (e.target === filtersSheet || e.target.id === 'closeFilters') { filtersSheet.close(); return; }
+    const btn = e.target.closest('[data-f]');
+    if (!btn) return;
+    const k = btn.dataset.f;
+    let v = btn.dataset.v;
+    if (k === 'age') v = Number(v);
+    state[k] = v;
+    state.limit = 40;
+    filtersSheet.querySelectorAll(`[data-f="${k}"]`).forEach((c) => c.setAttribute('aria-pressed', String(String(c.dataset.v) === String(v))));
+    savePrefs();
+    render();
+  });
+
+  // ── wiring ───────────────────────────────────────────────
+  function savePrefs() {
+    const { bucket, role, source, age, sort, chips } = state;
+    localStorage.setItem(LS.prefs, JSON.stringify({ bucket, role, source, age, sort, chips }));
+  }
+  function loadPrefs() {
+    try {
+      const p = JSON.parse(localStorage.getItem(LS.prefs) || '{}');
+      Object.assign(state, { bucket: p.bucket || 'all', role: p.role || 'all', source: p.source || 'all', age: p.age || 0, sort: p.sort || 'newest' });
+      if (p.chips) Object.assign(state.chips, p.chips);
+    } catch { /* ignore */ }
+  }
+
+  $('#sections').addEventListener('click', (e) => {
+    const p = e.target.closest('.section-pill');
+    if (!p) return;
+    state.bucket = p.dataset.bucket;
+    state.limit = 40;
+    savePrefs(); render();
+  });
+  $('#chiprow').addEventListener('click', (e) => {
+    const c = e.target.closest('.chip[data-chip]');
+    if (c) { state.chips[c.dataset.chip] = !state.chips[c.dataset.chip]; state.limit = 40; savePrefs(); render(); }
+  });
+  $('#moreFilters').addEventListener('click', openFilters);
+  $('#q').addEventListener('input', (e) => { state.q = e.target.value; state.limit = 40; render(); });
+  document.querySelector('.bottomnav').addEventListener('click', (e) => {
+    const n = e.target.closest('.navitem');
+    if (!n) return;
+    state.view = n.dataset.view;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    render();
+  });
+  main.addEventListener('click', (e) => {
+    const save = e.target.closest('[data-save]');
+    if (save) {
+      e.stopPropagation();
+      const id = save.dataset.save;
+      const on = !isSaved(id);
+      setRecord(id, { saved: on, status: on ? ((rec(id) || {}).status || 'saved') : (statusOf(id) === 'saved' ? '' : statusOf(id)) });
+      render();
+      return;
+    }
+    const open = e.target.closest('[data-open]');
+    if (open) { openJob(open.dataset.open); return; }
+    const cardEl = e.target.closest('.card');
+    if (cardEl) openJob(cardEl.dataset.job);
+    if (e.target.id === 'moreBtn') { state.limit += 40; renderJobs(); }
+    if (e.target.id === 'fakeSignin') {
+      if (window.JH_REMOTE) window.JH_REMOTE.signIn();
+      else alert('الدخول بجوجل هيتفتح بعد ربط Supabase — الخطوة الجاية.');
+    }
+    if (e.target.id === 'signOut' && window.JH_REMOTE) window.JH_REMOTE.signOut();
+    if (e.target.id === 'resetLocal') {
+      if (confirm('تمسح المحفوظات والتقديمات من المتصفح ده؟')) { state.records = {}; Store.saveRecords({}); render(); }
+    }
+  });
+  $('#accountBtn').addEventListener('click', () => { state.view = 'account'; render(); });
+  $('#themeBtn').addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', cur);
+    localStorage.setItem(LS.theme, cur);
+  });
+  window.addEventListener('scroll', () => {
+    $('#appbar').classList.toggle('scrolled', window.scrollY > 4);
+  }, { passive: true });
+
+  // Called by the Supabase adapter once Google sign-in finishes.
+  window.JH_ON_AUTH = async () => {
+    try {
+      state.records = await Store.loadRecords();
+      render();
+    } catch (err) { console.warn('reload after sign-in failed', err); }
+  };
+
+  // ── boot ─────────────────────────────────────────────────
+  async function boot() {
+    const theme = localStorage.getItem(LS.theme);
+    if (theme) document.documentElement.setAttribute('data-theme', theme);
+    loadPrefs();
+    state.records = await Store.loadRecords();
+    main.innerHTML = skeletons(5);
+    try {
+      state.data = await Store.loadJobs();
+    } catch (err) {
+      main.innerHTML = emptyState('مش قادر أحمّل الفرص', 'الملف data/jobs.json مش موجود جانب الصفحة. ' + err.message);
+      return;
+    }
+    render();
+    if (CFG.MODE === 'local') {
+      setInterval(async () => {
+        try { state.data = await Store.loadJobs(); render(); } catch { /* keep old */ }
+      }, CFG.REFRESH_MS || 60000);
+    }
+  }
+
+  boot();
+})();
+
+</script>
+</body>
+</html>
