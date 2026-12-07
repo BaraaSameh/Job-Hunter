@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T17:59:24.446Z",
+  "generatedAt": "2026-12-07T20:30:53.653Z",
   "date": "2026-12-07",
   "stats": {
-    "collected": 1958,
+    "collected": 1974,
     "sourcesOk": 8,
     "sources": [
       {
@@ -20,7 +20,7 @@
       {
         "name": "remoteok",
         "label": "Remote OK",
-        "count": 100,
+        "count": 99,
         "error": null
       },
       {
@@ -38,13 +38,13 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 405,
+        "count": 418,
         "error": null
       },
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 179,
+        "count": 183,
         "error": null
       },
       {
@@ -61,9 +61,188 @@
       }
     ]
   },
-  "count": 242,
-  "newCount": 242,
+  "count": 244,
+  "newCount": 244,
   "jobs": [
+    {
+      "id": "61f527139b8f",
+      "title": "Senior Android Developer",
+      "company": "Coptic Orphans",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-396748858202947599",
+      "postedAt": "2026-12-07T19:04:57.710Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "77d5f720975b",
+      "title": "Compliance Head of Business Advisory",
+      "company": "Binance",
+      "role": "other",
+      "roleLabel": "غير مصنف",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Singapore, United Arab Emirates",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/binance/jobs/compliance-head-of-business-advisory?utm_source=api",
+      "postedAt": "2026-12-07T18:44:34.000Z",
+      "salary": null,
+      "tags": [
+        "Head-Of-Compliance",
+        "Compliance-Director",
+        "Regulatory-Compliance-Lead"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b79d38848f45",
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "company": "Dropbox",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:34:21.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4a737eb7fe73",
+      "title": "Senior Engineer, Security Automation",
+      "company": "Twilio",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:33:12.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cee55afc19b4",
+      "title": "Senior Linux Engineer, Privileged Access",
+      "company": "Keeper Security",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:33:11.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6549bf210134",
+      "title": "Engineering Manager, Dedicated Integrations",
+      "company": "GitLab",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:31:57.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c00c1d060675",
+      "title": "Senior Software Engineer, Identity",
+      "company": "Upstart",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:31:38.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "dcaac3ef28c9",
+      "title": "Senior Platform Engineer (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
+      "postedAt": "2026-12-07T18:31:28.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "137407fb7466",
+      "title": "UK (Remote): https: jobs.ashbyhq.com livekit 63cec43b-4627-4494-b70d-cb7... >> Senior Infrastructure Engineer",
+      "company": "LiveKit",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "http: livekit.io | VoiceAI | webRTC | Remote",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50798628",
+      "postedAt": "2026-12-07T18:30:15.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
     {
       "id": "ffb538276c4d",
       "title": ".NET Optimizely CMS Developer",
@@ -87,60 +266,6 @@
         "Optimizely",
         "Senior-.NET-CMS-Developer",
         "Optimizely-Development"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "ad7dacda4904",
-      "title": "ServiceNow Contract Lifecycle Management CLM Consultant Banking",
-      "company": "Müller`s Solutions",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/muller-s-solutions/jobs/servicenow-contract-lifecycle-management-clm-consultant-banking?utm_source=api",
-      "postedAt": "2026-12-07T16:53:10.000Z",
-      "salary": null,
-      "tags": [
-        "ServiceNow-CLM",
-        "Contract-Lifecycle-Management",
-        "ServiceNow-Consulting",
-        "Banking-Technology-Consultant",
-        "ServiceNow-Development",
-        "ServiceNow-Consultant",
-        "ServiceNow-Implementation-Consultant",
-        "Banking-IT-Consultant"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "5b441380f2b2",
-      "title": "Cloud Operations Engineer",
-      "company": "Anywherenow",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/anywhere-now/jobs/cloud-operations-engineer?utm_source=api",
-      "postedAt": "2026-12-07T16:53:05.000Z",
-      "salary": null,
-      "tags": [
-        "Cloud-Operations",
-        "Platform-Engineering",
-        "SRE",
-        "Cloud-Infrastructure-Engineering",
-        "Azure-Operations",
-        "Cloud-Operations-Engineer",
-        "CloudOps-Engineer",
-        "Cloud-Operations-Engineering"
       ],
       "isNew": true
     },
@@ -654,29 +779,9 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-3801205651559344412",
-      "postedAt": "2026-12-06T22:00:00.000Z",
+      "postedAt": "2026-12-07T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "1801b75b226d",
-      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
-      "company": "Constructor",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
-      "postedAt": "2026-12-06T21:40:21.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
-      ],
       "isNew": true
     },
     {
@@ -950,6 +1055,24 @@
       "isNew": true
     },
     {
+      "id": "296f2ce99571",
+      "title": "Chief Engineer",
+      "company": "Careers at Marriott",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/1798114652400222022",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "81a12bd230b9",
       "title": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100 hr) W",
       "company": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100 hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https: clera-labs.com projects coding-expert-ai-trainer I'm Alex, co-founder of Clera. Happy to answer questions about the project in the thread. More on the work and experience in my reply.",
@@ -963,24 +1086,6 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50779278",
       "postedAt": "2026-12-05T23:48:37.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "296f2ce99571",
-      "title": "Chief Engineer",
-      "company": "Careers at Marriott",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/1798114652400222022",
-      "postedAt": "2026-12-05T22:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1459,6 +1564,24 @@
       "isNew": true
     },
     {
+      "id": "9ba637e8c336",
+      "title": "Genesys Cloud Developer",
+      "company": "WorkNomads",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-6325099836902160523",
+      "postedAt": "2026-12-04T10:50:03.973Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "ca02e5791af6",
       "title": "SharePoint Developer",
       "company": "Coca-Cola HBC",
@@ -1472,24 +1595,6 @@
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/2369457046641457224",
       "postedAt": "2026-12-04T09:00:28.729Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "9ba637e8c336",
-      "title": "Genesys Cloud Developer",
-      "company": "WorkNomads",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-6325099836902160523",
-      "postedAt": "2026-12-04T08:50:03.973Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1615,6 +1720,60 @@
       "isNew": true
     },
     {
+      "id": "0791ebb85d7f",
+      "title": "Technical Consultant Business Central Mid Market",
+      "company": "Ramp",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+      "postedAt": "2026-12-04T00:00:16.000Z",
+      "salary": "$151k - $231k",
+      "tags": [
+        "consulting",
+        "design",
+        "saas",
+        "embedded",
+        "sys admin",
+        "technical",
+        "customer support",
+        "testing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8218cc502d30",
+      "title": "Technical Consultant S 4HANA Enterprise",
+      "company": "Ramp",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+      "postedAt": "2026-12-04T00:00:09.000Z",
+      "salary": "$217k - $220k",
+      "tags": [
+        "consulting",
+        "design",
+        "saas",
+        "embedded",
+        "sys admin",
+        "technical",
+        "customer support",
+        "testing"
+      ],
+      "isNew": true
+    },
+    {
       "id": "4e1f68d82e0e",
       "title": "Field Service Engineer",
       "company": "Employer of Record",
@@ -1627,7 +1786,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-228446265568450964",
-      "postedAt": "2026-12-03T22:00:00.000Z",
+      "postedAt": "2026-12-04T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1731,6 +1890,24 @@
       "isNew": true
     },
     {
+      "id": "2c301a7508c2",
+      "title": ".NET Developer",
+      "company": "United States Department of Defense",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-6593006233706466997",
+      "postedAt": "2026-12-03T16:50:03.510Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "0b5e582e6070",
       "title": "Blockchain Security Engineer",
       "company": "ChainSecurity",
@@ -1744,24 +1921,6 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50746669",
       "postedAt": "2026-12-03T14:57:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "2c301a7508c2",
-      "title": ".NET Developer",
-      "company": "United States Department of Defense",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-6593006233706466997",
-      "postedAt": "2026-12-03T14:50:03.510Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1931,7 +2090,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/2303612395694104305",
-      "postedAt": "2026-12-02T22:00:00.000Z",
+      "postedAt": "2026-12-03T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -2527,7 +2686,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-142799478447208130",
-      "postedAt": "2026-11-30T22:00:00.000Z",
+      "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -2545,7 +2704,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/8895447397947526243",
-      "postedAt": "2026-11-30T22:00:00.000Z",
+      "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -2563,7 +2722,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/8337966050301345166",
-      "postedAt": "2026-11-30T22:00:00.000Z",
+      "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -2825,6 +2984,33 @@
       "isNew": true
     },
     {
+      "id": "faee1fc6f1e3",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Worldwide",
+      "remote": true,
+      "source": "remotive",
+      "sourceName": "Remotive",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "postedAt": "2026-11-29T18:56:57.000Z",
+      "salary": "$3.5k–$5k/month",
+      "tags": [
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack"
+      ],
+      "isNew": true
+    },
+    {
       "id": "1e90cd1f2b8f",
       "title": "Senior Director, Site Reliability Engineering",
       "company": "Ping Identity",
@@ -2865,33 +3051,6 @@
       "isNew": true
     },
     {
-      "id": "faee1fc6f1e3",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Worldwide",
-      "remote": true,
-      "source": "remotive",
-      "sourceName": "Remotive",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "postedAt": "2026-11-29T16:56:57.000Z",
-      "salary": "$3.5k–$5k/month",
-      "tags": [
-        "admin",
-        "api",
-        "AWS",
-        "backend",
-        "cloud",
-        "docker",
-        "frontend",
-        "fullstack"
-      ],
-      "isNew": true
-    },
-    {
       "id": "ad72c703e75a",
       "title": "Implementation Engineer",
       "company": "Keeper Security",
@@ -2924,7 +3083,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-2167977338133120378",
-      "postedAt": "2026-11-28T22:00:00.000Z",
+      "postedAt": "2026-11-29T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -2942,7 +3101,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-8926041222363764494",
-      "postedAt": "2026-11-28T22:00:00.000Z",
+      "postedAt": "2026-11-29T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -2960,7 +3119,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-6795357001349807889",
-      "postedAt": "2026-11-28T20:50:04.003Z",
+      "postedAt": "2026-11-28T22:50:04.003Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3023,6 +3182,24 @@
       "tags": [
         "Customer Support"
       ],
+      "isNew": true
+    },
+    {
+      "id": "5af6ed9c7db3",
+      "title": "Senior Software Engineer II",
+      "company": "Kit",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-6891832658780484034",
+      "postedAt": "2026-11-28T16:49:56.050Z",
+      "salary": "186000 USD per year",
+      "tags": [],
       "isNew": true
     },
     {
@@ -3174,7 +3351,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/7786048938060633715",
-      "postedAt": "2026-11-26T22:00:00.000Z",
+      "postedAt": "2026-11-27T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3432,7 +3609,25 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/5923801672079669055",
-      "postedAt": "2026-11-25T22:00:00.000Z",
+      "postedAt": "2026-11-26T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "aa6fac8b3ba2",
+      "title": "Senior Kotlin Software Engineer",
+      "company": "Capgemini",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-3267085385104820064",
+      "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3450,7 +3645,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/6616983503888212680",
-      "postedAt": "2026-11-25T22:00:00.000Z",
+      "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3468,7 +3663,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-7493271170915449561",
-      "postedAt": "2026-11-25T22:00:00.000Z",
+      "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3486,7 +3681,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-8805058311354476920",
-      "postedAt": "2026-11-25T22:00:00.000Z",
+      "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3540,7 +3735,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-7624512847693793306",
-      "postedAt": "2026-11-24T22:00:00.000Z",
+      "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3558,7 +3753,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-6116549881072014702",
-      "postedAt": "2026-11-24T22:00:00.000Z",
+      "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3576,7 +3771,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-2822632564801179378",
-      "postedAt": "2026-11-24T22:00:00.000Z",
+      "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3594,7 +3789,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-8385433559527794984",
-      "postedAt": "2026-11-24T22:00:00.000Z",
+      "postedAt": "2026-11-25T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3680,24 +3875,6 @@
       "isNew": true
     },
     {
-      "id": "bfb9324a232f",
-      "title": "Lead Java Developer / Architect",
-      "company": "gravity9",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/961974551509860462",
-      "postedAt": "2026-11-24T14:49:55.203Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "e9a16d92ba42",
       "title": "Staff Platform Security Engineer",
       "company": "Gemini",
@@ -3730,7 +3907,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-3774913908358586245",
-      "postedAt": "2026-11-23T22:00:00.000Z",
+      "postedAt": "2026-11-24T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3748,7 +3925,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-6249269877814724329",
-      "postedAt": "2026-11-23T22:00:00.000Z",
+      "postedAt": "2026-11-24T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3966,7 +4143,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-7109775025980933169",
-      "postedAt": "2026-11-22T22:00:00.000Z",
+      "postedAt": "2026-11-23T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -3984,7 +4161,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-3945904084775297825",
-      "postedAt": "2026-11-22T22:00:00.000Z",
+      "postedAt": "2026-11-23T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -4070,42 +4247,6 @@
       "isNew": true
     },
     {
-      "id": "bf366a9e0428",
-      "title": "Senior Software Engineer - Javascript",
-      "company": "Freestar",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/1152649726733960333",
-      "postedAt": "2026-11-21T22:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "6b520c39c9af",
-      "title": "Senior Backend Engineer",
-      "company": "TeamSnap",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/5116428695790961283",
-      "postedAt": "2026-11-21T22:00:00.000Z",
-      "salary": "1500 USD per year",
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "6bf389ec1eb8",
       "title": "Back End Developer",
       "company": "Software Engineering· Full-time",
@@ -4118,7 +4259,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-1241848738933325998",
-      "postedAt": "2026-11-21T22:00:00.000Z",
+      "postedAt": "2026-11-22T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -4136,7 +4277,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/7754563140909426757",
-      "postedAt": "2026-11-21T22:00:00.000Z",
+      "postedAt": "2026-11-22T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -4400,24 +4541,6 @@
       "isNew": true
     },
     {
-      "id": "294ce25b171c",
-      "title": "Platform Engineer - Internal Developer Platform (IDP)",
-      "company": "Henkel",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": true,
-      "bucket": "egypt",
-      "location": "Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-4010781397471775190",
-      "postedAt": "2026-11-20T01:20:55.733Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "303d4998c5da",
       "title": "Technical Support Engineer - Artificial Lift",
       "company": "Weatherford",
@@ -4430,7 +4553,7 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/1541756819880867214",
-      "postedAt": "2026-11-19T22:00:00.000Z",
+      "postedAt": "2026-11-20T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -4702,87 +4825,9 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-5195720482477541006",
-      "postedAt": "2026-11-16T22:00:00.000Z",
+      "postedAt": "2026-11-17T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "3e2239e62f21",
-      "title": "Food Service Account Developer",
-      "company": "",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "New Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/1999787559243192911",
-      "postedAt": "2026-11-16T19:34:25.243Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "c8886aed593f",
-      "title": "Senior DevOps Engineer",
-      "company": "EPAM Systems",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-16T18:32:34.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "ce9ace136098",
-      "title": "Senior DevOps Engineer (DHDP)",
-      "company": "EPAM Systems",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer-dhdp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-16T18:32:34.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f6ab53981343",
-      "title": "Staff DevOps Engineer",
-      "company": "Bloomreach",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/bloomreach-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-16T18:32:34.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
       "isNew": true
     }
   ]
