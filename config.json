@@ -32,29 +32,106 @@
     },
     "jooble": {
       "enabled": true,
-      "domain": "eg",
       "resultOnPage": 50,
-      "queries": [
+      "countries": [
         {
-          "keywords": "software developer",
-          "location": "Egypt"
+          "code": "eg",
+          "envKey": "JOOBLE_API_KEY",
+          "queries": [
+            {
+              "keywords": "software developer",
+              "location": "Egypt"
+            },
+            {
+              "keywords": "backend developer",
+              "location": "Egypt"
+            },
+            {
+              "keywords": "technical support",
+              "location": "Egypt"
+            },
+            {
+              "keywords": ".NET developer",
+              "location": "Egypt"
+            }
+          ]
         },
         {
-          "keywords": "backend developer",
-          "location": "Egypt"
+          "code": "sa",
+          "envKey": "JOOBLE_KEY_SA",
+          "queries": [
+            {
+              "keywords": "software developer",
+              "location": "Saudi Arabia"
+            },
+            {
+              "keywords": "backend developer",
+              "location": "Saudi Arabia"
+            },
+            {
+              "keywords": ".NET developer",
+              "location": "Saudi Arabia"
+            },
+            {
+              "keywords": "technical support",
+              "location": "Saudi Arabia"
+            }
+          ]
         },
         {
-          "keywords": "technical support",
-          "location": "Egypt"
+          "code": "ae",
+          "envKey": "JOOBLE_KEY_AE",
+          "queries": [
+            {
+              "keywords": "software developer",
+              "location": "United Arab Emirates"
+            },
+            {
+              "keywords": "backend developer",
+              "location": "United Arab Emirates"
+            },
+            {
+              "keywords": ".NET developer",
+              "location": "United Arab Emirates"
+            },
+            {
+              "keywords": "technical support",
+              "location": "United Arab Emirates"
+            }
+          ]
         },
         {
-          "keywords": ".NET developer",
-          "location": "Egypt"
+          "code": "qa",
+          "envKey": "JOOBLE_KEY_QA",
+          "queries": [
+            {
+              "keywords": "software developer",
+              "location": "Qatar"
+            },
+            {
+              "keywords": "technical support",
+              "location": "Qatar"
+            }
+          ]
+        },
+        {
+          "code": "kw",
+          "envKey": "JOOBLE_KEY_KW",
+          "queries": [
+            {
+              "keywords": "software developer",
+              "location": "Kuwait"
+            },
+            {
+              "keywords": "technical support",
+              "location": "Kuwait"
+            }
+          ]
         }
       ]
     },
     "careerjet": {
-      "enabled": true,
+      "enabled": false,
       "pageSize": 50,
       "queries": [
         {
@@ -152,7 +229,13 @@
   },
   "noise": {
     "excludeTitle": [
-      "sales",
+      "salesperson",
+      "sales manager",
+      "sales executive",
+      "sales representative",
+      "sales engineer",
+      "sales agent",
+      "sales specialist",
       "account executive",
       "account manager",
       "business development",
