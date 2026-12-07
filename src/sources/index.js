@@ -255,39 +255,59 @@ async function hn(cfg) {
 // Needs JOOBLE_API_KEY. Nothing runs without it.
 // ---------------------------------------------------------------------------
 async function jooble(cfg) {
-  const key = process.env.JOOBLE_API_KEY;
-  const domain = cfg.domain || 'eg';
   const out = [];
-  for (const query of cfg.queries || []) {
-    const res = await fetch(`https://${domain}.jooble.org/api/${key}`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'user-agent': UA },
-      body: JSON.stringify({
-        keywords: query.keywords,
-        location: query.location,
-        page: '1',
-        ResultOnPage: String(cfg.resultOnPage || 50),
-      }),
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status} from Jooble (${query.keywords}/${query.location})`);
-    const data = await res.json();
-    for (const j of data.jobs || []) {
-      out.push(makeJob({
-        source: 'jooble',
-        sourceName: 'Jooble',
-        title: j.title,
-        company: j.company,
-        location: j.location,
-        url: j.link,
-        postedAt: j.updated,
-        salary: j.salary,
-        tags: j.type ? [j.type] : [],
-        description: j.snippet,
-        remote: /remote|anywhere/i.test(j.location || ''),
-      }));
+  const skipped = [];
+  for (const country of joobleCountries(cfg)) {
+    const key = process.env[country.envKey];
+    if (!key) {
+      skipped.push(`${country.code}: missing ${country.envKey}`);
+      continue;
+    }
+    const host = country.domain || `${country.code}.jooble.org`;
+    for (const query of country.queries || []) {
+      try {
+        const res = await fetch(`https://${host}/api/${key}`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', 'user-agent': UA },
+          body: JSON.stringify({
+            keywords: query.keywords,
+            location: query.location,
+            page: '1',
+            ResultOnPage: String(cfg.resultOnPage || 50),
+          }),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        for (const j of data.jobs || []) {
+          out.push(makeJob({
+            source: 'jooble',
+            sourceName: 'Jooble',
+            title: j.title,
+            company: j.company,
+            location: j.location,
+            url: j.link,
+            postedAt: j.updated,
+            salary: j.salary,
+            tags: j.type ? [j.type] : [],
+            description: j.snippet,
+            remote: /remote|anywhere/i.test(j.location || ''),
+          }));
+        }
+      } catch (err) {
+        // One country (or one query) failing must not cost us the others.
+        console.error(`  jooble ${country.code} (${query.keywords}/${query.location}): ${err.message}`);
+      }
     }
   }
+  out.skipped = skipped;
   return out;
+}
+
+// Each Jooble country domain needs its own key, so the config can list several.
+// A config that still names a single domain keeps working unchanged.
+function joobleCountries(cfg) {
+  if (Array.isArray(cfg.countries) && cfg.countries.length) return cfg.countries;
+  return [{ code: cfg.domain || 'eg', envKey: 'JOOBLE_API_KEY', queries: cfg.queries || [] }];
 }
 
 // ---------------------------------------------------------------------------
@@ -342,7 +362,7 @@ const SOURCES = {
   himalayas: { label: 'Himalayas', run: himalayas },
   weworkremotely: { label: 'We Work Remotely', run: weworkremotely },
   hn: { label: 'HN Who is hiring', run: hn },
-  jooble: { label: 'Jooble', needsEnv: ['JOOBLE_API_KEY'], run: jooble },
+  jooble: { label: 'Jooble', run: jooble },
   careerjet: { label: 'Careerjet', needsEnv: ['CAREERJET_API_KEY'], run: careerjet },
 };
 
@@ -356,7 +376,19 @@ async function runSources(cfg) {
     const started = Date.now();
     try {
       const jobs = await source.run(options || {});
-      return { name, label: source.label, count: jobs.length, ms: Date.now() - started, jobs };
+      const list = Array.isArray(jobs) ? jobs : [];
+      const skippedCountries = jobs && jobs.skipped && jobs.skipped.length ? jobs.skipped : null;
+      if (skippedCountries && !list.length) {
+        return { name, label: source.label, count: 0, skipped: skippedCountries.join('; '), jobs: [] };
+      }
+      return {
+        name,
+        label: source.label,
+        count: list.length,
+        ms: Date.now() - started,
+        jobs: list,
+        note: skippedCountries ? skippedCountries.join('; ') : null,
+      };
     } catch (err) {
       return { name, label: source.label, count: 0, error: err.message };
     }
@@ -364,4 +396,4 @@ async function runSources(cfg) {
   return results;
 }
 
-module.exports = { runSources, SOURCES, parseRss };
+module.exports = { runSources, SOURCES, parseRss, joobleCountries };
