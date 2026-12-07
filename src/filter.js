@@ -5,20 +5,34 @@ function isNoise(job, cfg) {
   return cfg.noise.excludeTitle.some((word) => title.includes(word));
 }
 
+// A plain substring test is wrong here: "rust" sits inside "trustees", "ai"
+// inside "said", "api" inside "capital". Every tech signal is matched on word
+// boundaries instead, so a board-of-trustees ad stops passing as a Rust job.
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const signalRes = new WeakMap();
+function signalPatterns(cfg) {
+  let list = signalRes.get(cfg);
+  if (!list) {
+    list = cfg.noise.techSignals.map((w) => new RegExp(`(^|[^a-z0-9])${escapeRe(w)}([^a-z0-9]|$)`));
+    signalRes.set(cfg, list);
+  }
+  return list;
+}
+
 function techScore(job, cfg) {
   const title = job.title.toLowerCase();
   const body = job.description.toLowerCase();
   let score = 0;
-  for (const word of cfg.noise.techSignals) {
-    if (title.includes(word)) score += 3;
-    else if (body.includes(word)) score += 1;
+  for (const re of signalPatterns(cfg)) {
+    if (re.test(title)) score += 3;
+    else if (re.test(body)) score += 1;
   }
   return score;
 }
 
 function titleHasTech(job, cfg) {
   const title = job.title.toLowerCase();
-  return cfg.noise.techSignals.some((word) => title.includes(word));
+  return signalPatterns(cfg).some((re) => re.test(title));
 }
 
 // Wide on purpose: one tech word in the title keeps the job. Egypt/Gulf ads are
