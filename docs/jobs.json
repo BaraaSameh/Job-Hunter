@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T07:24:15.846Z",
+  "generatedAt": "2026-12-08T19:58:21.190Z",
   "date": "2026-12-08",
   "stats": {
-    "collected": 1780,
+    "collected": 1802,
     "sourcesOk": 7,
     "sources": [
       {
         "name": "remotive",
         "label": "Remotive",
-        "count": 14,
+        "count": 15,
         "error": null
       },
       {
@@ -38,20 +38,224 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 417,
+        "count": 433,
         "error": null
       },
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 189,
+        "count": 194,
         "error": null
       }
     ]
   },
-  "count": 193,
-  "newCount": 21,
+  "count": 190,
+  "newCount": 11,
   "jobs": [
+    {
+      "id": "d60ad9cd292d",
+      "title": "Staff Site Reliability Engineer",
+      "company": "Okta",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-08T18:34:33.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c6ebb74387cc",
+      "title": "Senior Developer Support Engineer, Object Storage",
+      "company": "Dropbox",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-08T18:34:10.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1090fff77286",
+      "title": "Manager, Software Engineering (Code Standards)",
+      "company": "Affirm",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-08T18:33:59.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1e775406e3f0",
+      "title": "Senior Program Engineer, IT Services & Cloud Operations",
+      "company": "Keeper Security",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-08T18:32:16.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c3538b4cb10a",
+      "title": "Monocle Software Engineer",
+      "company": "Monocle Solutions",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/monocle-solutions/jobs/monocle-software-engineer?utm_source=api",
+      "postedAt": "2026-12-08T17:05:41.000Z",
+      "salary": null,
+      "tags": [
+        "Software-Engineer",
+        "Software-Developer",
+        "Backend-Engineer",
+        "Full-Stack-Developer",
+        "Software-Consultant",
+        "Developer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5d5cc870fbbc",
+      "title": "Serendy | Two roles: Senior Mobile Engineer (React Native Expo) + Senior Backend Engineer",
+      "company": "Serendy",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "REMOTE",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50807781",
+      "postedAt": "2026-12-08T13:12:30.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "710f372fb996",
+      "title": "Head of Security",
+      "company": "Rillet",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-head-of-security-173751",
+      "postedAt": "2026-12-08T12:40:21.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b28e88625ffc",
+      "title": "Node.js Engineer (blockchain experience)",
+      "company": "Ideasoft",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-nodejs-engineer-blockchain-experience-383696",
+      "postedAt": "2026-12-08T12:40:18.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "84d3d8c670c4",
+      "title": "Frontend Engineer",
+      "company": "Ideasoft",
+      "role": "frontend",
+      "roleLabel": "Frontend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-frontend-engineer-310503",
+      "postedAt": "2026-12-08T12:40:18.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8b9fc2c94fec",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-365308",
+      "postedAt": "2026-12-08T09:31:16.000Z",
+      "salary": null,
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "isNew": true
+    },
     {
       "id": "51ddcb1b3a34",
       "title": "Strategic Solutions Engineer, East",
@@ -70,7 +274,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bc128d86ccd6",
@@ -90,94 +294,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
-    },
-    {
-      "id": "7bee2446bd42",
-      "title": "Senior Software Engineer – Networking (C/C++, DPDK/VPP)",
-      "company": "Emumba",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/emumba/jobs/senior-software-engineer-networking-c-c-dpdk-vpp?utm_source=api",
-      "postedAt": "2026-12-08T05:12:29.000Z",
-      "salary": null,
-      "tags": [
-        "Software-Engineer",
-        "Network-Software-Engineer",
-        "Systems-Software-Engineer",
-        "Infrastructure-Software-Engineer",
-        "C-C++-Developer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "7f2dedfef47d",
-      "title": "Cloud Pak Integration Developer",
-      "company": "Valleysoft",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/valleysoft/jobs/cloud-pak-integration-developer?utm_source=api",
-      "postedAt": "2026-12-08T03:58:33.000Z",
-      "salary": null,
-      "tags": [
-        "Integration-Developer",
-        "Cloud-Integration-Developer",
-        "Enterprise-Integration-Developer",
-        "Software-Developer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "2b243a100915",
-      "title": "Infrastructure Security Engineer - Canada",
-      "company": "Nexgencloud",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Australia - Remote, Quebec, QC, Canada",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-canada-169219",
-      "postedAt": "2026-12-08T03:55:22.000Z",
-      "salary": null,
-      "tags": [
-        "Infrastructure"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "2414ffbe1189",
-      "title": "Infrastructure Security Engineer - Australia",
-      "company": "Nexgencloud",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Australia - Remote, Quebec, QC, Canada",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-australia-155871",
-      "postedAt": "2026-12-08T03:55:22.000Z",
-      "salary": null,
-      "tags": [
-        "Infrastructure"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "892e36234d8c",
@@ -197,7 +314,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "09b8e64f3d39",
@@ -217,7 +334,7 @@
       "tags": [
         "Web, UI & UX Design"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6480f64148e1",
@@ -237,7 +354,7 @@
       "tags": [
         "Web, UI & UX Design"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1475872ad19a",
@@ -257,7 +374,7 @@
       "tags": [
         "Web, UI & UX Design"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7e71e4e2c436",
@@ -277,7 +394,7 @@
       "tags": [
         "Web, UI & UX Design"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e49afc2d8571",
@@ -297,7 +414,7 @@
       "tags": [
         "Product & Operations"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4da90387d97c",
@@ -317,7 +434,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "de4bcdb82513",
@@ -337,7 +454,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f77b292e4831",
@@ -357,7 +474,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "81b6fb47a49e",
@@ -377,7 +494,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4c25914a56ba",
@@ -397,7 +514,7 @@
       "tags": [
         "Business Development"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "23c714bc33fb",
@@ -417,7 +534,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cc2ab8283ed3",
@@ -437,7 +554,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "efbf52f0ee23",
@@ -458,7 +575,7 @@
         "UT Inspection Business",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0914edc5da2a",
@@ -476,7 +593,7 @@
       "postedAt": "2026-12-07T23:03:01.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b79d38848f45",
@@ -579,27 +696,6 @@
       "isNew": false
     },
     {
-      "id": "dcaac3ef28c9",
-      "title": "Senior Platform Engineer (m/w/d)",
-      "company": "Recare Deutschland GmbH",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
-      "postedAt": "2026-12-07T18:31:28.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
       "id": "137407fb7466",
       "title": "UK (Remote): https: jobs.ashbyhq.com livekit 63cec43b-4627-4494-b70d-cb7... >> Senior Infrastructure Engineer",
       "company": "LiveKit",
@@ -615,69 +711,6 @@
       "postedAt": "2026-12-07T18:30:15.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "0b5be3aa7caf",
-      "title": "Senior Fullstack Entwickler (m/w/d)",
-      "company": "HyPlus Technology GmbH",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-fullstack-entwickler-ratingen-185510",
-      "postedAt": "2026-12-07T12:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "HyPlus Solutions",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4da07231b6d7",
-      "title": "(Senior) DevOps Engineer (m/w/d)",
-      "company": "HyPlus Technology GmbH",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-devops-engineer-ratingen-443137",
-      "postedAt": "2026-12-07T12:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "HyPlus Solutions",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "7da931c03284",
-      "title": "Cloud Consultant-Architect",
-      "company": "ITQ",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/itq/remote-cloud-consultant-architect-dusseldorf-11901",
-      "postedAt": "2026-12-07T12:31:39.000Z",
-      "salary": null,
-      "tags": [
-        "DE - SDDC",
-        "Remote"
-      ],
       "isNew": false
     },
     {
@@ -801,48 +834,31 @@
       "isNew": false
     },
     {
-      "id": "f4e993c60e49",
-      "title": "Senior Juju Software Engineer (Go)",
-      "company": "Canonical",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "64def60591b9",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
       "junior": false,
       "bucket": "worldwide",
-      "location": "EMEA",
+      "location": "Worldwide",
       "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
-      "postedAt": "2026-12-07T04:05:55.000Z",
+      "source": "remotive",
+      "sourceName": "Remotive",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "postedAt": "2026-12-07T01:10:52.000Z",
       "salary": null,
       "tags": [
-        "Software Engineering"
+        "azure",
+        "cisco",
+        "security",
+        "video",
+        "documentation",
+        "hardware",
+        "helpdesk",
+        "onboarding"
       ],
-      "isNew": false
-    },
-    {
-      "id": "2c97a59e8a5e",
-      "title": "EV Field Service Engineer (North of France)",
-      "company": "Sungrow Europe - Welcome traveler!",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "France - remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/sungrow-europe-welcome-traveler/remote-ev-field-service-engineer-north-of-france-114023",
-      "postedAt": "2026-12-07T03:12:53.000Z",
-      "salary": null,
-      "tags": [
-        "EV Charging",
-        "stations",
-        "charging",
-        "electrical",
-        "engineering"
-      ],
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "bbd4d479b6ea",
@@ -1171,27 +1187,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2c4fc50a9682",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
-      "postedAt": "2026-12-05T06:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering",
-        "Remote"
       ],
       "isNew": false
     },
@@ -1624,26 +1619,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d97e6bc8f6e7",
-      "title": "Staff Engineer, Mobile",
-      "company": "Healthie",
-      "role": "mobile",
-      "roleLabel": "Mobile",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Worldwide",
-      "remote": true,
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-      "postedAt": "2026-12-04T05:40:10.000Z",
-      "salary": null,
-      "tags": [
-        "programming"
       ],
       "isNew": false
     },
@@ -2289,24 +2264,6 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50718427",
       "postedAt": "2026-12-01T17:54:28.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "b1d6e60dc1c7",
-      "title": "Founding Engineer",
-      "company": "Brokurz",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Port Orange, FL | Florida preferred, open to US remote | Full-time",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50717528",
-      "postedAt": "2026-12-01T17:01:29.000Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -3861,26 +3818,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "bb520a33d335",
-      "title": "Senior Software Engineer",
-      "company": "Prospex CRM",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-11-17T16:21:58.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
       ],
       "isNew": false
     }
