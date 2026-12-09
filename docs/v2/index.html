@@ -254,6 +254,59 @@ textarea:focus { border-color: var(--primary); }
 .account-card h3 { margin: 0 0 6px; font-size: 16px; }
 .account-card p { margin: 0 0 12px; color: var(--on-variant); font-size: 13.5px; }
 .note-box { font-size: 12.5px; color: var(--on-variant); border-inline-start: 3px solid var(--primary); padding-inline-start: 10px; margin: 12px 0; }
+
+/* ── CV view ─────────────────────────────────────────── */
+.cv-grid { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; }
+.ring {
+  width: 96px; height: 96px; border-radius: 999px; display: grid; place-items: center; position: relative;
+  background: conic-gradient(var(--ringc) calc(var(--v) * 1%), var(--surface-3) 0);
+}
+.ring::after { content: ''; position: absolute; inset: 9px; border-radius: 999px; background: var(--surface-1); }
+.ring .val { position: relative; z-index: 1; text-align: center; line-height: 1.05; }
+.ring b { font-size: 25px; font-weight: 800; letter-spacing: -.6px; }
+.ring small { display: block; font-size: 10px; font-weight: 700; color: var(--on-variant); }
+.partrow { display: flex; align-items: center; gap: 10px; margin: 7px 0; font-size: 12.5px; }
+.partrow .lab { width: 106px; flex: 0 0 auto; color: var(--on-variant); }
+.bar { flex: 1; height: 8px; border-radius: 999px; background: var(--surface-3); overflow: hidden; }
+.bar > i { display: block; height: 100%; border-radius: 999px; background: var(--primary); transition: width .5s var(--spring); }
+.partrow .num { width: 40px; text-align: end; font-size: 11.5px; color: var(--on-variant); font-variant-numeric: tabular-nums; }
+.finding { display: flex; gap: 8px; font-size: 13px; line-height: 1.5; margin: 8px 0; }
+.finding .dot { width: 8px; height: 8px; border-radius: 999px; flex: 0 0 auto; margin-top: 7px; }
+.finding.bad .dot { background: var(--error); }
+.finding.warn .dot { background: var(--gold); }
+.finding.good .dot { background: var(--mint); }
+.skillchip { display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; margin: 4px 4px 0 0; }
+.skillchip.hit { background: color-mix(in srgb, var(--mint) 16%, transparent); color: var(--mint); }
+.skillchip.miss { background: color-mix(in srgb, var(--error) 14%, transparent); color: var(--error); }
+.match-pill { font-size: 11.5px; font-weight: 800; padding: 4px 9px; border-radius: 999px; background: var(--surface-3); color: var(--on-variant); white-space: nowrap; }
+.match-pill.hi { color: var(--mint); background: color-mix(in srgb, var(--mint) 15%, transparent); }
+.match-pill.mid { color: var(--gold); background: color-mix(in srgb, var(--gold) 15%, transparent); }
+.cv-row {
+  display: flex; align-items: center; gap: 10px; width: 100%; text-align: start;
+  background: var(--surface-2); border: 1px solid var(--outline); border-radius: var(--radius-md);
+  padding: 11px 13px; margin-bottom: 8px; transition: background .2s var(--spring), transform .18s var(--pop);
+}
+.cv-row:active { transform: scale(.99); }
+.cv-row .grow { flex: 1; min-width: 0; }
+.cv-row b { font-size: 14px; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.cv-row .co { font-size: 12px; color: var(--on-variant); }
+.drop { border: 1.5px dashed var(--outline); border-radius: var(--radius-lg); padding: 22px 16px; text-align: center; color: var(--on-variant); font-size: 13px; margin-top: 12px; }
+.drop b { display: block; color: var(--on-surface); font-size: 14.5px; margin-bottom: 4px; }
+.ai-input {
+  width: 100%; height: 46px; border-radius: var(--radius-md); border: 1px solid var(--outline);
+  background: var(--surface-1); color: var(--on-surface); padding: 0 12px; font: inherit; font-size: 13.5px; outline: none;
+}
+.ai-input:focus { border-color: var(--primary); }
+select.ai-input { appearance: none; }
+.out-box {
+  direction: ltr; text-align: left;
+  white-space: pre-wrap; word-break: break-word; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12.5px; line-height: 1.55; max-height: 38vh; overflow: auto;
+  background: var(--surface-1); border: 1px solid var(--outline); border-radius: var(--radius-md); padding: 12px;
+}
+.spin { display: inline-block; width: 13px; height: 13px; border: 2px solid currentColor; border-top-color: transparent; border-radius: 999px; animation: sp .7s linear infinite; vertical-align: -2px; }
+@keyframes sp { to { transform: rotate(360deg); } }
+
 @media (min-width: 720px) {
   body { padding-bottom: 104px; }
   .bottomnav { position: fixed; inset-inline: 0; left: 0; right: 0; bottom: 0; border-top: 1px solid var(--outline); border-radius: 0; }
@@ -292,6 +345,7 @@ textarea:focus { border-color: var(--primary); }
   <div class="chiprow" id="chiprow">
     <button class="chip" data-chip="junior" aria-pressed="false"><span class="dot"></span>junior / تدريب</button>
     <button class="chip" data-chip="fresh" aria-pressed="false">آخر 24 ساعة</button>
+    <button class="chip" data-chip="fit" aria-pressed="false"><span class="dot"></span>الأنسب ليا</button>
     <button class="chip" data-chip="saved" aria-pressed="false">★ المحفوظة</button>
     <button class="chip" data-chip="applied" aria-pressed="false">قدّمت فيها</button>
     <button class="chip" id="moreFilters">فلاتر أكتر ⋯</button>
@@ -307,12 +361,14 @@ textarea:focus { border-color: var(--primary); }
     <button class="navitem" data-view="jobs" aria-current="page"><span class="ico">⌂</span>الفرص</button>
     <button class="navitem" data-view="saved"><span class="ico">★</span>المحفوظة</button>
     <button class="navitem" data-view="applied"><span class="ico">✓</span>قدّمت</button>
+    <button class="navitem" data-view="cv"><span class="ico">▤</span>سي في</button>
     <button class="navitem" data-view="account"><span class="ico">☺</span>حسابي</button>
   </div>
 </nav>
 
 <dialog id="jobSheet"><div class="sheet" id="jobSheetBody"></div></dialog>
 <dialog id="filtersSheet"><div class="sheet" id="filtersBody"></div></dialog>
+<dialog id="rwSheet"><div class="sheet" id="rwBody"></div></dialog>
 
 <script>
 // JobHunter v2 — runtime config.
@@ -465,6 +521,7 @@ window.JH_CONFIG = {
 
 </script>
 
+<script src="cv-engine.js"></script>
 <script>
 /* JobHunter v2 — prototype. Local mode: jobs.json + this browser's localStorage.
    Supabase mode is the same UI with Store swapped; nothing else changes. */
@@ -472,7 +529,7 @@ window.JH_CONFIG = {
   'use strict';
 
   const CFG = window.JH_CONFIG || { MODE: 'local' };
-  const LS = { records: 'jh2.records', theme: 'jh2.theme', prefs: 'jh2.prefs' };
+  const LS = { records: 'jh2.records', theme: 'jh2.theme', prefs: 'jh2.prefs', cv: 'jh2.cv', ai: 'jh2.ai' };
 
   const STATUS = {
     saved:     { label: 'محفوظة',  color: 'var(--gold)' },
@@ -501,6 +558,9 @@ window.JH_CONFIG = {
     limit: 40,
     data: null,
     records: {},
+    // CV state. Nothing leaves the browser unless the person taps an AI button.
+    cv: null, cvRec: null, ev: null, matchCache: {}, matches: null, cvAll: false,
+    minMatch: 0, ai: null, aiBusy: '', aiEval: null, rw: null,
   };
 
   const $ = (sel) => document.querySelector(sel);
@@ -596,11 +656,16 @@ window.JH_CONFIG = {
         const hay = [j.title, j.company, j.location, j.roleLabel, (j.tags || []).join(' '), j.sourceName].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
+      if (state.minMatch && state.cv) {
+        const m = matchFor(j);
+        if (!m || !m.eligible || m.score < state.minMatch) return false;
+      }
       return true;
     });
 
     const byDate = (a, b) => String(b.postedAt || '').localeCompare(String(a.postedAt || ''));
     if (state.sort === 'newest') out.sort(byDate);
+    else if (state.sort === 'match') out.sort((a, b) => rankKey(b) - rankKey(a) || byDate(a, b));
     else if (state.sort === 'oldest') out.sort((a, b) => String(a.postedAt || '').localeCompare(String(b.postedAt || '')));
     else if (state.sort === 'company') out.sort((a, b) => String(a.company || '').localeCompare(String(b.company || '')));
     return out;
@@ -622,6 +687,7 @@ window.JH_CONFIG = {
           <span class="pill" dir="auto">${esc(j.sourceName || j.source || '')}</span>
           ${j.junior ? '<span class="pill fresh">junior</span>' : ''}
           ${stMeta ? `<span class="status-tag" style="color:${stMeta.color};background:color-mix(in srgb, ${stMeta.color} 15%, transparent)">${stMeta.label}</span>` : ''}
+          ${matchPill(j)}
           ${tags}
         </div>
         <div class="card-foot">
@@ -750,6 +816,7 @@ window.JH_CONFIG = {
     if (state.view === 'jobs') renderJobs();
     else if (state.view === 'saved') renderSaved();
     else if (state.view === 'applied') renderApplied();
+    else if (state.view === 'cv') renderCV();
     else renderAccount();
     paintCounts();
   }
@@ -793,6 +860,7 @@ window.JH_CONFIG = {
         <span class="pill">${timeAgo(j.postedAt)}</span>
       </div>
       ${(j.tags || []).length ? `<div class="kv">${j.tags.slice(0, 8).map((t) => `<span class="pill" dir="auto">${esc(String(t).replace(/-/g, ' '))}</span>`).join('')}</div>` : ''}
+      ${matchBlock(j)}
       <div class="group">حالة التقديم</div>
       <div class="statusgrid" data-status-grid="${esc(j.id)}">
         ${Object.entries(STATUS).map(([k, v]) => `<button class="chip" data-set="${k}" aria-pressed="${st === k}">${v.label}</button>`).join('')}
@@ -808,6 +876,10 @@ window.JH_CONFIG = {
 
   jobSheet.addEventListener('click', (e) => {
     if (e.target === jobSheet || e.target.id === 'closeSheet') { jobSheet.close(); return; }
+    const rwBtn = e.target.closest('[data-rw]');
+    if (rwBtn) { const id = rwBtn.dataset.rw; jobSheet.close(); openRewrite(id); return; }
+    const cvBtn = e.target.closest('[data-gocv]');
+    if (cvBtn) { jobSheet.close(); state.view = 'cv'; render(); return; }
     const btn = e.target.closest('[data-set]');
     if (btn) {
       const id = btn.parentElement.dataset.statusGrid;
@@ -844,7 +916,9 @@ window.JH_CONFIG = {
       <div class="group">تاريخ النشر</div>
       <div class="kv">${chip('age', 0, 'أي وقت', state.age)}${chip('age', 1, 'آخر 24 ساعة', state.age)}${chip('age', 7, 'آخر أسبوع', state.age)}${chip('age', 30, 'آخر شهر', state.age)}</div>
       <div class="group">الترتيب</div>
-      <div class="kv">${chip('sort', 'newest', 'الأحدث', state.sort)}${chip('sort', 'oldest', 'الأقدم', state.sort)}${chip('sort', 'company', 'الشركة', state.sort)}</div>
+      <div class="kv">${chip('sort', 'newest', 'الأحدث', state.sort)}${chip('sort', 'oldest', 'الأقدم', state.sort)}${chip('sort', 'company', 'الشركة', state.sort)}${state.cv ? chip('sort', 'match', 'الأنسب لسي فيك', state.sort) : ''}</div>
+      ${state.cv ? `<div class="group">مطابقة سي فيك</div>
+      <div class="kv">${chip('minMatch', 0, 'كل حاجة', state.minMatch)}${chip('minMatch', 50, '50% وأكتر', state.minMatch)}${chip('minMatch', 70, '70% وأكتر', state.minMatch)}${chip('minMatch', 80, '80% وأكتر', state.minMatch)}</div>` : ''}
       <div class="sheet-actions"><button class="btn tonal" id="closeFilters">تمام</button></div>`;
     filtersSheet.showModal();
   }
@@ -854,7 +928,7 @@ window.JH_CONFIG = {
     if (!btn) return;
     const k = btn.dataset.f;
     let v = btn.dataset.v;
-    if (k === 'age') v = Number(v);
+    if (k === 'age' || k === 'minMatch') v = Number(v);
     state[k] = v;
     state.limit = 40;
     filtersSheet.querySelectorAll(`[data-f="${k}"]`).forEach((c) => c.setAttribute('aria-pressed', String(String(c.dataset.v) === String(v))));
@@ -864,13 +938,13 @@ window.JH_CONFIG = {
 
   // ── wiring ───────────────────────────────────────────────
   function savePrefs() {
-    const { bucket, role, source, age, sort, chips } = state;
-    localStorage.setItem(LS.prefs, JSON.stringify({ bucket, role, source, age, sort, chips }));
+    const { bucket, role, source, age, sort, chips, minMatch } = state;
+    localStorage.setItem(LS.prefs, JSON.stringify({ bucket, role, source, age, sort, chips, minMatch }));
   }
   function loadPrefs() {
     try {
       const p = JSON.parse(localStorage.getItem(LS.prefs) || '{}');
-      Object.assign(state, { bucket: p.bucket || 'all', role: p.role || 'all', source: p.source || 'all', age: p.age || 0, sort: p.sort || 'newest' });
+      Object.assign(state, { bucket: p.bucket || 'all', role: p.role || 'all', source: p.source || 'all', age: p.age || 0, sort: p.sort || 'newest', minMatch: p.minMatch || 0 });
       if (p.chips) Object.assign(state.chips, p.chips);
     } catch { /* ignore */ }
   }
@@ -884,7 +958,21 @@ window.JH_CONFIG = {
   });
   $('#chiprow').addEventListener('click', (e) => {
     const c = e.target.closest('.chip[data-chip]');
-    if (c) { state.chips[c.dataset.chip] = !state.chips[c.dataset.chip]; state.limit = 40; savePrefs(); render(); }
+    if (!c) return;
+    if (c.dataset.chip === 'fit') {
+      if (!state.cv) { state.view = 'cv'; cvInput = true; render(); return; }
+      const on = !state.chips.fit;
+      state.chips.fit = on;
+      state.sort = on ? 'match' : 'newest';
+      state.minMatch = on ? 60 : 0;
+      state.limit = 40;
+      savePrefs(); render();
+      return;
+    }
+    state.chips[c.dataset.chip] = !state.chips[c.dataset.chip];
+    state.limit = 40;
+    savePrefs();
+    render();
   });
   $('#moreFilters').addEventListener('click', openFilters);
   $('#q').addEventListener('input', (e) => { state.q = e.target.value; state.limit = 40; render(); });
@@ -937,15 +1025,545 @@ window.JH_CONFIG = {
     } catch (err) { console.warn('reload after sign-in failed', err); }
   };
 
+  // ── CV: storage and matching ─────────────────────────────
+  let cvInput = false;
+
+  function loadCvRec() {
+    try {
+      const r = JSON.parse(localStorage.getItem(LS.cv) || 'null');
+      return r && r.text ? r : null;
+    } catch { return null; }
+  }
+
+  function applyCV(rec) {
+    state.cvRec = rec || null;
+    state.cv = rec && rec.text ? CVEngine.parseCV(rec.text) : null;
+    state.ev = state.cv ? CVEngine.evaluate(state.cv) : null;
+    state.matchCache = {};
+    state.matches = null;
+    state.aiEval = null;
+  }
+
+  function saveCvText(text, source) {
+    const clean = String(text || '').replace(/\r/g, '').trim();
+    if (clean.length < 150) throw new Error('النص قصير أوي — اتأكد إن الملف اتقري كامل، أو الصق النص بإيدك.');
+    const stored = { text: clean, source: source || 'paste', updatedAt: new Date().toISOString() };
+    localStorage.setItem(LS.cv, JSON.stringify(stored));
+    applyCV(stored);
+  }
+
+  function clearCv() {
+    localStorage.removeItem(LS.cv);
+    applyCV(null);
+  }
+
+  function matchFor(job) {
+    if (!state.cv || !job) return null;
+    let m = state.matchCache[job.id];
+    if (!m) { m = CVEngine.matchJob(state.cv, job); state.matchCache[job.id] = m; }
+    return m;
+  }
+
+  function rankKey(job) { const m = matchFor(job); return m && m.eligible ? m.score : -1; }
+  function matchClass(score) { return score >= 70 ? 'hi' : score >= 50 ? 'mid' : ''; }
+
+  function matchPill(job) {
+    const m = matchFor(job);
+    if (!m) return '';
+    if (!m.eligible) {
+      return `<span class="match-pill" title="${esc(m.blockReasons.join(' · '))}">مش مناسب</span>`;
+    }
+    return `<span class="match-pill ${matchClass(m.score)}" title="${esc(m.label)}">${m.score}%</span>`;
+  }
+
+  function matchBlock(job) {
+    if (!state.cv) {
+      return '<div class="note-box">حط سي فيك مرة واحدة من تبويب "سي في"، وبعدها كل وظيفة هتظهر بنسبة مطابقتها لمهاراتك.</div>';
+    }
+    const m = matchFor(job);
+    if (!m) return '';
+    const hits = m.matched.length
+      ? `<div>${m.matched.slice(0, 8).map((s) => `<span class="skillchip hit">${esc(s)}</span>`).join('')}</div>` : '';
+    const miss = m.missing.length
+      ? `<div>${m.missing.slice(0, 8).map((s) => `<span class="skillchip miss">${esc(s)}</span>`).join('')}</div>` : '';
+    return `
+      <div class="group">مطابقة سي فيك</div>
+      <div class="kv"><span class="match-pill ${matchClass(m.score)}">${m.score}% · ${esc(m.label)}</span></div>
+      ${m.eligible ? '' : `<div class="note-box" style="border-inline-start-color:var(--error)">الوظيفة دي مش مناسبة ليك: ${esc(m.blockReasons.join(' · '))}. النسبة فوق للمرجع بس.</div>`}
+      ${hits}${miss}
+      ${m.reasons.length ? `<div class="note-box">${esc(m.reasons.join(' · '))}</div>` : ''}
+      <button class="btn tonal" data-rw="${esc(job.id)}" style="margin-top:4px">أعد كتابة السي في للوظيفة دي</button>`;
+  }
+
+  function allMatches() {
+    if (!state.cv) return [];
+    if (!state.matches) {
+      const jobs = (state.data && state.data.jobs) || [];
+      state.matchesTotal = jobs.length;
+      state.matches = jobs.map((job) => ({ job, match: matchFor(job) }))
+        .filter((row) => row.match && row.match.eligible)
+        .sort((a, b) => b.match.score - a.match.score);
+    }
+    return state.matches;
+  }
+
+  // ── CV: reading a file ──────────────────────────────────
+  const PDFJS = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4/build/pdf.min.mjs';
+  const PDFJS_WORKER = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4/build/pdf.worker.min.mjs';
+  const MAMMOTH = 'https://cdn.jsdelivr.net/npm/mammoth@1/mammoth.browser.min.js';
+
+  function loadScriptOnce(src) {
+    return new Promise((resolve, reject) => {
+      if (document.querySelector('script[src="' + src + '"]')) { resolve(); return; }
+      const s = document.createElement('script');
+      s.src = src;
+      s.onload = () => resolve();
+      s.onerror = () => reject(new Error('مش قادر أحمّل قارئ الملفات'));
+      document.head.appendChild(s);
+    });
+  }
+
+  async function readPdfText(file) {
+    const mod = await import(PDFJS);
+    const pdfjs = mod.default || mod;
+    if (pdfjs.GlobalWorkerOptions) pdfjs.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
+    const data = new Uint8Array(await file.arrayBuffer());
+    const doc = await pdfjs.getDocument({ data }).promise;
+    const out = [];
+    for (let p = 1; p <= doc.numPages; p += 1) {
+      const page = await doc.getPage(p);
+      const tc = await page.getTextContent();
+      let line = [];
+      let lastY = null;
+      const push = () => { const t = line.join('').replace(/\s+/g, ' ').trim(); if (t) out.push(t); line = []; };
+      for (const it of tc.items) {
+        const y = it.transform ? Math.round(it.transform[5]) : null;
+        if (lastY !== null && y !== null && Math.abs(y - lastY) > 2) push();
+        line.push(it.str || '');
+        if (it.hasEOL) push();
+        lastY = y;
+      }
+      push();
+      out.push('');
+    }
+    return out.join('\n');
+  }
+
+  async function readDocxText(file) {
+    if (!window.mammoth) await loadScriptOnce(MAMMOTH);
+    const res = await window.mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() });
+    return res.value || '';
+  }
+
+  function readCvFile(file) {
+    const name = String(file.name || '').toLowerCase();
+    if (name.endsWith('.pdf')) return readPdfText(file);
+    if (name.endsWith('.docx')) return readDocxText(file);
+    return file.text();
+  }
+
+  // ── CV: optional AI layer ───────────────────────────────
+  const GEMINI = 'https://generativelanguage.googleapis.com/v1beta';
+  const AI_DEFAULT = { provider: 'gemini', key: '', model: '', baseUrl: 'https://openrouter.ai/api/v1' };
+
+  function aiLoad() {
+    try { return Object.assign({}, AI_DEFAULT, JSON.parse(localStorage.getItem(LS.ai) || '{}')); }
+    catch { return Object.assign({}, AI_DEFAULT); }
+  }
+  function aiSaveConf(conf) { localStorage.setItem(LS.ai, JSON.stringify(conf)); state.ai = conf; }
+  function aiReady() { return !!(state.ai && state.ai.key && state.ai.model); }
+
+  function versionKey(name) {
+    const m = String(name).match(/(\d+)(?:\.(\d+))?/);
+    return m ? Number(m[1]) * 1000 + Number(m[2] || 0) : 0;
+  }
+
+  async function aiModels(conf) {
+    if (conf.provider === 'openai') {
+      const base = String(conf.baseUrl || '').replace(/\/+$/, '');
+      const res = await fetch(base + '/models', { headers: { Authorization: 'Bearer ' + conf.key } });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error((data.error && (data.error.message || data.error)) || ('HTTP ' + res.status));
+      return (data.data || []).map((m) => m.id).filter(Boolean).sort();
+    }
+    const res = await fetch(GEMINI + '/models?pageSize=200&key=' + encodeURIComponent(conf.key));
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error((data.error && data.error.message) || ('HTTP ' + res.status));
+    return (data.models || [])
+      .filter((m) => (m.supportedGenerationMethods || []).includes('generateContent'))
+      .map((m) => String(m.name || '').replace(/^models\//, ''))
+      .filter((n) => /gemini/i.test(n) && !/embedding|aqa|imagen|veo|tts|image|live/i.test(n))
+      .sort((a, b) => versionKey(b) - versionKey(a));
+  }
+
+  function pickModel(list) {
+    return list.find((n) => /flash/i.test(n) && !/lite|thinking|exp/i.test(n))
+      || list.find((n) => /flash/i.test(n))
+      || list[0] || '';
+  }
+
+  async function aiText(prompt) {
+    const conf = state.ai || aiLoad();
+    if (!conf.key) throw new Error('مفيش مفتاح AI محفوظ');
+    if (!conf.model) throw new Error('اختار موديل الأول');
+    if (conf.provider === 'openai') {
+      const base = String(conf.baseUrl || '').replace(/\/+$/, '');
+      const res = await fetch(base + '/chat/completions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + conf.key },
+        body: JSON.stringify({ model: conf.model, temperature: 0.4, messages: [{ role: 'user', content: prompt }] }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error((data.error && (data.error.message || data.error)) || ('HTTP ' + res.status));
+      const txt = (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || '';
+      if (!txt.trim()) throw new Error('رد فاضي');
+      return txt;
+    }
+    const res = await fetch(GEMINI + '/models/' + encodeURIComponent(conf.model) + ':generateContent', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': conf.key },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.4, maxOutputTokens: 8192 },
+      }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error((data.error && data.error.message) || ('HTTP ' + res.status));
+    const cand = (data.candidates || [])[0] || {};
+    const txt = ((cand.content && cand.content.parts) || []).map((p) => p.text || '').join('').trim();
+    if (!txt) throw new Error('رد فاضي' + (cand.finishReason ? ' (' + cand.finishReason + ')' : ''));
+    return txt;
+  }
+
+  // ── CV: view ────────────────────────────────────────────
+  function cvInputHtml() {
+    return `
+      <div class="account-card">
+        <h3>${state.cv ? 'استبدال السي في' : 'حط سي فيك'}</h3>
+        <p>هقراه من الملف أو من نص تلصقه، وأقارنه بالوظايف اللي عندك. الملف بيفضل على جهازك.</p>
+        <div class="drop">
+          <b>PDF أو DOCX أو TXT</b>
+          <div>اختار الملف من جهازك</div>
+          <button class="btn tonal" data-cv="pick" style="margin-top:10px">اختار ملف</button>
+          <input type="file" id="cvFile" accept=".pdf,.docx,.txt,.md" hidden>
+        </div>
+        <div class="group">أو الصق النص</div>
+        <textarea id="cvPaste" style="min-height:150px" placeholder="الصق نص السي في هنا"></textarea>
+        <div class="sheet-actions">
+          <button class="btn tonal" data-cv="savepaste">حفظ السي في</button>
+          ${state.cv ? '<button class="btn text" data-cv="cancel">إلغاء</button>' : ''}
+        </div>
+        <div class="note-box">مفيش حاجة بتترفع على أي سيرفر. القراءة والمطابقة والتقييم بيحصلوا جوه المتصفح. لو حطيت مفتاح AI واستخدمته، ساعتها بس نص السي في بيتبعت للمزود.</div>
+      </div>`;
+  }
+
+  function aiEvalHtml() {
+    const r = state.aiEval;
+    if (!r) return '';
+    if (r.raw) return `<div class="group">رأي الـAI</div><div class="out-box">${esc(r.raw)}</div>`;
+    const d = r.data || {};
+    const sev = (s) => (s === 'high' ? 'bad' : s === 'low' ? 'good' : 'warn');
+    const fixes = (d.fixes || []).map((f) => `<div class="finding ${sev(f.severity)}"><span class="dot"></span><span><b>${esc(f.issue || '')}</b>${f.fix ? ' — ' + esc(f.fix) : ''}</span></div>`).join('');
+    const good = (d.strengths || []).map((s) => `<div class="finding good"><span class="dot"></span><span>${esc(s)}</span></div>`).join('');
+    return `<div class="group">رأي الـAI${d.score != null ? ' · ' + esc(String(d.score)) + '/100' : ''}</div>
+      ${d.verdict ? `<p dir="auto" style="margin:0 0 8px">${esc(d.verdict)}</p>` : ''}
+      ${good}${fixes}`;
+  }
+
+  function renderCV() {
+    meta.innerHTML = '';
+    if (!state.cv || cvInput) { main.innerHTML = cvInputHtml(); return; }
+
+    const ev = state.ev;
+    const g = ev.grade;
+    const partsHtml = ev.parts.map((p) => `
+      <div class="partrow"><span class="lab">${esc(p.label)}</span>
+        <span class="bar"><i style="width:${Math.round((p.score / p.max) * 100)}%"></i></span>
+        <span class="num">${p.score}/${p.max}</span>
+      </div>`).join('');
+
+    const order = { bad: 0, warn: 1, good: 2 };
+    const all = [];
+    ev.parts.forEach((p) => p.findings.forEach((f) => all.push({ level: f.level, text: f.text })));
+    all.sort((a, b) => order[a.level] - order[b.level]);
+    const shown = state.cvAll ? all : all.filter((f) => f.level !== 'good').slice(0, 5);
+    const findingsHtml = shown.length
+      ? shown.map((f) => `<div class="finding ${f.level}"><span class="dot"></span><span>${esc(f.text)}</span></div>`).join('')
+      : '<div class="finding good"><span class="dot"></span><span>مفيش حاجة مزعجة. شغل نضيف.</span></div>';
+
+    const ranked = allMatches();
+    const top = ranked.slice(0, 5).map(({ job, match }) => `
+      <button class="cv-row" data-cv="open" data-job="${esc(job.id)}">
+        <span class="grow"><b dir="auto">${esc(job.title)}</b><span class="co" dir="auto">${esc(job.company || 'شركة مش مذكورة')}</span></span>
+        <span class="match-pill ${matchClass(match.score)}">${match.score}%</span>
+      </button>`).join('');
+
+    const conf = state.ai || AI_DEFAULT;
+    const when = state.cvRec && state.cvRec.updatedAt ? new Date(state.cvRec.updatedAt) : null;
+
+    main.innerHTML = `
+      <div class="account-card">
+        <h3>سي فيك</h3>
+        <p>${state.cvRec && state.cvRec.source === 'file' ? 'مقروء من ملف' : 'ملصوق كنص'} · ${state.cv.words} كلمة · ${state.cv.skills.length} مهارة${when ? ' · آخر تحديث ' + when.toLocaleDateString('ar-EG') : ''}</p>
+        <div class="sheet-actions">
+          <button class="btn outline" data-cv="replace">استبدال</button>
+          <button class="btn text" data-cv="clear">مسح</button>
+        </div>
+      </div>
+
+      <div class="account-card">
+        <h3>تقييم السي في</h3>
+        <div class="cv-grid">
+          <div class="ring" style="--v:${ev.total};--ringc:${g.color}"><div class="val"><b>${ev.total}</b><small>من 100 · ${esc(g.label)}</small></div></div>
+          <div>${partsHtml}</div>
+        </div>
+        <div class="group">الملاحظات</div>
+        ${findingsHtml}
+        <button class="btn text" data-cv="all" style="padding:0">${state.cvAll ? 'أقل' : 'كل الملاحظات'}</button>
+        ${aiReady() ? `<button class="btn outline" data-cv="aiEval" style="margin-top:10px">${state.aiBusy === 'eval' ? '<span class="spin"></span> بيفكر…' : 'تقييم أعمق بالـAI'}</button>` : ''}
+        ${aiEvalHtml()}
+      </div>
+
+      <div class="account-card">
+        <h3>أقرب ${Math.min(5, ranked.length)} وظايف لسي فيك</h3>
+        <p>مرتبة بالمطابقة من ${ranked.length} فرصة مناسبة من ${state.matchesTotal || ranked.length}. الوظايف اللي مش مناسبة ليك (senior، مش تقنية، أو مش مفتوحة لمصر) مش داخلة الترتيب.</p>
+        ${top || '<p>مفيش وظايف محمّلة لسه.</p>'}
+        <button class="btn tonal" data-cv="allmatches" style="margin-top:6px">شوف الترشيحات كلها</button>
+      </div>
+
+      <div class="account-card">
+        <h3>AI اختياري</h3>
+        <p>${conf.key ? 'المفتاح محفوظ في المتصفح ده بس.' : 'المطابقة والتقييم شغالين من غير أي مفتاح. المفتاح بيفتح تقييم أعمق وإعادة كتابة السي في لوظيفة معينة.'}</p>
+        <select class="ai-input" id="aiProvider" style="margin-bottom:8px">
+          <option value="gemini"${conf.provider === 'gemini' ? ' selected' : ''}>Google Gemini (فيه خطة مجانية)</option>
+          <option value="openai"${conf.provider === 'openai' ? ' selected' : ''}>متوافق مع OpenAI (OpenRouter وغيره)</option>
+        </select>
+        ${conf.provider === 'openai' ? `<input class="ai-input" id="aiBase" style="margin-bottom:8px" placeholder="https://openrouter.ai/api/v1" value="${esc(conf.baseUrl || '')}">` : ''}
+        <input class="ai-input" id="aiKey" type="password" autocomplete="off" placeholder="${conf.provider === 'openai' ? 'API key' : 'Gemini API key'}" value="${esc(conf.key || '')}">
+        <div style="display:flex;gap:8px;margin-top:8px;align-items:center">
+          <button class="btn outline" data-cv="aiModels">${state.aiBusy === 'models' ? '<span class="spin"></span> بيجيب' : 'جيب الموديلات'}</button>
+          <select class="ai-input" id="aiModel">
+            ${(state.aiList || (conf.model ? [conf.model] : [])).map((m) => `<option value="${esc(m)}"${m === conf.model ? ' selected' : ''}>${esc(m)}</option>`).join('') || '<option value="">لسه مفيش موديل</option>'}
+          </select>
+        </div>
+        <div class="sheet-actions"><button class="btn tonal" data-cv="aiSave">حفظ الإعداد</button></div>
+        <div class="note-box">المفتاح مجاني من aistudio.google.com/apikey. بيتخزن في المتصفح ده بس — متحطوش في الريبو ولا تبعته لحد. على الخطة المجانية جوجل ممكن تستخدم الطلبات في تحسين منتجاتها.</div>
+      </div>`;
+  }
+
+  // ── CV: actions ─────────────────────────────────────────
+  async function onCvFile(file) {
+    const drop = document.querySelector('.drop');
+    if (drop) drop.innerHTML = '<b><span class="spin"></span> بيقرا الملف…</b><div>' + esc(file.name) + '</div>';
+    try {
+      const text = await readCvFile(file);
+      saveCvText(text, 'file');
+      cvInput = false;
+      render();
+    } catch (err) {
+      if (drop) drop.innerHTML = '<b>مش قادر أقرا الملف</b><div>' + esc(err.message) + '</div><div style="margin-top:8px">جرّب تلصق النص تحت.</div>';
+    }
+  }
+
+  async function runAiEval() {
+    state.aiBusy = 'eval';
+    renderCV();
+    try {
+      const raw = await aiText(CVEngine.buildEvaluatePrompt(state.cv));
+      const data = CVEngine.extractJson(raw);
+      state.aiEval = data ? { data } : { raw };
+    } catch (err) {
+      state.aiEval = { raw: 'فشل: ' + err.message };
+    } finally {
+      state.aiBusy = '';
+      renderCV();
+    }
+  }
+
+  async function loadAiModels() {
+    const conf = readAiForm();
+    if (!conf.key) { alert('حط المفتاح الأول.'); return; }
+    state.aiBusy = 'models';
+    renderCV();
+    try {
+      const list = await aiModels(conf);
+      state.aiList = list;
+      if (!conf.model || !list.includes(conf.model)) conf.model = pickModel(list);
+      aiSaveConf(conf);
+    } catch (err) {
+      alert('مش قادر أجيب الموديلات: ' + err.message);
+    } finally {
+      state.aiBusy = '';
+      renderCV();
+    }
+  }
+
+  function readAiForm() {
+    const cur = state.ai || aiLoad();
+    const provider = $('#aiProvider') ? $('#aiProvider').value : cur.provider;
+    const key = $('#aiKey') ? $('#aiKey').value.trim() : cur.key;
+    const baseEl = $('#aiBase');
+    const modelEl = $('#aiModel');
+    return {
+      provider,
+      key,
+      baseUrl: baseEl ? baseEl.value.trim() : cur.baseUrl,
+      model: modelEl ? modelEl.value : cur.model,
+    };
+  }
+
+  async function onCvClick(e) {
+    const el = e.target.closest('[data-cv]');
+    if (!el) return;
+    const act = el.dataset.cv;
+    if (act === 'open') { openJob(el.dataset.job); return; }
+    if (act === 'pick') { const f = $('#cvFile'); if (f) f.click(); return; }
+    if (act === 'replace') { cvInput = true; renderCV(); return; }
+    if (act === 'cancel') { cvInput = false; renderCV(); return; }
+    if (act === 'savepaste') {
+      try { saveCvText($('#cvPaste').value, 'paste'); cvInput = false; render(); }
+      catch (err) { alert(err.message); }
+      return;
+    }
+    if (act === 'clear') {
+      if (confirm('تمسح السي في من المتصفح ده؟')) { clearCv(); cvInput = false; render(); }
+      return;
+    }
+    if (act === 'all') { state.cvAll = !state.cvAll; renderCV(); return; }
+    if (act === 'allmatches') {
+      state.view = 'jobs'; state.sort = 'match'; state.minMatch = 0; state.limit = 40;
+      state.chips.fit = true;
+      savePrefs(); render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    if (act === 'aiEval') { if (!state.aiBusy) await runAiEval(); return; }
+    if (act === 'aiModels') { if (!state.aiBusy) await loadAiModels(); return; }
+    if (act === 'aiSave') {
+      const conf = readAiForm();
+      if (!conf.key) { alert('حط المفتاح الأول.'); return; }
+      aiSaveConf(conf);
+      renderCV();
+      return;
+    }
+  }
+
+  async function onCvChange(e) {
+    if (e.target.id === 'cvFile' && e.target.files && e.target.files[0]) { await onCvFile(e.target.files[0]); return; }
+    if (e.target.id === 'aiProvider') { const c = readAiForm(); aiSaveConf(c); renderCV(); return; }
+    if (e.target.id === 'aiModel') { const c = readAiForm(); aiSaveConf(c); return; }
+  }
+
+  // ── CV: tailored draft sheet ────────────────────────────
+  const rwSheet = $('#rwSheet');
+
+  function paintRewrite(note) {
+    const rw = state.rw;
+    if (!rw) return;
+    const m = matchFor(rw.job) || { score: 0, label: '', matched: [], missing: [] };
+    const hits = (m.matched || []).slice(0, 6).map((s) => `<span class="skillchip hit">${esc(s)}</span>`).join('');
+    const miss = (m.missing || []).slice(0, 6).map((s) => `<span class="skillchip miss">${esc(s)}</span>`).join('');
+    $('#rwBody').innerHTML = `
+      <div class="grabber"></div>
+      <h2>نسخة للوظيفة</h2>
+      <div class="sub" dir="auto">${esc(rw.job.title)}${rw.job.company ? ' · ' + esc(rw.job.company) : ''}</div>
+      <div class="kv"><span class="match-pill ${matchClass(m.score)}">${m.score}% · ${esc(m.label)}</span></div>
+      ${hits}${miss}
+      <div class="group">${rw.mode === 'ai' ? 'مكتوبة بالـAI — راجع كل سطر قبل ما تبعت' : 'مرتبة من غير AI: نفس كلام سي فيك، بترتيب يناسب الوظيفة'}</div>
+      <div class="out-box">${esc(rw.text)}</div>
+      ${note ? `<div class="note-box">${esc(note)}</div>` : ''}
+      <div class="sheet-actions">
+        <button class="btn tonal" data-rw2="copy">انسخ</button>
+        <button class="btn outline" data-rw2="download">نزّل .md</button>
+      </div>
+      <div class="sheet-actions">
+        <button class="btn ${aiReady() ? 'tonal' : 'outline'}" data-rw2="ai">${state.aiBusy === 'rewrite' ? '<span class="spin"></span> بيكتب…' : (aiReady() ? 'أعد الكتابة بالـAI' : 'إعادة الكتابة محتاجة مفتاح AI')}</button>
+        <button class="btn text" data-rw2="close">قفل</button>
+      </div>`;
+  }
+
+  function openRewrite(jobId) {
+    const job = ((state.data && state.data.jobs) || []).find((x) => x.id === jobId);
+    if (!job) return;
+    if (!state.cv) { state.view = 'cv'; cvInput = true; render(); return; }
+    const lite = CVEngine.tailorLite(state.cv, job);
+    state.rw = { job, text: lite.text, mode: 'lite' };
+    paintRewrite(lite.gaps.length ? 'الفجوات اللي في الإعلان ومش في سي فيك: ' + lite.gaps.join('، ') : '');
+    rwSheet.showModal();
+  }
+
+  async function copyText(t) {
+    try { await navigator.clipboard.writeText(t); return true; }
+    catch {
+      const ta = document.createElement('textarea');
+      ta.value = t;
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      ta.remove();
+      return ok;
+    }
+  }
+
+  function downloadText(name, text) {
+    const blob = new Blob([text], { type: 'text/markdown;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+
+  rwSheet.addEventListener('click', async (e) => {
+    if (e.target === rwSheet) { rwSheet.close(); return; }
+    const el = e.target.closest('[data-rw2]');
+    if (!el) return;
+    const act = el.dataset.rw2;
+    if (act === 'close') { rwSheet.close(); return; }
+    if (act === 'copy') {
+      const ok = await copyText(state.rw.text);
+      paintRewrite(ok ? 'اتنسخ. الصقه في ملف جديد.' : 'النسخ محتاج إذن من المتصفح — علّم النص وانسخه بإيدك.');
+      return;
+    }
+    if (act === 'download') {
+      const slug = String(state.rw.job.company || state.rw.job.title || 'cv').replace(/[^\p{L}\p{N}]+/gu, '-').slice(0, 40);
+      downloadText('CV-' + slug + '.md', state.rw.text);
+      return;
+    }
+    if (act === 'ai') {
+      if (!aiReady()) { rwSheet.close(); state.view = 'cv'; render(); return; }
+      state.aiBusy = 'rewrite';
+      paintRewrite('بياخد من 20 لـ 60 ثانية. سيب الصفحة مفتوحة.');
+      try {
+        const out = await aiText(CVEngine.buildRewritePrompt(state.cv, state.rw.job));
+        state.rw = { job: state.rw.job, text: out, mode: 'ai' };
+        paintRewrite('اتكتبت. راجع الأرقام والتواريخ والشركات قبل ما تبعت — ومتسيبش حاجة مش حقيقية.');
+      } catch (err) {
+        paintRewrite('فشل: ' + err.message);
+      } finally {
+        state.aiBusy = '';
+      }
+    }
+  });
+
+  main.addEventListener('click', onCvClick);
+  main.addEventListener('change', onCvChange);
+
   // ── boot ─────────────────────────────────────────────────
   async function boot() {
     const theme = localStorage.getItem(LS.theme);
     if (theme) document.documentElement.setAttribute('data-theme', theme);
     loadPrefs();
+    applyCV(loadCvRec());
+    state.ai = aiLoad();
     state.records = await Store.loadRecords();
     main.innerHTML = skeletons(5);
     try {
       state.data = await Store.loadJobs();
+      state.matches = null;
+      state.matchCache = {};
     } catch (err) {
       main.innerHTML = emptyState('مش قادر أحمّل الفرص', 'الملف data/jobs.json مش موجود جانب الصفحة. ' + err.message);
       return;
