@@ -5,7 +5,9 @@ name: hourly-ingest
 
 on:
   schedule:
-    - cron: '0 * * * *'   # كل ساعة (UTC)
+    # كل ساعة، بس مش على رأس الساعة: GitHub بيسقط التشغيلات اللي بتبدأ بالظبط
+    # 00 دقيقة وقت الزحمة. ٧ دقايق بعد الساعة بتوصل.
+    - cron: '7 * * * *'
   workflow_dispatch:       # تشغيل بإيدك بيجيب كل حاجة، بما فيها Jooble
 
 permissions:
@@ -53,22 +55,10 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: node src/index.js
 
-      # الإيميل مرة واحدة في اليوم، وبنجيب فيه Jooble عشان الدايجست يبقى كامل.
-      - name: Email the daily digest
-        if: github.event.schedule == '0 5 * * *'
-        env:
-          JOBHUNTER_JOOBLE: '1'
-          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
-          JOOBLE_KEY_SA: ${{ secrets.JOOBLE_KEY_SA }}
-          JOOBLE_KEY_AE: ${{ secrets.JOOBLE_KEY_AE }}
-          JOOBLE_KEY_QA: ${{ secrets.JOOBLE_KEY_QA }}
-          JOOBLE_KEY_KW: ${{ secrets.JOOBLE_KEY_KW }}
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: node src/index.js --email --no-state
+      # الإيميل اليومي بيتعمل في .github/workflows/digest.yml الساعة 05:30 UTC.
+      # كان فيه هنا نسخة تانية مربوطة بـ github.event.schedule == '0 5 * * *'،
+      # والكرون الوحيد هنا ساعي، فالشرط ده ماكانش بيتحقق أبداً. لو ظبطناه على
+      # الساعة 05 كان هيبعت دايجست تاني غير اللي digest.yml بيبعته، فاتشال.
 
       - name: Commit the page data
         run: |
