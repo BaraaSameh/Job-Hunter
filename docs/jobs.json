@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T19:58:21.190Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T04:37:43.082Z",
+  "date": "2026-12-09",
   "stats": {
-    "collected": 1802,
+    "collected": 1801,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 433,
+        "count": 432,
         "error": null
       },
       {
@@ -49,9 +49,114 @@
       }
     ]
   },
-  "count": 190,
-  "newCount": 11,
+  "count": 191,
+  "newCount": 5,
   "jobs": [
+    {
+      "id": "b874ab326d53",
+      "title": "Head of Technical Content",
+      "company": "Tameson",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Algeria, Brazil, Bulgaria, Chile, Colombia, Croatia, Czechia, Hungary, Mexico, Peru, Poland, Portugal, Romania, Serbia, Slovakia, South Africa, Spain",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/tameson/jobs/head-of-technical-content?utm_source=api",
+      "postedAt": "2026-12-09T02:28:06.000Z",
+      "salary": null,
+      "tags": [
+        "Technical-Content-Lead",
+        "Content-Director",
+        "Technical-Content-Manager",
+        "Technical-Writer",
+        "SEO-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "00a527cdc072",
+      "title": "System Engineering Manager, Commercial",
+      "company": "purestorage",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-system-engineering-manager-commercial-298672",
+      "postedAt": "2026-12-09T00:55:18.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cd61ccccbfa8",
+      "title": "Director, Systems (Presales) Engineering Strategics - FSI - UK",
+      "company": "purestorage",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-director-systems-presales-engineering-strategics-fsi-uk-254241",
+      "postedAt": "2026-12-09T00:55:17.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7266df203c10",
+      "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
+      "company": "ecosio",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia, France - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-440289",
+      "postedAt": "2026-12-08T21:55:17.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "def33ce61c24",
+      "title": "Senior DevOps Engineer – Google Cloud (Part-time, Remote, CET)",
+      "company": "DVT",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dvt/senior-devops-engineer-google-cloud-part-time-remote-cet-london-31379",
+      "postedAt": "2026-12-08T21:31:59.000Z",
+      "salary": null,
+      "tags": [
+        "Cloud",
+        "Remote"
+      ],
+      "isNew": true
+    },
     {
       "id": "d60ad9cd292d",
       "title": "Staff Site Reliability Engineer",
@@ -70,7 +175,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c6ebb74387cc",
@@ -90,7 +195,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1090fff77286",
@@ -110,7 +215,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e775406e3f0",
@@ -130,32 +235,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
-    },
-    {
-      "id": "c3538b4cb10a",
-      "title": "Monocle Software Engineer",
-      "company": "Monocle Solutions",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/monocle-solutions/jobs/monocle-software-engineer?utm_source=api",
-      "postedAt": "2026-12-08T17:05:41.000Z",
-      "salary": null,
-      "tags": [
-        "Software-Engineer",
-        "Software-Developer",
-        "Backend-Engineer",
-        "Full-Stack-Developer",
-        "Software-Consultant",
-        "Developer"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5d5cc870fbbc",
@@ -173,7 +253,7 @@
       "postedAt": "2026-12-08T13:12:30.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "710f372fb996",
@@ -193,68 +273,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
-    },
-    {
-      "id": "b28e88625ffc",
-      "title": "Node.js Engineer (blockchain experience)",
-      "company": "Ideasoft",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-nodejs-engineer-blockchain-experience-383696",
-      "postedAt": "2026-12-08T12:40:18.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "84d3d8c670c4",
-      "title": "Frontend Engineer",
-      "company": "Ideasoft",
-      "role": "frontend",
-      "roleLabel": "Frontend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-frontend-engineer-310503",
-      "postedAt": "2026-12-08T12:40:18.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "8b9fc2c94fec",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-365308",
-      "postedAt": "2026-12-08T09:31:16.000Z",
-      "salary": null,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "51ddcb1b3a34",
@@ -858,7 +877,7 @@
         "helpdesk",
         "onboarding"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bbd4d479b6ea",
