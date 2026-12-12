@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T07:34:09.816Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T23:56:16.649Z",
+  "date": "2026-12-13",
   "stats": {
-    "collected": 1825,
+    "collected": 1831,
     "sourcesOk": 7,
     "sources": [
       {
         "name": "remotive",
         "label": "Remotive",
-        "count": 13,
+        "count": 12,
         "error": null
       },
       {
@@ -38,20 +38,260 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 431,
+        "count": 437,
         "error": null
       },
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 221,
+        "count": 222,
         "error": null
       }
     ]
   },
-  "count": 160,
-  "newCount": 8,
+  "count": 170,
+  "newCount": 11,
   "jobs": [
+    {
+      "id": "5aa380522fa4",
+      "title": "Senior Solution Engineer - DACH",
+      "company": "Sitecore",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote (CHE)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sitecore/senior-solution-engineer-dach-bern-153525",
+      "postedAt": "2026-12-12T21:40:15.000Z",
+      "salary": null,
+      "tags": [
+        "GTM - Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a2b64f9bca41",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-317769",
+      "postedAt": "2026-12-12T21:31:28.000Z",
+      "salary": null,
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "1a7f3703514e",
+      "title": "Senior Systems Engineer, Enterprise (Germany)",
+      "company": "purestorage",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-senior-systems-engineer-enterprise-germany-245222",
+      "postedAt": "2026-12-12T18:55:21.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "11d212fec2f8",
+      "title": "Founding Product Engineer, AI & Full-stack",
+      "company": "Eleve Talent",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
+      "postedAt": "2026-12-12T18:40:10.000Z",
+      "salary": null,
+      "tags": [
+        "Sonder Health"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "acbb7429c331",
+      "title": "Staff Software Quality Engineer",
+      "company": "Ping Identity",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-12T18:33:29.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1750ff833856",
+      "title": "Senior Software Engineer, Ads",
+      "company": "Reddit",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-12T18:32:14.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "155eb4537d8a",
+      "title": "Security Engineer, Infrastructure",
+      "company": "Coinbase",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-12T18:30:53.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "00d0feb575d3",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "role": "qa",
+      "roleLabel": "QA",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-146444",
+      "postedAt": "2026-12-12T15:55:29.000Z",
+      "salary": null,
+      "tags": [
+        "Web App Development"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8f72152a7e51",
+      "title": "Senior Backend Engineer, GitLab Orbit",
+      "company": "gitlab",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-gitlab-orbit-254458",
+      "postedAt": "2026-12-12T15:55:28.000Z",
+      "salary": null,
+      "tags": [
+        "Data Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c3a398e18b87",
+      "title": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engin",
+      "company": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, Flask, SQL, Cloudflare Workers, Cloudflare D1, REST APIs Résumé CV: Available by email. GitHub: https: github.com nemesis0007 Email: niraj.khumkar24@vit.edu I'm a B.Tech. student in Artificial Intelligence and Data Science at VIT Pune, graduating in 2028. I built and deployed PhysioTwin, a Next.js rehabilitation app with on-device pose tracking for 26 exercise protocols, and Worldling, a voice-first language learning app with 12 destinations across 10+ languages. I'm interested in building and shipping frontend features, API integrations, and AI-enabled tools on a small engineering team. PhysioTwin: https: github.com nemesis0007 physio-pose Worldling demo: https: worldling.vercel.app Worldling code: https: github.com nemesis0007 worldling",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50865310",
+      "postedAt": "2026-12-12T13:11:27.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "d71210c83e02",
+      "title": "AI Research Engineer",
+      "company": "prolific",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-ai-research-engineer-178054",
+      "postedAt": "2026-12-12T12:55:29.000Z",
+      "salary": null,
+      "tags": [
+        "Data & AI"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fff45d5b1ba2",
+      "title": "Site Reliability Engineer (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-site-reliability-engineer-berlin-281565",
+      "postedAt": "2026-12-12T09:31:17.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
     {
       "id": "1ae2e53c60cf",
       "title": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
@@ -68,48 +308,7 @@
       "postedAt": "2026-12-12T02:45:56.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "1284783fe09c",
-      "title": "Head of Technical Fleet Operations - DACH",
-      "company": "Roadsurfer",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote (Germany)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/remote-head-of-technical-fleet-operations-dach-222631",
-      "postedAt": "2026-12-12T00:40:15.000Z",
-      "salary": null,
-      "tags": [
-        "Fleet Operations"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "784947260ee3",
-      "title": "Senior Technical Business Analyst",
-      "company": "SkyCell AG",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/skycell-ag/remote-senior-technical-business-analyst-london-452667",
-      "postedAt": "2026-12-12T00:31:29.000Z",
-      "salary": null,
-      "tags": [
-        "Software & IoT",
-        "Remote"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "787a071e31b3",
@@ -127,7 +326,7 @@
       "postedAt": "2026-12-11T19:56:42.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "445b65239c6a",
@@ -145,7 +344,7 @@
       "postedAt": "2026-12-11T19:55:50.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f689226efda5",
@@ -165,7 +364,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3aed561d822c",
@@ -185,7 +384,7 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "69e156995db0",
@@ -205,7 +404,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fd77ade132ec",
