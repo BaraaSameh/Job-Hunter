@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T14:42:37.779Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T07:34:09.816Z",
+  "date": "2026-12-12",
   "stats": {
-    "collected": 1823,
+    "collected": 1825,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,86 +38,172 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 433,
+        "count": 431,
         "error": null
       },
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 217,
+        "count": 221,
         "error": null
       }
     ]
   },
-  "count": 168,
-  "newCount": 6,
+  "count": 160,
+  "newCount": 8,
   "jobs": [
     {
-      "id": "3cf7dde48941",
-      "title": "AI Trainer (ML Engineering)",
-      "company": "micro1",
+      "id": "1ae2e53c60cf",
+      "title": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
+      "company": "Stradem",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "REMOTE (6+ hours overlap with CET)",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50862074",
+      "postedAt": "2026-12-12T02:45:56.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "1284783fe09c",
+      "title": "Head of Technical Fleet Operations - DACH",
+      "company": "Roadsurfer",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote (Germany)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/remote-head-of-technical-fleet-operations-dach-222631",
+      "postedAt": "2026-12-12T00:40:15.000Z",
+      "salary": null,
+      "tags": [
+        "Fleet Operations"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "784947260ee3",
+      "title": "Senior Technical Business Analyst",
+      "company": "SkyCell AG",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/skycell-ag/remote-senior-technical-business-analyst-london-452667",
+      "postedAt": "2026-12-12T00:31:29.000Z",
+      "salary": null,
+      "tags": [
+        "Software & IoT",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "787a071e31b3",
+      "title": "Head of Engineering, Head of Applied AI, Lead Full Stack Engineer",
+      "company": "Global Development Incubator (GDI)",
       "role": "data",
       "roleLabel": "Data / AI",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
+      "bucket": "worldwide",
+      "location": "REMOTE (global; London hub preferred)",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-      "postedAt": "2026-12-11T13:00:10.000Z",
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50858355",
+      "postedAt": "2026-12-11T19:56:42.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "445b65239c6a",
+      "title": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL",
+      "company": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé CV: https: www.linkedin.com in eddyvalverde",
+      "role": "other",
+      "roleLabel": "غير مصنف",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50858341",
+      "postedAt": "2026-12-11T19:55:50.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "f689226efda5",
+      "title": "AI Staff Application Security Engineer | UK | Remote",
+      "company": "Grafana Labs",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-11T18:34:43.000Z",
       "salary": null,
       "tags": [
-        "AI-Model-Trainer",
-        "AI-ML-Training",
-        "Freelance-Engineering-AI-Trainer",
-        "AI-Training-Data-Engineer",
-        "Technical-AI-Trainer",
-        "AI-Data-Trainer",
-        "AI-Language-Model-Trainer",
-        "Data-Science"
+        "DevOps and Sysadmin"
       ],
       "isNew": true
     },
     {
-      "id": "5538afddc815",
-      "title": "Senior Cloud Engineer (f/m/d)",
-      "company": "Trusted Shops SE (DE)",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
+      "id": "3aed561d822c",
+      "title": "Senior Product Security Engineer",
+      "company": "Reddit",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote job",
+      "location": "Anywhere in the World",
       "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-cloud-engineer-cologne-104568",
-      "postedAt": "2026-12-11T09:31:26.000Z",
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-11T18:33:22.000Z",
       "salary": null,
       "tags": [
-        "Tech",
-        "Remote"
+        "DevOps and Sysadmin"
       ],
       "isNew": true
     },
     {
-      "id": "6cca27b17f01",
-      "title": "Senior Cloud Security Engineer (m/f/d)",
-      "company": "epilot GmbH",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
+      "id": "69e156995db0",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote job",
+      "location": "Anywhere",
       "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-cloud-security-engineer-koln-137872",
-      "postedAt": "2026-12-11T09:31:21.000Z",
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "postedAt": "2026-12-11T12:45:46.000Z",
       "salary": null,
       "tags": [
-        "Tech",
-        "Remote"
+        "Software Engineering"
       ],
       "isNew": true
     },
@@ -137,47 +223,7 @@
       "postedAt": "2026-12-11T04:20:41.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "e06974d94af8",
-      "title": "Site Reliability Engineer",
-      "company": "Orkes",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA, Australia",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/161022-site-reliability-engineer-6",
-      "postedAt": "2026-12-11T03:22:58.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "744a5ea3f52b",
-      "title": "Support Engineer (EMEA - Weekends)",
-      "company": "Supabase",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/152811-support-engineer-emea-weekends",
-      "postedAt": "2026-12-11T03:21:44.000Z",
-      "salary": null,
-      "tags": [
-        "Technical Support"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "991cd93fdbff",
@@ -336,26 +382,6 @@
       "isNew": false
     },
     {
-      "id": "86fd319a09d4",
-      "title": "Engineering Manager, Rewards",
-      "company": "Consensys",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA, USA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
-      "postedAt": "2026-12-10T16:00:21.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering"
-      ],
-      "isNew": false
-    },
-    {
       "id": "a95fb04d4554",
       "title": "Staff / Senior Data Center Security Engineer",
       "company": "Anthropic",
@@ -432,26 +458,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d8fb18ea45ee",
-      "title": "Manager, Software Engineering (Marketplace Performance)",
-      "company": "Affirm",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-09T18:32:12.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
       ],
       "isNew": false
     },
@@ -2864,26 +2870,6 @@
       "isNew": false
     },
     {
-      "id": "31c88d335fe7",
-      "title": "Infrastructure Software Engineer, Orchestration",
-      "company": "Dropbox",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-26T06:02:20.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
       "id": "3a1269cf3319",
       "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
       "company": "Grafana Labs",
@@ -2960,26 +2946,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "fb66b79cd167",
-      "title": "Senior Manager, Security",
-      "company": "LaunchDarkly",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-manager-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-24T18:31:09.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
       ],
       "isNew": false
     },
@@ -3144,26 +3110,6 @@
       "isNew": false
     },
     {
-      "id": "6298605e758a",
-      "title": "Senior Security Technical Program Manager",
-      "company": "BeyondTrust",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-senior-security-technical-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-23T06:01:56.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
       "id": "7e2a3dc156dd",
       "title": "Security Analyst - Governance, Risk, and Compliance",
       "company": "LaunchDarkly",
@@ -3237,126 +3183,6 @@
       "sourceName": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/jfrog-professional-services-devops-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "postedAt": "2026-11-22T06:01:31.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "16e2c3210728",
-      "title": "Software Engineer I (Remote Eligible)",
-      "company": "Smartsheet",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-21T06:02:45.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "7aab4f31972c",
-      "title": "Staff Software Engineer, Data",
-      "company": "Stability AI",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-21T06:02:13.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "3ab899649b87",
-      "title": "Senior QA Automation Developer (Platform)",
-      "company": "Upgrade",
-      "role": "qa",
-      "roleLabel": "QA",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-21T06:01:43.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "48c080a569b4",
-      "title": "Senior CloudOps Engineer (Network Engineer)",
-      "company": "Wrike",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/wrike-senior-cloudops-engineer-network-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-20T18:32:06.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "724df9af79ed",
-      "title": "Principal DevSecOps Engineer",
-      "company": "Upgrade",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/upgrade-principal-devsecops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-20T18:31:01.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0e366102e3cb",
-      "title": "Software Engineer",
-      "company": "Upsun",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-20T18:30:43.000Z",
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
