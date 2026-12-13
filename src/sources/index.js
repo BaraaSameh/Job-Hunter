@@ -250,13 +250,79 @@ async function hn(cfg) {
 // ---------------------------------------------------------------------------
 // Jooble - POST https://{domain}.jooble.org/api/{key}
 // Free plan: 100 requests/day per key, and each country domain needs its own
-// key (eg.jooble.org/api/about for Egypt). Docs:
+// key (eg.jooble.org/api/about for Egypt). The six non-technical families ride
+// on the same keys, two per run in rotation — see categoriesForRun. Docs:
 // https://help.jooble.org/en/support/solutions/articles/60001448238-rest-api-documentation
 // Needs JOOBLE_API_KEY. Nothing runs without it.
 // ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// Non-technical sections: six extra families (sales, admin, customer support,
+// operations/logistics, marketing/social, teaching). Each country key is capped
+// at 100 requests a day, so they cannot all be asked every run. A run takes a
+// rotating pair, worked out from the UTC hour, so every family is asked 2-3
+// times a day and each country stays around 48 requests a day (4 tech queries +
+// 2 rotating families, eight Jooble runs) — half the cap.
+// ---------------------------------------------------------------------------
+function categorySlot(date = new Date()) {
+  // Jooble runs land on UTC hours 0, 3, 6 ... 21, so the slot is 0..7.
+  return Math.floor(date.getUTCHours() / 3);
+}
+
+function categoriesForRun(cfg, slot = categorySlot()) {
+  const block = cfg.nonTech || {};
+  const list = block.categories || [];
+  if (block.enabled === false || !list.length) return [];
+  // JOBHUNTER_CATEGORIES=sales,teaching (or "all") overrides the rotation for a
+  // manual run. The hourly workflow sets it on workflow_dispatch only.
+  const override = String(process.env.JOBHUNTER_CATEGORIES || '').trim();
+  if (override) {
+    const wanted = override.split(',').map((w) => w.trim()).filter(Boolean);
+    if (wanted.includes('all')) return list;
+    return list.filter((c) => wanted.includes(c.id));
+  }
+  const per = Math.max(1, Math.min(block.perRun || 2, list.length));
+  const out = [];
+  for (let i = 0; i < per; i += 1) out.push(list[(slot * per + i) % list.length]);
+  return out;
+}
+
+async function joobleRequest(host, key, query, cfg) {
+  const res = await fetch(`https://${host}/api/${key}`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'user-agent': UA },
+    body: JSON.stringify({
+      keywords: query.keywords,
+      location: query.location,
+      page: '1',
+      ResultOnPage: String(cfg.resultOnPage || 50),
+    }),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  return (data.jobs || []).map((j) => makeJob({
+    source: 'jooble',
+    sourceName: 'Jooble',
+    title: j.title,
+    company: j.company,
+    location: j.location,
+    url: j.link,
+    postedAt: j.updated,
+    salary: j.salary,
+    // The family already shows as its own pill on the card, so only Jooble's
+    // own type tag is kept here.
+    tags: j.type ? [j.type] : [],
+    description: j.snippet,
+    remote: /remote|anywhere/i.test(j.location || ''),
+  }));
+}
+
 async function jooble(cfg) {
   const out = [];
   const skipped = [];
+  const categories = categoriesForRun(cfg);
+  if (categories.length) {
+    console.log(`jooble: non-technical this run → ${categories.map((c) => c.id).join(', ')}`);
+  }
   for (const country of joobleCountries(cfg)) {
     const key = process.env[country.envKey];
     if (!key) {
@@ -264,35 +330,21 @@ async function jooble(cfg) {
       continue;
     }
     const host = country.domain || `${country.code}.jooble.org`;
-    for (const query of country.queries || []) {
+    const location = country.location
+      || (country.queries && country.queries[0] && country.queries[0].location)
+      || '';
+    const queries = [
+      ...(country.queries || []),
+      ...categories.map((cat) => ({
+        keywords: cat.keywords,
+        location,
+        category: cat.id,
+        categoryLabel: cat.label,
+      })),
+    ];
+    for (const query of queries) {
       try {
-        const res = await fetch(`https://${host}/api/${key}`, {
-          method: 'POST',
-          headers: { 'content-type': 'application/json', 'user-agent': UA },
-          body: JSON.stringify({
-            keywords: query.keywords,
-            location: query.location,
-            page: '1',
-            ResultOnPage: String(cfg.resultOnPage || 50),
-          }),
-        });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
-        for (const j of data.jobs || []) {
-          out.push(makeJob({
-            source: 'jooble',
-            sourceName: 'Jooble',
-            title: j.title,
-            company: j.company,
-            location: j.location,
-            url: j.link,
-            postedAt: j.updated,
-            salary: j.salary,
-            tags: j.type ? [j.type] : [],
-            description: j.snippet,
-            remote: /remote|anywhere/i.test(j.location || ''),
-          }));
-        }
+        out.push(...await joobleRequest(host, key, query, cfg));
       } catch (err) {
         // One country (or one query) failing must not cost us the others.
         console.error(`  jooble ${country.code} (${query.keywords}/${query.location}): ${err.message}`);
@@ -396,4 +448,7 @@ async function runSources(cfg) {
   return results;
 }
 
-module.exports = { runSources, SOURCES, parseRss, joobleCountries };
+module.exports = {
+  runSources, SOURCES, parseRss, joobleCountries,
+  categorySlot, categoriesForRun,
+};
