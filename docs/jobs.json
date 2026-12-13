@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:59:25.287Z",
+  "generatedAt": "2026-12-13T14:13:30.272Z",
   "date": "2026-12-13",
   "stats": {
     "collected": 2632,
@@ -55,9 +55,124 @@
       }
     ]
   },
-  "count": 415,
-  "newCount": 44,
+  "count": 553,
+  "newCount": 162,
   "jobs": [
+    {
+      "id": "bc2d9b229e7c",
+      "title": "Sales Lead MENA",
+      "company": "EnerVenue, Inc.",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/enervenue-inc/jobs/sales-lead-mena?utm_source=api",
+      "postedAt": "2026-12-13T12:40:09.000Z",
+      "salary": null,
+      "tags": [
+        "Sales-Lead",
+        "Regional-Sales-Manager",
+        "Account-Executive",
+        "Business-Development-Director"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9bf8bd90ae50",
+      "title": "Executive Assistant",
+      "company": "LAULAU",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/laulau/jobs/executive-assistant?utm_source=api",
+      "postedAt": "2026-12-13T12:07:35.000Z",
+      "salary": "11-11 USD",
+      "tags": [
+        "Executive-Assistant",
+        "Administrative-Assistant",
+        "Executive-Support-Specialist",
+        "Virtual-Assistant"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "79ed95630e79",
+      "title": "Remote Customer Service",
+      "company": "Stereoking",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/stereoking/jobs/remote-customer-service?utm_source=api",
+      "postedAt": "2026-12-13T12:02:21.000Z",
+      "salary": "44500-72800 USD",
+      "tags": [
+        "Customer-Service",
+        "Customer-Support-Specialist",
+        "Customer-Service-Associate",
+        "Call-Center-Representative"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "80069188d6a1",
+      "title": "Consultant - Finance AI, Automation & Analytics",
+      "company": "SYSCORT MENA FZCO",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Bahrain, India, United Arab Emirates",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics?utm_source=api",
+      "postedAt": "2026-12-13T11:39:41.000Z",
+      "salary": null,
+      "tags": [
+        "Finance-Transformation-Consultant",
+        "Business-Intelligence-Consultant",
+        "Data-Analytics-Consultant",
+        "Automation-Consultant",
+        "AI-Consultant"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d4f0c19892cc",
+      "title": "Sales Person",
+      "company": "Waply",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia, United Arab Emirates",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/waply/jobs/sales-person?utm_source=api",
+      "postedAt": "2026-12-13T11:38:42.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Business-Development-Representative",
+        "Account-Executive"
+      ],
+      "isNew": true
+    },
     {
       "id": "57187d9aa387",
       "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
@@ -77,42 +192,6 @@
         "Product Development",
         "Remote"
       ],
-      "isNew": true
-    },
-    {
-      "id": "66a4e4fea936",
-      "title": "Sr. Maintenance Engineer - Robotics",
-      "company": "Lucid Motors",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/31986231852460476",
-      "postedAt": "2026-12-13T09:29:25.191Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "f356d31018c0",
-      "title": "DESIGN ENGINEER - MECHANICAL DESIGN & FABRICATION",
-      "company": "Jorefco Industries LLC",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-6788599445905598965",
-      "postedAt": "2026-12-13T08:36:27.980Z",
-      "salary": "AED3000 - 4000 per month",
-      "tags": [],
       "isNew": false
     },
     {
@@ -132,6 +211,46 @@
       "salary": null,
       "tags": [
         "Data Science & Analytics"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "4518a3b794b0",
+      "title": "Partner Sales Manager - IHV Alliances",
+      "company": "Canonical",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/161692-partner-sales-manager-ihv-alliances",
+      "postedAt": "2026-12-13T03:32:34.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "89da2de4f328",
+      "title": "Partner Sales Director - IHV Alliances",
+      "company": "Canonical",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/161689-partner-sales-director-ihv-alliances",
+      "postedAt": "2026-12-13T03:32:30.000Z",
+      "salary": null,
+      "tags": [
+        "Business Development"
       ],
       "isNew": true
     },
@@ -153,6 +272,26 @@
       "tags": [
         "Software Engineering"
       ],
+      "isNew": false
+    },
+    {
+      "id": "6fab3ad3c427",
+      "title": "Manager of Enterprise Open Source Sales Team",
+      "company": "Canonical",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/161685-manager-of-enterprise-open-source-sales-team",
+      "postedAt": "2026-12-13T03:32:25.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
       "isNew": true
     },
     {
@@ -173,7 +312,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eb33bc3a42ca",
@@ -193,7 +332,7 @@
       "tags": [
         "Cybersecurity"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "13b30a080172",
@@ -213,14 +352,54 @@
       "tags": [
         "Legal & Compliance"
       ],
+      "isNew": false
+    },
+    {
+      "id": "ca595d8f8614",
+      "title": "Enterprise Sales VP, Labor and Trust",
+      "company": "Garner Health",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/150397-enterprise-sales-vp-labor-and-trust",
+      "postedAt": "2026-12-13T03:27:45.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2e8a1b1effea",
+      "title": "(Senior) Sales Manager (d/f/m) – Live Entertainment",
+      "company": "Vivenu",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/vivenu/remote-senior-sales-manager-live-entertainment-81236",
+      "postedAt": "2026-12-13T03:07:28.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
       "isNew": true
     },
     {
       "id": "e151c507068d",
       "title": "IT Procurement Engineer",
       "company": "Azizi Foods",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "gulf",
       "location": "Kuwait",
@@ -229,6 +408,60 @@
       "sourceName": "Jooble",
       "url": "https://kw.jooble.org/jdp/-3673165227243567637",
       "postedAt": "2026-12-13T01:22:57.226Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "f5c6ab2b3a8b",
+      "title": "Marketing Specialist",
+      "company": "Red Castle",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/1855912491274604520",
+      "postedAt": "2026-12-13T01:22:57.221Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "4c96af645570",
+      "title": "Real Estate Marketing Manager",
+      "company": "Red Castle",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-68105537562627504",
+      "postedAt": "2026-12-13T01:22:57.196Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "759c8f087c37",
+      "title": "Procurement Specialists",
+      "company": "Azizi Foods",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-8248306321943216071",
+      "postedAt": "2026-12-13T01:22:57.186Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -249,22 +482,40 @@
       "postedAt": "2026-12-13T01:22:57.148Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "ab96cd99529c",
-      "title": "Project Engineers / Civil Engineers / Software Engineers",
-      "company": "WWICS",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "e2dd1f3de76d",
+      "title": "Theater Logistics Support Facility Manager (Centcom)",
+      "company": "Talal Ali Logistics",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "gulf",
       "location": "Kuwait",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-8562063011883087765",
-      "postedAt": "2026-12-13T01:22:57.127Z",
+      "url": "https://kw.jooble.org/jdp/3501898513743681059",
+      "postedAt": "2026-12-13T01:22:57.139Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "c6df76be19f4",
+      "title": "Procurement Executive",
+      "company": "Agroshipping LLC",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/4051383445238685789",
+      "postedAt": "2026-12-13T01:22:57.132Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -285,22 +536,40 @@
       "postedAt": "2026-12-13T01:22:56.764Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "0133faf3de94",
-      "title": "Lead Construction Engineer - Instrumentation",
-      "company": "Graviton Interiors",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "2c67c5a5b580",
+      "title": "Support Agent - Customer Service",
+      "company": "Gadget Express",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
       "junior": false,
       "bucket": "gulf",
       "location": "Kuwait",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/1038818448140993002",
-      "postedAt": "2026-12-13T01:22:56.709Z",
+      "url": "https://kw.jooble.org/jdp/-7065452432821075428",
+      "postedAt": "2026-12-13T01:22:56.751Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "751abec3d2e2",
+      "title": "Officer - Supply Chain - Casual Dining",
+      "company": "Talal Ali Logistics",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/1752657895120434613",
+      "postedAt": "2026-12-13T01:22:56.529Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -319,6 +588,60 @@
       "sourceName": "Jooble",
       "url": "https://kw.jooble.org/jdp/5845228943158271265",
       "postedAt": "2026-12-13T01:22:56.522Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "f4971c176388",
+      "title": "Secretary",
+      "company": "Red Castle",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-4235266224038624745",
+      "postedAt": "2026-12-13T01:22:56.514Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "def5f2d02a77",
+      "title": "Secretary",
+      "company": "Gadget Express",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-4415992876308149642",
+      "postedAt": "2026-12-13T01:22:56.481Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "0ccf62fed3e5",
+      "title": "Office Administrator",
+      "company": "Gadget Express",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/3709334876039180989",
+      "postedAt": "2026-12-13T01:22:56.417Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -341,61 +664,25 @@
       "tags": [
         "Tech Development"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "5ca04e33fdbe",
-      "title": "Senior Software Engineer",
-      "company": "Ryon",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "21c1a68cb247",
+      "title": "Salesforce Marketing Cloud developer Job ID: 437338",
+      "company": "Altraize",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
       "bucket": "gulf",
       "location": "United Arab Emirates",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-8393106606699990072",
+      "url": "https://ae.jooble.org/jdp/9201092468452534900",
       "postedAt": "2026-12-13T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
-    },
-    {
-      "id": "e6740f692fcd",
-      "title": "Senior Architect: Design Leader & Technical Mentor",
-      "company": "Power Holding",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/1495434398343485141",
-      "postedAt": "2026-12-13T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "a170b66ba519",
-      "title": "Scheduling/Planning Engineer (Remote/Part-time)",
-      "company": "PCS",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-3801205651559344412",
-      "postedAt": "2026-12-13T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
     },
     {
       "id": "ea75ebce0409",
@@ -410,6 +697,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://sa.jooble.org/jdp/-4211630674054203372",
+      "postedAt": "2026-12-13T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "5ca04e33fdbe",
+      "title": "Senior Software Engineer",
+      "company": "Ryon",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-8393106606699990072",
       "postedAt": "2026-12-13T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -668,24 +973,6 @@
       "isNew": false
     },
     {
-      "id": "a94317c7243f",
-      "title": "Technical Officer (MEP)",
-      "company": "Facilities Management and Maintenance Company",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-2643663500990433653",
-      "postedAt": "2026-12-13T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "ecb60c123f35",
       "title": "Senior Scaffolding & Painting Technical Specialist",
       "company": "KBR",
@@ -722,42 +1009,6 @@
       "isNew": false
     },
     {
-      "id": "b0306313cfa7",
-      "title": "Facilities Maintenance Team Lead - Technical Officer",
-      "company": "FMM",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-7796456474863420358",
-      "postedAt": "2026-12-13T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "428b2b801f2c",
-      "title": "MEP Technical Officer - Lead Maintenance & Compliance",
-      "company": "Facilities Management and Maintenance Company",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/6476991071694022335",
-      "postedAt": "2026-12-13T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "7de59b11bf0a",
       "title": "Oracle ERP Technical Consultant Job ID: 432433",
       "company": "Arab Solutions",
@@ -770,6 +1021,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/-2025358767354372427",
+      "postedAt": "2026-12-13T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "e6740f692fcd",
+      "title": "Senior Architect: Design Leader & Technical Mentor",
+      "company": "Power Holding",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/1495434398343485141",
       "postedAt": "2026-12-13T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -828,6 +1097,26 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "2c32369f3f30",
+      "title": "Mid-Market Account Executive UK&I",
+      "company": "Bitwarden",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-mid-market-account-executive-uki-308330",
+      "postedAt": "2026-12-12T21:55:20.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
     },
     {
       "id": "5aa380522fa4",
@@ -911,24 +1200,44 @@
       "isNew": false
     },
     {
-      "id": "acbb7429c331",
-      "title": "Staff Software Quality Engineer",
-      "company": "Ping Identity",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "6e05bedefd63",
+      "title": "Enterprise Customer Success Manager",
+      "company": "Samsara",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
       "junior": false,
       "bucket": "worldwide",
       "location": "Anywhere in the World",
       "remote": true,
       "source": "weworkremotely",
       "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-12T18:33:29.000Z",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-12T18:33:23.000Z",
       "salary": null,
       "tags": [
-        "DevOps and Sysadmin"
+        "Customer Support"
       ],
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "e08038dd0a9b",
+      "title": "Technical Success Manager, Growth",
+      "company": "CircleCI",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-12T18:33:18.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "1750ff833856",
@@ -986,7 +1295,7 @@
       "postedAt": "2026-12-12T16:16:30.890Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9a08b1fbed37",
@@ -1009,21 +1318,63 @@
       "isNew": false
     },
     {
-      "id": "e4591afca357",
-      "title": "Software Engineer - RMS",
-      "company": "Mark43",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "b416d2cff74b",
+      "title": "Account Executive - Public Sector Germany - Police (Polizei)",
+      "company": "celonis",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "worldwide",
       "location": "Remote",
       "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-2275331604799076589",
-      "postedAt": "2026-12-12T14:50:03.012Z",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-police-polizei-155042",
+      "postedAt": "2026-12-12T15:55:24.000Z",
       "salary": null,
-      "tags": [],
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "42176b148ffb",
+      "title": "Account Executive - Public Sector Germany - Defense (Bundeswehr)",
+      "company": "celonis",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-defense-bundeswehr-149788",
+      "postedAt": "2026-12-12T15:55:24.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8c8004607c34",
+      "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
+      "company": "UiPath",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote-Germany",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
+      "postedAt": "2026-12-12T12:40:15.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
       "isNew": true
     },
     {
@@ -1042,32 +1393,11 @@
       "postedAt": "2026-12-12T09:31:47.567Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "fff45d5b1ba2",
-      "title": "Site Reliability Engineer (m/w/d)",
-      "company": "Recare Deutschland GmbH",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-site-reliability-engineer-berlin-281565",
-      "postedAt": "2026-12-12T09:31:17.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
       "isNew": false
     },
     {
-      "id": "6aa1aa5082f5",
-      "title": "Sr. Test Engineer, Inverter",
+      "id": "73e74976cf0c",
+      "title": "Sr. Test Engineer, DU",
       "company": "Lucid Motors",
       "role": "other-tech",
       "roleLabel": "تقني (عام)",
@@ -1077,8 +1407,8 @@
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/3668647742942814342",
-      "postedAt": "2026-12-12T09:25:26.471Z",
+      "url": "https://sa.jooble.org/jdp/5080320363844665348",
+      "postedAt": "2026-12-12T09:29:16.469Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1099,7 +1429,7 @@
       "postedAt": "2026-12-12T09:19:00.647Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "616d7fe60d7e",
@@ -1117,7 +1447,7 @@
       "postedAt": "2026-12-12T09:18:56.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "55aab12cd464",
@@ -1135,7 +1465,7 @@
       "postedAt": "2026-12-12T09:18:52.583Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1ae2e53c60cf",
@@ -1159,8 +1489,8 @@
       "id": "b77df7aafe09",
       "title": "Typhoon Logistics Technical Specialist",
       "company": "Morson Edge Aerospace & Defense",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "gulf",
       "location": "Saudi Arabia",
@@ -1169,6 +1499,132 @@
       "sourceName": "Jooble",
       "url": "https://sa.jooble.org/jdp/3560171957194293359",
       "postedAt": "2026-12-12T02:42:55.470Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "32f0d1adb3bd",
+      "title": "Construction Engineering Supervisor",
+      "company": "Maxit Advertising LLC",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/2691503183856909481",
+      "postedAt": "2026-12-12T01:22:54.198Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "6c626bbb2ebf",
+      "title": "Executive Secretary",
+      "company": "Red Castle",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-8694451953900879640",
+      "postedAt": "2026-12-12T01:22:54.197Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "949cc1ddb9d3",
+      "title": "Administration & Commercial Secretary",
+      "company": "Gadget Express",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-3961161345279012529",
+      "postedAt": "2026-12-12T01:22:54.175Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "51dbeb5bf04b",
+      "title": "HR Operations Specialist, Senior (OCN)",
+      "company": "Interlink HR Consultancy",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/96522266883444900",
+      "postedAt": "2026-12-12T01:22:54.173Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "40c955e2ed85",
+      "title": "General Services & Administrative Support",
+      "company": "EniJobs",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/5519807389386882007",
+      "postedAt": "2026-12-12T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "1ee094c521c4",
+      "title": "Executive Secretary to MD & CEO — Strategic Support",
+      "company": "Primeone Group",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/6280047531806931767",
+      "postedAt": "2026-12-12T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "3c349ec7b64b",
+      "title": "SEN/Learning Support Teacher - Kuwait (Visa, Flights, Housing)",
+      "company": "ASQ International",
+      "role": "teaching",
+      "roleLabel": "تدريس",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-4907223245858659786",
+      "postedAt": "2026-12-12T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1189,61 +1645,7 @@
       "postedAt": "2026-12-12T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "15b5c992c69e",
-      "title": "Backend Developer (Node.js)",
-      "company": "Weybridge Ventures",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/1985315083931167832",
-      "postedAt": "2026-12-12T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "01755dbdc452",
-      "title": "Node.js Backend Engineer — APIs, Scale & Reliability",
-      "company": "Weybridge Ventures",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-1734207205182396820",
-      "postedAt": "2026-12-12T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "0b27a7168448",
-      "title": "Technical Specialist: Expert Tech Support & Repairs",
-      "company": "Apple, Inc.",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/4085238980202189245",
-      "postedAt": "2026-12-12T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "28c91c85ec0a",
@@ -1264,6 +1666,24 @@
       "isNew": false
     },
     {
+      "id": "15b5c992c69e",
+      "title": "Backend Developer (Node.js)",
+      "company": "Weybridge Ventures",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/1985315083931167832",
+      "postedAt": "2026-12-12T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "0123feee494e",
       "title": "Digital - Azure Developer",
       "company": "IBS Software",
@@ -1276,6 +1696,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/8329574407483837180",
+      "postedAt": "2026-12-12T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "01755dbdc452",
+      "title": "Node.js Backend Engineer — APIs, Scale & Reliability",
+      "company": "Weybridge Ventures",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-1734207205182396820",
       "postedAt": "2026-12-12T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -1339,8 +1777,8 @@
       "id": "95f82c5e5394",
       "title": "PHP Bug Developer Needed for GulfLink Logistics Hub Development",
       "company": "BotDigit",
-      "role": "backend",
-      "roleLabel": "Backend",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "gulf",
       "location": "United Arab Emirates",
@@ -1444,6 +1882,24 @@
       "isNew": false
     },
     {
+      "id": "0b27a7168448",
+      "title": "Technical Specialist: Expert Tech Support & Repairs",
+      "company": "Apple, Inc.",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/4085238980202189245",
+      "postedAt": "2026-12-12T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "dc1385b0343b",
       "title": "Mobile App Developer",
       "company": "Fis QA",
@@ -1480,24 +1936,6 @@
       "isNew": false
     },
     {
-      "id": "8b81b2a674d2",
-      "title": "Full-Stack Web Developer",
-      "company": "Brill Creations",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-3283736028892193849",
-      "postedAt": "2026-12-12T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "2f037637079c",
       "title": "SharePoint Developer",
       "company": "Grupo AXO",
@@ -1510,6 +1948,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/-6637901515213495817",
+      "postedAt": "2026-12-12T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "8b81b2a674d2",
+      "title": "Full-Stack Web Developer",
+      "company": "Brill Creations",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/-3283736028892193849",
       "postedAt": "2026-12-12T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -1564,24 +2020,6 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/599958827387419853",
-      "postedAt": "2026-12-12T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "570b3e936b90",
-      "title": "Planning Engineer",
-      "company": "Hanmi Global",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Kuwait",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-4190583832225408788",
       "postedAt": "2026-12-12T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -1644,6 +2082,26 @@
       "isNew": false
     },
     {
+      "id": "95fca648a790",
+      "title": "Senior Manager, Customer Success",
+      "company": "Okta",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/okta-senior-manager-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-11T18:33:30.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "3aed561d822c",
       "title": "Senior Product Security Engineer",
       "company": "Reddit",
@@ -1664,6 +2122,93 @@
       "isNew": false
     },
     {
+      "id": "ef70b21cc592",
+      "title": "Senior Partner Account Manager, SI/GSI",
+      "company": "LaunchDarkly",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-partner-account-manager-si-gsi?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-11T18:32:34.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "bc6e40de6c11",
+      "title": "Customer Success Account Manager, Mid-Market",
+      "company": "Samsara",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-11T18:31:34.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "37139202a8a9",
+      "title": "Director, Customer Services",
+      "company": "Elation Health",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/elation-health-director-customer-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-11T18:31:18.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3039534c14b0",
+      "title": "Shipping Receiving and Inventory Clerks",
+      "company": "Turing Enterprise Inc.",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+      "postedAt": "2026-12-11T16:00:22.000Z",
+      "salary": null,
+      "tags": [
+        "design",
+        "education",
+        "coordinator",
+        "testing",
+        "web dev",
+        "exec",
+        "ops",
+        "full time"
+      ],
+      "isNew": true
+    },
+    {
       "id": "18dc84df961e",
       "title": "Helpdesk Agent - IT Operations Eng & Support",
       "company": "Wynn Al Marjan Island",
@@ -1679,14 +2224,14 @@
       "postedAt": "2026-12-11T14:03:31.248Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4111bbd913bb",
       "title": "Operations Technical Training Coordinator II",
       "company": "Vertiv",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "gulf",
       "location": "United Arab Emirates",
@@ -1695,6 +2240,42 @@
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/-733310729925239897",
       "postedAt": "2026-12-11T13:51:50.055Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "feff21692589",
+      "title": "Business Development Manager (Sales and Service)",
+      "company": "",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/6456394310468465268",
+      "postedAt": "2026-12-11T12:52:26.310Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "db0175553602",
+      "title": "Sr. Customer Success Manager",
+      "company": "Redis",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/4698031156373102879",
+      "postedAt": "2026-12-11T09:31:20.561Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1715,7 +2296,7 @@
       "postedAt": "2026-12-11T09:28:41.106Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fd77ade132ec",
@@ -1769,6 +2350,42 @@
       "postedAt": "2026-12-11T02:50:00.271Z",
       "salary": "$135000 - $250000 per year",
       "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "9e84333d955a",
+      "title": "Marketing & Media Supervisor",
+      "company": "Red Castle",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-5021352830189386249",
+      "postedAt": "2026-12-11T01:22:54.910Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "3646a535d630",
+      "title": "Back Office Designer",
+      "company": "Graviton Interiors",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/5471447837960610642",
+      "postedAt": "2026-12-11T01:22:54.805Z",
+      "salary": null,
+      "tags": [],
       "isNew": true
     },
     {
@@ -1785,6 +2402,60 @@
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-701805248540752026",
       "postedAt": "2026-12-11T00:16:15.995Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "efa2d9452720",
+      "title": "Java Developer - Banking",
+      "company": "VAM Systems",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Doha",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/-2885973189683841993",
+      "postedAt": "2026-12-11T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "797ee2076590",
+      "title": "Front Desk & Admin Support Specialist",
+      "company": "ECCO Gulf Majorel Qatar",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/2776053572351426499",
+      "postedAt": "2026-12-11T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "75dca3ee2317",
+      "title": "Operations Data Systems Specialist",
+      "company": "General Dynamics Corporation",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/7101881248296227526",
+      "postedAt": "2026-12-11T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": true
@@ -1952,9 +2623,9 @@
       "isNew": false
     },
     {
-      "id": "842d4a072a22",
-      "title": "Senior Software Quality Engineer",
-      "company": "Fis QA",
+      "id": "cf69eb03dfc5",
+      "title": "BDM - IT Products Hardware & software",
+      "company": "TeamPlus",
       "role": "other-tech",
       "roleLabel": "تقني (عام)",
       "junior": false,
@@ -1963,7 +2634,7 @@
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/5941468525748690390",
+      "url": "https://qa.jooble.org/jdp/846022331876052431",
       "postedAt": "2026-12-11T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -1982,24 +2653,6 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/5465472826857067232",
-      "postedAt": "2026-12-11T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "cf69eb03dfc5",
-      "title": "BDM - IT Products Hardware & software",
-      "company": "TeamPlus",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/846022331876052431",
       "postedAt": "2026-12-11T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2060,24 +2713,6 @@
       "isNew": false
     },
     {
-      "id": "cdfc7eac8657",
-      "title": "Technical Office Engineer - Civil Engineer",
-      "company": "Seaworks Company",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-6666925048031768342",
-      "postedAt": "2026-12-11T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "be972739a5b1",
       "title": "QA Inspector/ Technical Assistant",
       "company": "Engineering Consultants Group.",
@@ -2108,24 +2743,6 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/-3185792887160133901",
-      "postedAt": "2026-12-11T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "beac610ab8b1",
-      "title": "QA Inspector & Technical Assistant | ISO 9001 Auditor",
-      "company": "Engineering Consultants Group.",
-      "role": "qa",
-      "roleLabel": "QA",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Qatar",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-1580786048069310175",
       "postedAt": "2026-12-11T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2168,24 +2785,6 @@
       "isNew": false
     },
     {
-      "id": "324235d6a4fb",
-      "title": "Sr. Software Engineer",
-      "company": "ASCENDING Inc.",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/1974786808025398957",
-      "postedAt": "2026-12-10T23:50:05.857Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "991cd93fdbff",
       "title": "Senior Site Reliability Engineer",
       "company": "Fastly",
@@ -2206,24 +2805,44 @@
       "isNew": false
     },
     {
-      "id": "41dec0ea9b0d",
-      "title": "Senior Privacy Engineer, Compliance Engineering",
-      "company": "Reddit",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "c3528cb86f95",
+      "title": "Executive Assistant",
+      "company": "Ping Identity",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
       "junior": false,
       "bucket": "worldwide",
       "location": "Anywhere in the World",
       "remote": true,
       "source": "weworkremotely",
       "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:34:07.000Z",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-10T18:33:53.000Z",
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "4b92cc25e263",
+      "title": "Senior Manager, Customer Success",
+      "company": "Twilio",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-10T18:33:40.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "3f2032389054",
@@ -2411,14 +3030,14 @@
       "postedAt": "2026-12-10T13:09:28.273Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "18c0f28c8da3",
       "title": "Reservoir Engineer Trainer",
       "company": "Saudi Aramco (ASC)",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "teaching",
+      "roleLabel": "تدريس",
       "junior": false,
       "bucket": "gulf",
       "location": "Saudi Arabia",
@@ -2432,11 +3051,29 @@
       "isNew": false
     },
     {
+      "id": "0ffc1ec238ba",
+      "title": "Logistics Manager",
+      "company": "Lucid Motors",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/2219658209280803401",
+      "postedAt": "2026-12-10T09:31:36.035Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "5d9647d63af1",
       "title": "Senior Mechanical Lecturer - Military Technical Training",
       "company": "Xn Jobs In Lbeck 4ob",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "teaching",
+      "roleLabel": "تدريس",
       "junior": false,
       "bucket": "gulf",
       "location": "Qatar",
@@ -2468,72 +3105,63 @@
       "isNew": false
     },
     {
-      "id": "4c5ea1715b5b",
-      "title": "Multimodality Field Service Engineer - Menya",
-      "company": "MS0047 GE Medical Systems Egypt LLC",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "452370546ffa",
+      "title": "Business Operations & Admin Coordinator",
+      "company": "D2B",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/1338347887372188035",
-      "postedAt": "2026-12-10T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "2d7b1fb05a68",
-      "title": "PHP Developer",
-      "company": "Jobgether",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
+      "bucket": "remote-unknown",
+      "location": "",
       "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/6151050760475939694",
-      "postedAt": "2026-12-10T00:00:00.000Z",
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "postedAt": "2026-12-10T08:01:04.000Z",
       "salary": null,
-      "tags": [],
+      "tags": [
+        "hr",
+        "coordinator",
+        "customer support",
+        "marketing",
+        "accounting",
+        "payroll",
+        "finance",
+        "php"
+      ],
       "isNew": true
     },
     {
-      "id": "63f22a24409c",
-      "title": "Senior Salesforce Developer (cockpit)",
-      "company": "Jobgether",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-3955329434724462679",
-      "postedAt": "2026-12-10T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "be615eb9b04c",
-      "title": "Electrical Engineer",
-      "company": "ACWA Power",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "35d42d95c435",
+      "title": "Finance & Operations Support Specialist",
+      "company": "Muntazah Oryx Investments",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "gulf",
-      "location": "Saudi Arabia",
+      "location": "Qatar",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-352068870742823154",
+      "url": "https://qa.jooble.org/jdp/-8467545222250746044",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "b7b9c8678da4",
+      "title": "Project Document Control & Executive Support Specialist",
+      "company": "Airswift",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/-8336020644636346426",
       "postedAt": "2026-12-10T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2552,6 +3180,60 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/2038210432861702752",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "4c5ea1715b5b",
+      "title": "Multimodality Field Service Engineer - Menya",
+      "company": "MS0047 GE Medical Systems Egypt LLC",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/1338347887372188035",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "2d7b1fb05a68",
+      "title": "PHP Developer",
+      "company": "Jobgether",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/6151050760475939694",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "63f22a24409c",
+      "title": "Senior Salesforce Developer (cockpit)",
+      "company": "Jobgether",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-3955329434724462679",
       "postedAt": "2026-12-10T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2612,24 +3294,6 @@
       "isNew": false
     },
     {
-      "id": "8962fff97b06",
-      "title": "Mobile App Developer",
-      "company": "Flojics Technology",
-      "role": "mobile",
-      "roleLabel": "Mobile",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/6413551197443833271",
-      "postedAt": "2026-12-10T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "53fc544f60a4",
       "title": "Frontend Developer (Vietnamese speaker)",
       "company": "AGAPI Technologies",
@@ -2642,6 +3306,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/894671269062976198",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "8962fff97b06",
+      "title": "Mobile App Developer",
+      "company": "Flojics Technology",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/6413551197443833271",
       "postedAt": "2026-12-10T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2777,8 +3459,8 @@
       "id": "e13b918ba840",
       "title": "Lab Instructor - Computer Engineering",
       "company": "IUK",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "teaching",
+      "roleLabel": "تدريس",
       "junior": false,
       "bucket": "gulf",
       "location": "Kuwait",
@@ -2795,8 +3477,8 @@
       "id": "4a2f018698af",
       "title": "Senior Technical Instructor Kuwait",
       "company": "CODED",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "teaching",
+      "roleLabel": "تدريس",
       "junior": false,
       "bucket": "gulf",
       "location": "Kuwait",
@@ -2908,6 +3590,26 @@
       "isNew": false
     },
     {
+      "id": "2a95388bc088",
+      "title": "Senior Sales Engineer, Identity Security",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-09T18:32:09.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "f8bfbf7543ea",
       "title": "AI Staff Application Security Engineer | Ireland | Remote",
       "company": "Grafana Labs",
@@ -2986,6 +3688,33 @@
       "isNew": false
     },
     {
+      "id": "106ce7a3d734",
+      "title": "Field Marketing Associate",
+      "company": "Skydio",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+      "postedAt": "2026-12-09T16:00:11.000Z",
+      "salary": null,
+      "tags": [
+        "infosec",
+        "technical",
+        "customer support",
+        "dev",
+        "marketing",
+        "travel",
+        "exec",
+        "finance"
+      ],
+      "isNew": true
+    },
+    {
       "id": "884f788fb572",
       "title": "AI Software Engineer - Full Stack Developer (React)",
       "company": "EPAM Systems",
@@ -3022,6 +3751,51 @@
       "isNew": false
     },
     {
+      "id": "fb4a7f6129f2",
+      "title": "CSS Administrative Support Specialist (Located in Qatar)",
+      "company": "SDFM",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/-8099680404705816063",
+      "postedAt": "2026-12-09T09:20:20.517Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "c19b74c690c0",
+      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+      "company": "Coconut",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+      "postedAt": "2026-12-09T08:00:08.000Z",
+      "salary": null,
+      "tags": [
+        "dev",
+        "exec",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "web dev",
+        "video"
+      ],
+      "isNew": true
+    },
+    {
       "id": "439848362137",
       "title": "Senior Machine Learning Systems Engineer",
       "company": "Reddit",
@@ -3042,6 +3816,26 @@
       "isNew": false
     },
     {
+      "id": "fc16f1a5257c",
+      "title": "Senior Sales Engineer (EMEA)",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-09T06:03:08.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "fedbf0456776",
       "title": "Senior Software Engineer, Security Platform",
       "company": "Sezzle",
@@ -3060,6 +3854,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "906f5e67de10",
+      "title": "Commercial Sales Engineer - SMB",
+      "company": "Zscaler",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-smb?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-09T06:02:15.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "f591de80d878",
@@ -3120,18 +3934,72 @@
       "isNew": false
     },
     {
-      "id": "50043b33e7f5",
-      "title": "Hands-on UKG/Kronos Dev & Production Support Engineer",
-      "company": "Grupo AXO",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
+      "id": "855986cf3507",
+      "title": "Explore Winter Internship - Marketing",
+      "company": "Raya",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": true,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-4745497927780330420",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "2bec17e75c56",
+      "title": "Sr Sales Account Manager",
+      "company": "",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/6906483988846792187",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "b7af6a5a4fed",
+      "title": "Electrical Technical Sales Engineer - Lightning Protection",
+      "company": "ECCO Gulf Majorel Qatar",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "gulf",
       "location": "Qatar",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-3331184869385299715",
+      "url": "https://qa.jooble.org/jdp/805552960808562012",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "47d927120ad6",
+      "title": "Technical Sales Engineer - Electrical (Lightning Protection & Earthing)",
+      "company": "ECCO Gulf Majorel Qatar",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/-6642093778236249895",
       "postedAt": "2026-12-09T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -3354,24 +4222,6 @@
       "isNew": false
     },
     {
-      "id": "7be425d99552",
-      "title": "Developer Relations P2P (100% remote)",
-      "company": "Tether",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/6178663696411117000",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "e02f95cc5059",
       "title": "Remote Developer Relations Advocate (P2P)",
       "company": "Tether",
@@ -3384,6 +4234,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/-7851313396573879535",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "7be425d99552",
+      "title": "Developer Relations P2P (100% remote)",
+      "company": "Tether",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/6178663696411117000",
       "postedAt": "2026-12-09T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -3714,6 +4582,47 @@
       "isNew": false
     },
     {
+      "id": "50043b33e7f5",
+      "title": "Hands-on UKG/Kronos Dev & Production Support Engineer",
+      "company": "Grupo AXO",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/-3331184869385299715",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "7a562f1528f5",
+      "title": "Inside Sales Contractor",
+      "company": "Credit Wellness, LLC",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Worldwide",
+      "remote": true,
+      "source": "remotive",
+      "sourceName": "Remotive",
+      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "postedAt": "2026-12-08T21:48:02.000Z",
+      "salary": "OTE $25k - $35k",
+      "tags": [
+        "CRM",
+        "google sheets",
+        "financial services",
+        "Inside Sales"
+      ],
+      "isNew": true
+    },
+    {
       "id": "d60ad9cd292d",
       "title": "Staff Site Reliability Engineer",
       "company": "Okta",
@@ -3774,6 +4683,46 @@
       "isNew": false
     },
     {
+      "id": "9ff15cefa1a4",
+      "title": "Customer Success Engineer, MEA",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-08T18:33:26.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1b7cb3f7f5a6",
+      "title": "Enterprise Sales Engineer - Benelux",
+      "company": "Datadog",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-benelux?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-08T18:33:03.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "34914fa6eef3",
       "title": "Corrosion Engineer",
       "company": "Saudi Aramco (ASC)",
@@ -3789,7 +4738,7 @@
       "postedAt": "2026-12-08T17:03:46.340Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3ccebddf13dc",
@@ -3864,24 +4813,6 @@
       "isNew": false
     },
     {
-      "id": "5a3fdbc0685d",
-      "title": "Lead Process Engineer",
-      "company": "Saudi Aramco (ASC)",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-7626467683707130062",
-      "postedAt": "2026-12-08T11:03:49.913Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "697b7666aee5",
       "title": "Aviation Safety Engineer",
       "company": "Saudi Aramco (ASC)",
@@ -3896,6 +4827,24 @@
       "url": "https://sa.jooble.org/jdp/4043887927004064309",
       "postedAt": "2026-12-08T11:03:49.903Z",
       "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "edff646c5616",
+      "title": "Customer Success Engineer",
+      "company": "vCluster Labs",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-6495074180841272039",
+      "postedAt": "2026-12-08T09:28:35.662Z",
+      "salary": "AED450000 - 550000 per year",
       "tags": [],
       "isNew": true
     },
@@ -3938,6 +4887,116 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "d95a8797888f",
+      "title": "VP Sales, UKI",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-vp-sales-uki?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-08T06:02:57.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ca9f6e717669",
+      "title": "Operations Projects Manager.Egypt- Operations.Operations",
+      "company": "Mashreq",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-1251786532677191055",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "fa7e717c8e2f",
+      "title": "Customer Experience Strategy Manager-Egypt- Client Experience and Conduct Group-MBEGP",
+      "company": "Mashreq",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/2438512740029437299",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "a62a95d47a8f",
+      "title": "Regional Sales Manager (Remote, SAU)",
+      "company": "CrowdStrike Saudi Limited",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-5328659154012580956",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "7c6f63a7bf4c",
+      "title": "Spa Service Expert (Spa Receptionist)",
+      "company": "Careers at Marriott",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/8012388852383645916",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "0a53b2c4535f",
+      "title": "Supply Chain Planner",
+      "company": "Americana Global",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-539655026374040978",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "542d6e79a0ea",
@@ -4086,6 +5145,66 @@
       "isNew": false
     },
     {
+      "id": "03e09795778a",
+      "title": "Technical Account Manager",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:34:07.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b4f5f4220a8f",
+      "title": "Director, Sales - Healthcare",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T18:33:57.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "01c6d51d6947",
+      "title": "Customer Success Account Manager",
+      "company": "Samsara",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-07T18:33:12.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "4a737eb7fe73",
       "title": "Senior Engineer, Security Automation",
       "company": "Twilio",
@@ -4200,6 +5319,24 @@
       "isNew": false
     },
     {
+      "id": "8e119b1270df",
+      "title": "Logistics Support Associate- NSP",
+      "company": "Savola",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-7332308180363759614",
+      "postedAt": "2026-12-07T13:52:36.177Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "052953aaf083",
       "title": "Senior Software Engineer",
       "company": "Coinbass",
@@ -4214,24 +5351,6 @@
       "url": "https://ae.jooble.org/jdp/-5359471194993304272",
       "postedAt": "2026-12-07T11:28:14.150Z",
       "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "745cf9797833",
-      "title": "Technical Office Engineer - Remote",
-      "company": "Rassam Art",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-7773988643535946622",
-      "postedAt": "2026-12-07T06:59:50.028Z",
-      "salary": "20000 EGP per month",
       "tags": [],
       "isNew": false
     },
@@ -4256,6 +5375,26 @@
       "isNew": false
     },
     {
+      "id": "d7d183fbb688",
+      "title": "Support Account Manager",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-support-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T06:04:46.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "f0c1a589be67",
       "title": "Senior Site Reliability Engineer",
       "company": "Sezzle",
@@ -4274,6 +5413,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "1730a9b9503e",
+      "title": "Senior Federal Sales Executive",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-sales-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T06:03:11.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     },
     {
       "id": "1fe621185ee9",
@@ -4353,24 +5512,6 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": false
-    },
-    {
-      "id": "d258e74a57a6",
-      "title": "Process Engineer",
-      "company": "Lucid Motors",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-1462389381306482156",
-      "postedAt": "2026-12-07T02:50:01.913Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     },
     {
@@ -4573,6 +5714,24 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "488e2331b861",
+      "title": "Customer support specialist",
+      "company": "Sutherland",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/4680935586133961508",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "296f2ce99571",
@@ -4787,6 +5946,46 @@
       "isNew": false
     },
     {
+      "id": "9b3f7ca145f0",
+      "title": "Sales Engineer, Managed Service Providers (MSP/MSSP)",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-05T06:01:10.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0589a0bf69e8",
+      "title": "Sales Engineer (EMEA)",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-05T06:01:02.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "783bbaf7c873",
       "title": "Junior Software Engineer (Turkey)",
       "company": "Sezzle",
@@ -4963,6 +6162,26 @@
       "isNew": false
     },
     {
+      "id": "e77fbd4120f6",
+      "title": "Key Accounts Director",
+      "company": "Okta",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/okta-key-accounts-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-04T18:32:03.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "35afdd3c67de",
       "title": "IT Systems Engineer, Mobile Client Platform Engineer",
       "company": "Anthropic",
@@ -5093,6 +6312,46 @@
       "isNew": false
     },
     {
+      "id": "9eeb3bd8c7d5",
+      "title": "Digital Customer Success Manager, AI & Automation",
+      "company": "Samsara",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-04T06:03:49.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "04a1fc8e15c8",
+      "title": "Customer Success Manager, Scale",
+      "company": "Samsara",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-scale?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-04T06:03:35.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "4420e9ccf303",
       "title": "Junior Software Engineer (Brazil)",
       "company": "Sezzle",
@@ -5131,6 +6390,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "064f2a3925a3",
+      "title": "Senior Renewals Account Manager",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-renewals-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-04T06:02:22.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     },
     {
       "id": "8e6035d3340f",
@@ -5186,6 +6465,78 @@
       "sourceName": "Jooble",
       "url": "https://sa.jooble.org/jdp/7249773524652669919",
       "postedAt": "2026-12-04T02:50:02.226Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "d4a8f20960ad",
+      "title": "Senior Software Engineer",
+      "company": "Pathward",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-1874889560463787102",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "972dfc78c1bb",
+      "title": "Named Account Manager",
+      "company": "Proofpoint Regional Headquarter",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-7589854749630655656",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "961aa46e48e5",
+      "title": "Director of Amazon Brand Management",
+      "company": "Texas Hotel Management",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/6141408901006644000",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "542f5e12e4d9",
+      "title": "Salesforce Developer",
+      "company": "Capgemini",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/6862782385932059183",
+      "postedAt": "2026-12-04T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -5283,6 +6634,46 @@
       "isNew": false
     },
     {
+      "id": "7642895827c5",
+      "title": "Customer Success Adoption Specialist",
+      "company": "Samsara",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-03T18:33:22.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "84404e64c3d9",
+      "title": "Customer Success Manager",
+      "company": "Salesloft",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/salesloft-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-03T18:32:56.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "e4feff328928",
       "title": "Engineering Program Manager",
       "company": "Ping Identity",
@@ -5323,6 +6714,26 @@
       "isNew": false
     },
     {
+      "id": "9e1dede1ea49",
+      "title": "Senior Sales Engineer - SoCal",
+      "company": "Datadog",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-socal?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-03T18:31:18.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "56ebcfbd802e",
       "title": ".NET Developer",
       "company": "United States Department of Defense",
@@ -5344,8 +6755,8 @@
       "id": "61ab0ce66b7c",
       "title": "Independent Sales Rep, AI Voice Calling Software (Commission Only)",
       "company": "Topcalls ( https: www.topcalls.ai )",
-      "role": "data",
-      "roleLabel": "Data / AI",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "worldwide",
       "location": "REMOTE",
@@ -5375,6 +6786,24 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "dece009b6f17",
+      "title": "Business Development Manager (O&G)",
+      "company": "Milaha",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/347728176945227327",
+      "postedAt": "2026-12-03T15:56:26.493Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "0b5e582e6070",
@@ -5523,6 +6952,26 @@
       "isNew": false
     },
     {
+      "id": "b418c03bd3ef",
+      "title": "Customer Success LATAM",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-03T06:04:16.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "467b40b1a107",
       "title": "Manager, Support Engineering",
       "company": "Tailscale",
@@ -5655,6 +7104,24 @@
       "isNew": false
     },
     {
+      "id": "6f604c1b5979",
+      "title": "Spa Receptionist",
+      "company": "Careers at Marriott",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-8486596238070946721",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "355a8ca04a0d",
       "title": "Technical Support Engineer",
       "company": "EG10929-MEGYPT01 Air Liquide for Trading",
@@ -5691,6 +7158,33 @@
       "isNew": false
     },
     {
+      "id": "eb02c32ab2f2",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Worldwide",
+      "remote": true,
+      "source": "remotive",
+      "sourceName": "Remotive",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "postedAt": "2026-12-02T20:02:27.000Z",
+      "salary": "$20k -$35k",
+      "tags": [
+        "accounting",
+        "excel",
+        "research",
+        "data analysis",
+        "bookkeeping",
+        "google sheets",
+        "quickbooks",
+        "data entry"
+      ],
+      "isNew": true
+    },
+    {
       "id": "16126d3f7e5b",
       "title": "Distributed Data Infrastructure Engineer (Senior Staff Principal)",
       "company": "ClickHouse",
@@ -5707,6 +7201,26 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "39cd775c8ff1",
+      "title": "Customer Success Engineer, Singapore",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-singapore?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T18:34:09.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "5661db98d418",
@@ -5769,6 +7283,26 @@
       "isNew": false
     },
     {
+      "id": "e5bc565a818d",
+      "title": "Senior Customer Success Manager",
+      "company": "Ping Identity",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T18:31:59.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "bcc7d168ce66",
       "title": "Strategic Solutions Engineer, West",
       "company": "Glean",
@@ -5787,6 +7321,46 @@
         "Customer Support"
       ],
       "isNew": false
+    },
+    {
+      "id": "ea45b342e76d",
+      "title": "Manager, WFM CX Operations",
+      "company": "Coinbase",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T18:31:22.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e27696813600",
+      "title": "Customer Success Engineer, Northeast",
+      "company": "Cribl",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T18:31:12.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "ca454080c680",
@@ -5879,6 +7453,24 @@
       "isNew": false
     },
     {
+      "id": "0f3dc0865b01",
+      "title": "Growth hackers affiliates (commission only)",
+      "company": "Tapelark",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "REMOTE, worldwide | Part-time",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50728576",
+      "postedAt": "2026-12-02T13:07:49.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "7c0bd7ac15ca",
       "title": "Senior Software Engineer",
       "company": "Common Prefix",
@@ -5895,6 +7487,24 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "851f5f233722",
+      "title": "Licensed Educational Psychologist (Remote Learning Assessment & Support)",
+      "company": "Mentalzon",
+      "role": "teaching",
+      "roleLabel": "تدريس",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-8071037211441112914",
+      "postedAt": "2026-12-02T12:27:05.296Z",
+      "salary": "$3200 per month",
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "9aac21552e69",
@@ -5915,6 +7525,24 @@
       "isNew": false
     },
     {
+      "id": "c0ce49e2158d",
+      "title": "Business Development Manager",
+      "company": "Catapult Sports",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/7121730352031038564",
+      "postedAt": "2026-12-02T09:26:45.484Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "bfc202c4c505",
       "title": "Intermediate Software Developer, Business Ops Automation",
       "company": "Desana",
@@ -5931,6 +7559,66 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "2a2b9c0003c7",
+      "title": "Customer Success Account Manager - Digital",
+      "company": "Samsara",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T06:04:15.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2edb3efd7055",
+      "title": "Customer Success Account Manager - Basic",
+      "company": "Samsara",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T06:04:14.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "272a5e2e2e3b",
+      "title": "Enterprise Sales Engineer - SLED",
+      "company": "Datadog",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-02T06:03:42.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     },
     {
       "id": "dd24b891aa28",
@@ -5953,6 +7641,46 @@
       "isNew": false
     },
     {
+      "id": "41b89d8ae48d",
+      "title": "Customer Success Engineer",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T06:03:14.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b3abbcc7fed9",
+      "title": "Channel Account Manager, Canada",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-channel-account-manager-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-02T06:02:51.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "da0d1534e6bd",
       "title": "Senior Detection and Response Engineer",
       "company": "Mercury",
@@ -5971,6 +7699,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "f7e1416584cb",
+      "title": "Customer Success Executive",
+      "company": "Ping Identity",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-02T06:01:14.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "a87a08eb2ccc",
@@ -6029,24 +7777,6 @@
       "isNew": false
     },
     {
-      "id": "59ec8f895943",
-      "title": "Staff Software Engineer",
-      "company": "Vetcove",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-8704202037295273282",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "salary": "$170000 - $230000 per year",
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "9444d07e8f91",
       "title": "Full-Stack Software Engineer",
       "company": "Mary & Pip",
@@ -6083,6 +7813,46 @@
       "isNew": false
     },
     {
+      "id": "0529433e0b5d",
+      "title": "Community Specialist (Support & Social Media) - Remote",
+      "company": "Meowtel",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-01T19:47:17.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5d3e4a3be85b",
+      "title": "Sales Development Representative (US/CA)",
+      "company": "Jibble Group",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/jibble-group-sales-development-representative-us-ca?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-01T19:21:12.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "827a33aef05c",
       "title": "Staff Software Engineer - Product Security",
       "company": "Maven Clinic",
@@ -6101,6 +7871,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "d40119363a12",
+      "title": "Customer Success Architect, Japan",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-01T18:32:55.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "6e5072654c5a",
@@ -6157,6 +7947,24 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "27aa95ca6f96",
+      "title": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialis",
+      "company": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "hn",
+      "sourceName": "HN Who is hiring",
+      "url": "https://news.ycombinator.com/item?id=50717205",
+      "postedAt": "2026-12-01T16:39:41.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "fbe218ad785c",
@@ -6285,6 +8093,44 @@
       "isNew": false
     },
     {
+      "id": "0fe49ade396a",
+      "title": "Sales Manager",
+      "company": "Emerson",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-6031304093271114386",
+      "postedAt": "2026-12-01T13:55:26.199Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "520999dc2b61",
+      "title": "Technical Account Manager",
+      "company": "BeyondTrust",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-01T06:02:12.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "e73640c1ab92",
       "title": "Senior Data Platform Engineer",
       "company": "Upstart",
@@ -6303,6 +8149,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "4492d5e8f8d4",
+      "title": "Customer Success Enablement Business Partner",
+      "company": "Stripe",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-customer-success-enablement-business-partner?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-01T06:01:29.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "ff10c9d7aafb",
@@ -6341,18 +8207,54 @@
       "isNew": false
     },
     {
-      "id": "4990d080ddd6",
-      "title": "Mobile Developer (Flutter)",
-      "company": "Takwene",
-      "role": "mobile",
-      "roleLabel": "Mobile",
+      "id": "5bd8862036dd",
+      "title": "Technical Customer Support (EMEA)",
+      "company": "Respond.io",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Cairo",
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/2111694857060900695",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "6ae446dd548e",
+      "title": "Sales Account Manager - Qatar",
+      "company": "iHorizons",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Qatar",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/1902881711795001392",
+      "url": "https://qa.jooble.org/jdp/594486469203876440",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "884e3a04cebe",
+      "title": "Sr. Sales Manager - Grid Software",
+      "company": "BR2228 GRID Solutions SAS France - Kuwait Branch",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-4276450742664275253",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -6371,6 +8273,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-142799478447208130",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "4990d080ddd6",
+      "title": "Mobile Developer (Flutter)",
+      "company": "Takwene",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/1902881711795001392",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -6473,6 +8393,46 @@
       "isNew": false
     },
     {
+      "id": "fde5275204c9",
+      "title": "Mid-Market Account Manager (German Speaking)",
+      "company": "Vonage",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/vonage-mid-market-account-manager-german-speaking?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-30T18:33:12.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "076c6d6dea60",
+      "title": "Customer Success Manager (API)",
+      "company": "Vonage",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/vonage-customer-success-manager-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-30T18:33:05.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "a2cc1a32cc23",
       "title": "Principal Infrastructure Engineer",
       "company": "Sezzle",
@@ -6491,6 +8451,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "4ffe04406bd6",
+      "title": "Senior Customer Support Service Delivery Program Manager",
+      "company": "Mercury",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-customer-support-service-delivery-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-30T18:31:57.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "a5feac05af74",
@@ -6513,21 +8493,43 @@
       "isNew": false
     },
     {
-      "id": "af7c1338ab24",
-      "title": "Software Engineering Internship",
-      "company": "Koinz",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": true,
-      "bucket": "egypt",
-      "location": "Maadi, Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/1140088468663799118",
-      "postedAt": "2026-11-30T08:29:55.135Z",
+      "id": "85a7f41b1805",
+      "title": "Customer Success Architect, Australia",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-australia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-30T06:03:59.000Z",
       "salary": null,
-      "tags": [],
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b5c3a962744d",
+      "title": "Customer Success Architect",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-30T06:03:59.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
       "isNew": true
     },
     {
@@ -6652,8 +8654,8 @@
       "id": "247c341db07f",
       "title": "Head of Technical Sales, MEA Hyperscale and AI Cloud Architecture",
       "company": "Nokia",
-      "role": "data",
-      "roleLabel": "Data / AI",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "gulf",
       "location": "Saudi Arabia",
@@ -6670,8 +8672,8 @@
       "id": "96001440e940",
       "title": "CRM Technical Sales & Training Manager - SAPEM",
       "company": "St. Jude Medical Middle East DMCC",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "gulf",
       "location": "United Arab Emirates",
@@ -6712,6 +8714,26 @@
       "isNew": false
     },
     {
+      "id": "d2066d501a29",
+      "title": "Customer Experience Enablement Lead",
+      "company": "GitLab",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-experience-enablement-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-29T18:33:01.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "1e90cd1f2b8f",
       "title": "Senior Director, Site Reliability Engineering",
       "company": "Ping Identity",
@@ -6732,6 +8754,26 @@
       "isNew": false
     },
     {
+      "id": "f52d67e99fb8",
+      "title": "Inside Sales Representative MM, EMEA (PAM)",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-inside-sales-representative-mm-emea-pam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-29T18:32:14.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "9f2c5b87c1d5",
       "title": "IT Support Specialist, Tier 2",
       "company": "Keeper Security",
@@ -6750,6 +8792,66 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "b83e79bc7d28",
+      "title": "Director, Sales Engineering - SLED",
+      "company": "Zscaler",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-director-sales-engineering-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-29T18:31:55.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3d39844f5359",
+      "title": "Sr. Customer Success Manager - East",
+      "company": "Smartsheet",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-customer-success-manager-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-29T06:02:05.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e6f02daf66de",
+      "title": "Sr Sales Ops Analyst",
+      "company": "BeyondTrust",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-sales-ops-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-29T06:01:15.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     },
     {
       "id": "58f8349fff58",
@@ -6804,6 +8906,46 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "a10c595d1934",
+      "title": "Sales Specialist (Italy)",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-specialist-italy?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-28T18:31:45.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d4fa6d8d8d19",
+      "title": "Sales Operations Analyst",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-28T18:31:45.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     },
     {
       "id": "a9b2091d008b",
@@ -6879,14 +9021,14 @@
       "postedAt": "2026-11-28T09:59:08.254Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5b22bd3433b7",
       "title": "Senior Technical Instructor, Training & Enablement",
       "company": "Dragos",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "role": "teaching",
+      "roleLabel": "تدريس",
       "junior": false,
       "bucket": "gulf",
       "location": "United Arab Emirates",
@@ -6918,6 +9060,26 @@
       "isNew": false
     },
     {
+      "id": "9d834c473a71",
+      "title": "Director of Customer Success",
+      "company": "Instacart",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-director-of-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-28T06:03:09.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "8cedee9fce18",
       "title": "Senior Software Engineer",
       "company": "Talkspace",
@@ -6936,6 +9098,46 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "1042155276a0",
+      "title": "Enterprise Sales Executive (UK)",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-27T18:32:51.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3a7840ba8243",
+      "title": "Commercial Sales Engineer - East",
+      "company": "Zscaler",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-27T18:32:38.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "a5b469425f77",
@@ -6958,6 +9160,26 @@
       "isNew": false
     },
     {
+      "id": "47d4251383bb",
+      "title": "Sales Development Representative- Federal- East Coast",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-development-representative-federal-east-coast?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-27T18:31:37.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "e9cfd87e16ac",
       "title": "Staff Security Engineer - AppSec",
       "company": "6sense",
@@ -6976,6 +9198,66 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "3643362b1d7a",
+      "title": "Principal Technical Account Manager",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-27T06:03:42.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fb32cebf2548",
+      "title": "Enterprise Sales Executive, SLED",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-27T06:03:42.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2691651b7761",
+      "title": "Enterprise Sales Executive, EMEA",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-27T06:03:26.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     },
     {
       "id": "ed94efea9739",
@@ -6998,6 +9280,46 @@
       "isNew": false
     },
     {
+      "id": "30cfc00c9f3e",
+      "title": "Director, Customer Success - Public Sector",
+      "company": "Abnormal",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-director-customer-success-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-27T06:02:06.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "950b7d256326",
+      "title": "Senior Security Sales Engineer",
+      "company": "Datadog",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-27T06:01:49.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "55f82722fbcf",
       "title": "Senior Fullstack Developer React Kotlin",
       "company": "Integrators services a.s.",
@@ -7010,24 +9332,6 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/7786048938060633715",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "a3b4ac630e8e",
-      "title": "Healthcare Data Engineer / ETL Developer",
-      "company": "Datamatics Technologies",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Riyadh",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/3288223759448676937",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -7094,6 +9398,66 @@
       "isNew": false
     },
     {
+      "id": "e38f35afb400",
+      "title": "Sr Account Manager, EMEA",
+      "company": "Customer.io",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-sr-account-manager-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-26T18:31:59.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "764411d9a00d",
+      "title": "Sr Account Manager, AMER (Remote)",
+      "company": "Customer.io",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-sr-account-manager-amer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-26T18:31:47.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1b06a9b05af7",
+      "title": "Enterprise Sales Engineer - Germany",
+      "company": "Datadog",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-26T18:31:42.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "46a5208628a6",
       "title": "Manager, CyberSecurity Risk Management",
       "company": "Rubrik Job Board",
@@ -7134,6 +9498,24 @@
       "isNew": false
     },
     {
+      "id": "2fd26c4868ae",
+      "title": "Sales Account Executive Dubai",
+      "company": "VTEX",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/805938586077624678",
+      "postedAt": "2026-11-26T09:28:58.939Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "3a1269cf3319",
       "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
       "company": "Grafana Labs",
@@ -7152,6 +9534,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "540b70d521c4",
+      "title": "Customer Success Manager, Enterprise (Florida)",
+      "company": "Abnormal",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-customer-success-manager-enterprise-florida?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-26T06:00:58.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
     },
     {
       "id": "a095d087ecd7",
@@ -7244,6 +9646,24 @@
       "isNew": false
     },
     {
+      "id": "6aef2b0606b7",
+      "title": "NodeJS Software Engineer",
+      "company": "Capgemini",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/5923801672079669055",
+      "postedAt": "2026-11-26T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "34a93298aee7",
       "title": "Junior Oracle Fusion Technical Developer",
       "company": "egabi Solutions",
@@ -7316,6 +9736,66 @@
       "isNew": false
     },
     {
+      "id": "9c9f62dcccb0",
+      "title": "Enterprise Sales Executive",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-25T18:31:27.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2e996f823353",
+      "title": "Principal Implementation Engineer, Customer Support",
+      "company": "Bitwarden",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-principal-implementation-engineer-customer-support?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-25T18:31:27.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "912355869170",
+      "title": "Director, RevOps Strategy & Operations",
+      "company": "Keeper Security",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-revops-strategy-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-25T18:31:15.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "4d50bd1bc4f7",
       "title": "Cybersecurity Expert",
       "company": "Mindhind Staffing LLC",
@@ -7352,6 +9832,46 @@
       "isNew": false
     },
     {
+      "id": "2b5292b0ecd4",
+      "title": "Director, Enterprise Sales",
+      "company": "Keeper Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-enterprise-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-25T06:01:41.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a1ba8ff02069",
+      "title": "Customer Success Manager, Bilingual (Spanish)",
+      "company": "Keeper Security",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager-bilingual-spanish?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-25T06:01:41.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "d3e58b8bb239",
       "title": "German Technical Support - Knowledge Gatherer",
       "company": "Capgemini",
@@ -7368,6 +9888,42 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "b1242da23911",
+      "title": "Cash Management Sales Manager",
+      "company": "Mashreq",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-4468677724999655701",
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "1768f75b4df8",
+      "title": "Lead Account Executive",
+      "company": "DataRobot FZ-LLC",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/2834580916312385123",
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "e55e79f668c4",
@@ -7460,6 +10016,26 @@
       "isNew": false
     },
     {
+      "id": "e0dee8be409f",
+      "title": "Director, Sales - SLED",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-24T18:32:27.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
       "id": "bbaa4bd22f38",
       "title": "Engineering Manager - Grafana Infrastructure (Remote, UK)",
       "company": "Grafana Labs",
@@ -7518,6 +10094,24 @@
         "Customer Support"
       ],
       "isNew": false
+    },
+    {
+      "id": "34670669e158",
+      "title": "Regional Sales Manager",
+      "company": "Vectra",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/7306426270293404298",
+      "postedAt": "2026-11-24T09:27:01.861Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "e9a16d92ba42",
@@ -7734,24 +10328,82 @@
       "isNew": false
     },
     {
-      "id": "7e2a3dc156dd",
-      "title": "Security Analyst - Governance, Risk, and Compliance",
-      "company": "LaunchDarkly",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "ffa9bad919a1",
+      "title": "Email & CRM Marketing Specialist",
+      "company": "Jobgether",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
       "bucket": "worldwide",
       "location": "Anywhere in the World",
       "remote": true,
       "source": "weworkremotely",
       "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-security-analyst-governance-risk-and-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-23T06:01:38.000Z",
+      "url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-23T15:46:33.000Z",
       "salary": null,
       "tags": [
-        "DevOps and Sysadmin"
+        "Customer Support"
       ],
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "32b228758357",
+      "title": "AI Growth Specialist (BDR)",
+      "company": "Descript",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/descript-ai-growth-specialist-bdr?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-23T06:01:59.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fb4c55cd48aa",
+      "title": "Implementation Engineer, Customer Support (APAC)",
+      "company": "Bitwarden",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-implementation-engineer-customer-support-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-23T06:01:51.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d7186c50b755",
+      "title": "Sr Technical Account Manager",
+      "company": "ACI Worldwide Job Opportunities",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/712251144907036405",
+      "postedAt": "2026-11-23T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "687c8b20ca95",
@@ -7790,6 +10442,66 @@
       "isNew": false
     },
     {
+      "id": "00da2900cb8f",
+      "title": "Director, Sales (Nordics & Eastern Europe)",
+      "company": "Ping Identity",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-nordics-eastern-europe-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-22T18:32:35.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1a995690061b",
+      "title": "AI Engineer, Customer Success",
+      "company": "Samsara",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-22T18:32:04.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d0e2cc489409",
+      "title": "Customer Success Manager",
+      "company": "Keeper Security",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-11-22T18:31:46.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
       "id": "4daf6b9eff35",
       "title": "Bilingual Systems Support Engineer, Spanish (Wednesday - Sunday)",
       "company": "Keeper Security",
@@ -7808,6 +10520,26 @@
         "DevOps and Sysadmin"
       ],
       "isNew": false
+    },
+    {
+      "id": "ab30f9c9605d",
+      "title": "Regional Manager, Sales Engineering - Key Accounts (East)",
+      "company": "Datadog",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-regional-manager-sales-engineering-key-accounts-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-11-22T18:31:25.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
     }
   ]
 }
