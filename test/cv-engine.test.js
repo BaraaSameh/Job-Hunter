@@ -191,3 +191,86 @@ test('matching is fast enough for a few thousand jobs', () => {
   assert.ok(ms < 1500, 'took ' + ms + 'ms');
   console.log('rank 3000 jobs in', ms, 'ms');
 });
+
+// ── a CV that did not come through ──────────────────────────
+// The page used to score these as "every skill missing". They must be reported
+// as a reading failure instead, and nothing may be assumed in their place.
+
+test('a thin extraction is reported as a reading failure, not scored', () => {
+  const thin = `Baraa Sameh Allam
+Cairo, Egypt | +201036854836 | Baraa.Sameh.a@gmail.com
+SUMMARY
+Lines about work that was done over the years and what came of it in the end for a client.
+TECHNICAL SKILLS
+A list of things that are known and used in the work that was described above here and there.
+WORK EXPERIENCE
+- Did the thing that was needed for the client and shipped it on time for them to use.
+- Worked with the team on the project and delivered the parts that were assigned to me then.
+EDUCATION
+Some school somewhere in a city.`;
+  const { cv, check } = E.parseCVSafe(thin);
+  assert.equal(check.ok, false);
+  assert.ok(['short', 'noskills'].includes(check.reason), check.reason);
+  assert.equal(check.skills, 0);
+  assert.ok(cv); // still parseable, so the page can show what it got
+});
+
+test('a full CV passes the extraction check', () => {
+  const { cv, check } = E.parseCVSafe(CV);
+  assert.equal(check.ok, true, JSON.stringify(check));
+  assert.ok(check.words > 120);
+  assert.ok(check.skills >= 10);
+});
+
+test('nothing extracted at all is its own reason', () => {
+  const { check } = E.parseCVSafe('   \n\n  ');
+  assert.equal(check.ok, false);
+  assert.equal(check.reason, 'empty');
+});
+
+test('invisible junk does not hide the skills', () => {
+  const dirty = CV.replace(/C#/g, 'C\u200b#').replace(/SQL Server/g, 'SQL\u00a0Server');
+  const { cv, check } = E.parseCVSafe(dirty);
+  assert.equal(check.ok, true);
+  assert.ok(cv.skillIds.includes('csharp'), 'csharp survives zero-width');
+  assert.ok(cv.skillIds.includes('sqlserver'), 'sqlserver survives nbsp');
+  assert.equal(E.sanitizeText('C\u200b#').includes('\u200b'), false);
+});
+
+test('letter-spaced text is repaired before the read is called a failure', () => {
+  const spaced = 'TECHNICAL SKILLS\nC # , A S P . N E T C O R E , S Q L S E R V E R , G I T';
+  assert.equal(E.detectSkillIds(spaced).length, 0, 'plain read finds nothing');
+  const ids = E.detectSkillIds(E.repairLetterSpacing(spaced));
+  assert.ok(ids.includes('csharp'), ids.join(','));
+  assert.ok(ids.includes('sqlserver'), ids.join(','));
+  assert.ok(ids.includes('git'), ids.join(','));
+});
+
+// ── the CV is the only profile the ranking uses ─────────────
+
+test('titles, roles and years come from the CV text', () => {
+  const cv = E.parseCV(CV);
+  assert.ok(cv.titles.some((t) => /Engineer/i.test(t)), cv.titles.join('|'));
+  assert.ok(cv.titles.some((t) => /Instructor/i.test(t)), cv.titles.join('|'));
+  assert.ok(cv.roles.includes('backend'), cv.roles.join(','));
+  assert.ok(cv.yearsExperience >= 1 && cv.yearsExperience < 10, String(cv.yearsExperience));
+});
+
+test('a CV with no experience dates assumes nothing', () => {
+  const cv = E.parseCV('Ahmed Ali\nSkills\nC#, SQL Server, Git\n');
+  assert.equal(cv.yearsExperience, 0);
+});
+
+test('a job in a track the CV shows outranks the same job without it', () => {
+  const cv = E.parseCV(CV);
+  const noRoles = Object.assign({}, cv, { roles: [], yearsExperience: 0 });
+  const job = { id: 'x', title: 'Backend Developer', role: 'backend', roleLabel: 'باك إند', bucket: 'egypt', tags: ['C#', 'SQL Server'], postedAt: new Date().toISOString() };
+  assert.ok(E.matchJob(cv, job).score >= E.matchJob(noRoles, job).score);
+});
+
+test('seniority is judged against the CV years, not an assumption', () => {
+  const junior = E.parseCV(CV);
+  const senior = Object.assign({}, junior, { yearsExperience: 8 });
+  const job = { id: 's', title: 'Senior .NET Developer', role: 'backend', roleLabel: 'باك إند', bucket: 'egypt', tags: ['C#'], postedAt: new Date().toISOString() };
+  assert.ok(E.matchJob(senior, job).parts.seniority > E.matchJob(junior, job).parts.seniority);
+});
