@@ -23,6 +23,52 @@ function makeJob(raw) {
   };
 }
 
+// Non-technical families. Each one is a section on the page, and the family id
+// is what goes into the `role` column, so the database needs no new column.
+// Order matters: "Sales Engineer" is a sales job; "Technical Support Engineer"
+// is caught by TECH_SUPPORT_RE first and stays technical.
+const FAMILY_RULES = [
+  ['sales', /(\bsales\b|telesales|tele-?sales|account executive|account manager|business development|inside sales|retail associate|retail sales|showroom|key account)/i],
+  ['admin', /(administrative|admin assistant|office admin|office manager|executive assistant|personal assistant|secretary|receptionist|front desk|data entry|back office|document control|office coordinator)/i],
+  ['customer-support', /(customer (service|support|care|success|experience|relations)|call cent(er|re)|contact cent(er|re)|support agent|customer agent|client support|customer advisor|help ?desk agent)/i],
+  ['operations', /(operations|logistics|supply chain|procurement|purchasing|inventory|storekeeper|warehouse (supervisor|manager|keeper)|dispatch|shipping|freight|customs|fleet|distribution)/i],
+  ['marketing', /(marketing|social media|content (creator|writer|specialist|manager)|copywriter|\bseo\b|\bsem\b|digital marketing|\bbrand\b|community manager|media buyer|public relations|growth)/i],
+  ['teaching', /(teacher|tutor|instructor|lecturer|teaching|trainer|education|academic|curriculum)/i],
+];
+
+// IT support says "support" but is a technical job: it must not land in the
+// customer-support section.
+const TECH_SUPPORT_RE = /(technical support|it support|it help|help ?desk|service desk|desktop support|application support|sysadmin|system admin)/i;
+
+const FAMILY_LABELS = {
+  sales: 'مبيعات',
+  admin: 'أدمن ومكتب',
+  'customer-support': 'دعم عملاء',
+  operations: 'عمليات ولوجستيك',
+  marketing: 'تسويق وسوشيال',
+  teaching: 'تدريس',
+};
+
+const TECH_ROLE_LABELS = {
+  backend: 'Backend',
+  frontend: 'Frontend',
+  fullstack: 'Full stack',
+  support: 'دعم فني / IT',
+  qa: 'QA',
+  data: 'Data / AI',
+  devops: 'DevOps / Cloud',
+  mobile: 'Mobile',
+  'other-tech': 'تقني (عام)',
+  other: 'غير مصنف',
+};
+
+// The family a title names, or null when it names none of them.
+function familyOf(title = '') {
+  if (TECH_SUPPORT_RE.test(title)) return null;
+  for (const [id, re] of FAMILY_RULES) if (re.test(title)) return id;
+  return null;
+}
+
 const ROLE_RULES = [
   ['support', /(support|help ?desk|service desk|desktop support|it specialist|it administrator|sysadmin|system admin|network admin|application support)/i],
   ['qa', /(\bqa\b|quality assurance|tester|testing|test automation|\bsdet\b)/i],
@@ -59,12 +105,21 @@ function locationBucket(job, cfg) {
 }
 
 function enrich(job, cfg) {
+  const family = familyOf(job.title);
+  const role = family || roleType(job.title);
   return {
     ...job,
-    role: roleType(job.title),
+    role,
+    roleLabel: (family ? FAMILY_LABELS : TECH_ROLE_LABELS)[role] || null,
+    // 'tech' or one of the six non-technical families. The filter and the page
+    // both read this instead of testing the title again.
+    category: family || 'tech',
     junior: isJunior(job.title),
     bucket: locationBucket(job, cfg),
   };
 }
 
-module.exports = { makeJob, enrich, roleType, isJunior, locationBucket };
+module.exports = {
+  makeJob, enrich, roleType, isJunior, locationBucket,
+  familyOf, FAMILY_RULES, FAMILY_LABELS, TECH_ROLE_LABELS,
+};
