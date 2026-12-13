@@ -54,7 +54,8 @@
               "keywords": ".NET developer",
               "location": "Egypt"
             }
-          ]
+          ],
+          "location": "Egypt"
         },
         {
           "code": "sa",
@@ -76,7 +77,8 @@
               "keywords": "technical support",
               "location": "Saudi Arabia"
             }
-          ]
+          ],
+          "location": "Saudi Arabia"
         },
         {
           "code": "ae",
@@ -98,7 +100,8 @@
               "keywords": "technical support",
               "location": "United Arab Emirates"
             }
-          ]
+          ],
+          "location": "United Arab Emirates"
         },
         {
           "code": "qa",
@@ -112,7 +115,8 @@
               "keywords": "technical support",
               "location": "Qatar"
             }
-          ]
+          ],
+          "location": "Qatar"
         },
         {
           "code": "kw",
@@ -126,7 +130,8 @@
               "keywords": "technical support",
               "location": "Kuwait"
             }
-          ]
+          ],
+          "location": "Kuwait"
         }
       ]
     },
@@ -152,6 +157,42 @@
         }
       ]
     }
+  },
+  "nonTech": {
+    "enabled": true,
+    "perRun": 2,
+    "categories": [
+      {
+        "id": "sales",
+        "label": "مبيعات",
+        "keywords": "sales"
+      },
+      {
+        "id": "admin",
+        "label": "أدمن ومكتب",
+        "keywords": "administrative"
+      },
+      {
+        "id": "customer-support",
+        "label": "دعم عملاء",
+        "keywords": "customer service"
+      },
+      {
+        "id": "operations",
+        "label": "عمليات ولوجستيك",
+        "keywords": "logistics"
+      },
+      {
+        "id": "marketing",
+        "label": "تسويق وسوشيال",
+        "keywords": "marketing"
+      },
+      {
+        "id": "teaching",
+        "label": "تدريس",
+        "keywords": "teacher"
+      }
+    ]
   },
   "locations": {
     "egypt": [
@@ -229,55 +270,50 @@
   },
   "noise": {
     "excludeTitle": [
-      "salesperson",
-      "sales manager",
-      "sales executive",
-      "sales representative",
-      "sales engineer",
-      "sales agent",
-      "sales specialist",
-      "account executive",
-      "account manager",
-      "business development",
-      "marketing",
-      "growth",
-      "recruiter",
-      "talent acquisition",
-      "customer success",
-      "customer service",
-      "customer support",
-      "call center",
-      "call centre",
-      "support agent",
       "nurse",
       "doctor",
-      "driver",
-      "warehouse",
       "accountant",
       "bookkeeper",
-      "finance",
       "payroll",
+      "auditor",
+      "compliance",
       "lawyer",
       "legal counsel",
       "paralegal",
-      "copywriter",
-      "content writer",
-      "social media",
-      "graphic designer",
-      "video editor",
-      "product manager",
-      "project manager",
-      "scrum master",
-      "office manager",
-      "executive assistant",
-      "teacher",
-      "tutor",
-      "translator",
-      "photographer",
+      "driver",
+      "warehouse",
       "chef",
       "barista",
       "cleaner",
-      "security guard"
+      "security guard",
+      "graphic designer",
+      "video editor",
+      "photographer",
+      "translator",
+      "product manager",
+      "project manager",
+      "scrum master",
+      "recruiter",
+      "talent acquisition",
+      "civil engineer",
+      "mechanical engineer",
+      "electrical engineer",
+      "site engineer",
+      "planning engineer",
+      "qs engineer",
+      "estimation engineer",
+      "technical office",
+      "hse",
+      "safety officer",
+      "bim",
+      "draftsman",
+      "structural",
+      "process engineer",
+      "production engineer",
+      "quality engineer",
+      "maintenance engineer",
+      "instrumentation",
+      "fabrication"
     ],
     "techSignals": [
       "developer",
