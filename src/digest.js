@@ -20,6 +20,12 @@ const ROLE_LABELS = {
   mobile: 'Mobile',
   'other-tech': 'تقني (عام)',
   other: 'غير مصنف',
+  sales: 'مبيعات',
+  admin: 'أدمن ومكتب',
+  'customer-support': 'دعم عملاء',
+  operations: 'عمليات ولوجستيك',
+  marketing: 'تسويق وسوشيال',
+  teaching: 'تدريس',
 };
 
 function escapeCell(value = '') {
