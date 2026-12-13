@@ -559,7 +559,8 @@ window.JH_CONFIG = {
     data: null,
     records: {},
     // CV state. Nothing leaves the browser unless the person taps an AI button.
-    cv: null, cvRec: null, ev: null, matchCache: {}, matches: null, cvAll: false,
+    cv: null, cvRec: null, ev: null, cvCheck: null, cvForce: false, cvErr: '',
+    matchCache: {}, matches: null, cvAll: false,
     minMatch: 0, ai: null, aiBusy: '', aiEval: null, rw: null,
   };
 
@@ -656,7 +657,7 @@ window.JH_CONFIG = {
         const hay = [j.title, j.company, j.location, j.roleLabel, (j.tags || []).join(' '), j.sourceName].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
-      if (state.minMatch && state.cv) {
+      if (state.minMatch && cvUsable()) {
         const m = matchFor(j);
         if (!m || !m.eligible || m.score < state.minMatch) return false;
       }
@@ -916,8 +917,8 @@ window.JH_CONFIG = {
       <div class="group">تاريخ النشر</div>
       <div class="kv">${chip('age', 0, 'أي وقت', state.age)}${chip('age', 1, 'آخر 24 ساعة', state.age)}${chip('age', 7, 'آخر أسبوع', state.age)}${chip('age', 30, 'آخر شهر', state.age)}</div>
       <div class="group">الترتيب</div>
-      <div class="kv">${chip('sort', 'newest', 'الأحدث', state.sort)}${chip('sort', 'oldest', 'الأقدم', state.sort)}${chip('sort', 'company', 'الشركة', state.sort)}${state.cv ? chip('sort', 'match', 'الأنسب لسي فيك', state.sort) : ''}</div>
-      ${state.cv ? `<div class="group">مطابقة سي فيك</div>
+      <div class="kv">${chip('sort', 'newest', 'الأحدث', state.sort)}${chip('sort', 'oldest', 'الأقدم', state.sort)}${chip('sort', 'company', 'الشركة', state.sort)}${cvUsable() ? chip('sort', 'match', 'الأنسب لسي فيك', state.sort) : ''}</div>
+      ${cvUsable() ? `<div class="group">مطابقة سي فيك</div>
       <div class="kv">${chip('minMatch', 0, 'كل حاجة', state.minMatch)}${chip('minMatch', 50, '50% وأكتر', state.minMatch)}${chip('minMatch', 70, '70% وأكتر', state.minMatch)}${chip('minMatch', 80, '80% وأكتر', state.minMatch)}</div>` : ''}
       <div class="sheet-actions"><button class="btn tonal" id="closeFilters">تمام</button></div>`;
     filtersSheet.showModal();
@@ -960,7 +961,7 @@ window.JH_CONFIG = {
     const c = e.target.closest('.chip[data-chip]');
     if (!c) return;
     if (c.dataset.chip === 'fit') {
-      if (!state.cv) { state.view = 'cv'; cvInput = true; render(); return; }
+      if (!cvUsable()) { state.view = 'cv'; cvInput = true; render(); return; }
       const on = !state.chips.fit;
       state.chips.fit = on;
       state.sort = on ? 'match' : 'newest';
@@ -1035,20 +1036,32 @@ window.JH_CONFIG = {
     } catch { return null; }
   }
 
+  // Everything below reads the CV in the browser: the evaluation, the ranking
+  // and the rewrite all run on this one parsed text, and nothing else.
   function applyCV(rec) {
     state.cvRec = rec || null;
-    state.cv = rec && rec.text ? CVEngine.parseCV(rec.text) : null;
-    state.ev = state.cv ? CVEngine.evaluate(state.cv) : null;
+    state.cv = null;
+    state.ev = null;
+    state.cvCheck = null;
+    if (rec && rec.text) {
+      const parsed = CVEngine.parseCVSafe(rec.text);
+      state.cv = parsed.cv;
+      state.cvCheck = parsed.check;
+      state.ev = parsed.check.ok || state.cvForce ? CVEngine.evaluate(parsed.cv) : null;
+    }
     state.matchCache = {};
     state.matches = null;
     state.aiEval = null;
   }
 
-  function saveCvText(text, source) {
-    const clean = String(text || '').replace(/\r/g, '').trim();
-    if (clean.length < 150) throw new Error('النص قصير أوي — اتأكد إن الملف اتقري كامل، أو الصق النص بإيدك.');
-    const stored = { text: clean, source: source || 'paste', updatedAt: new Date().toISOString() };
+  function saveCvText(text, source, name) {
+    const clean = CVEngine.sanitizeText(text);
+    if (clean.replace(/\s/g, '').length < 60) {
+      throw new Error('الملف مفيهوش نص يتقرا. يمكنه صورة (سكانر) أو PDF محمي — اعمل Export PDF من Word أو Google Docs، أو الصق النص.');
+    }
+    const stored = { text: clean, source: source || 'paste', name: name || '', updatedAt: new Date().toISOString() };
     localStorage.setItem(LS.cv, JSON.stringify(stored));
+    state.cvForce = false;
     applyCV(stored);
   }
 
@@ -1057,8 +1070,14 @@ window.JH_CONFIG = {
     applyCV(null);
   }
 
+  // A CV that could not be read must not drive the ranking either, or the match
+  // percentages are as made up as the score was.
+  function cvUsable() {
+    return !!(state.cv && (!state.cvCheck || state.cvCheck.ok || state.cvForce));
+  }
+
   function matchFor(job) {
-    if (!state.cv || !job) return null;
+    if (!cvUsable() || !job) return null;
     let m = state.matchCache[job.id];
     if (!m) { m = CVEngine.matchJob(state.cv, job); state.matchCache[job.id] = m; }
     return m;
@@ -1077,7 +1096,7 @@ window.JH_CONFIG = {
   }
 
   function matchBlock(job) {
-    if (!state.cv) {
+    if (!cvUsable()) {
       return '<div class="note-box">حط سي فيك مرة واحدة من تبويب "سي في"، وبعدها كل وظيفة هتظهر بنسبة مطابقتها لمهاراتك.</div>';
     }
     const m = matchFor(job);
@@ -1096,7 +1115,7 @@ window.JH_CONFIG = {
   }
 
   function allMatches() {
-    if (!state.cv) return [];
+    if (!cvUsable()) return [];
     if (!state.matches) {
       const jobs = (state.data && state.data.jobs) || [];
       state.matchesTotal = jobs.length;
@@ -1128,25 +1147,62 @@ window.JH_CONFIG = {
     const pdfjs = mod.default || mod;
     if (pdfjs.GlobalWorkerOptions) pdfjs.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
     const data = new Uint8Array(await file.arrayBuffer());
-    const doc = await pdfjs.getDocument({ data }).promise;
+    let doc;
+    try {
+      doc = await pdfjs.getDocument({ data, isEvalSupported: false }).promise;
+    } catch (err) {
+      const kind = (err && err.name) || '';
+      if (kind === 'PasswordException') throw new Error('الـPDF مقفول بكلمة سر. افتحه وشيل الحماية، أو الصق النص.');
+      if (kind === 'InvalidPDFException') throw new Error('الملف مش PDF سليم. لو معاك نسخة Word منه ارفعها، أو الصق النص.');
+      throw new Error('مش قادر أفتح الـPDF (' + ((err && err.message) || 'خطأ قراءة') + ').');
+    }
     const out = [];
     for (let p = 1; p <= doc.numPages; p += 1) {
       const page = await doc.getPage(p);
       const tc = await page.getTextContent();
-      let line = [];
-      let lastY = null;
-      const push = () => { const t = line.join('').replace(/\s+/g, ' ').trim(); if (t) out.push(t); line = []; };
-      for (const it of tc.items) {
-        const y = it.transform ? Math.round(it.transform[5]) : null;
-        if (lastY !== null && y !== null && Math.abs(y - lastY) > 2) push();
-        line.push(it.str || '');
-        if (it.hasEOL) push();
-        lastY = y;
-      }
-      push();
-      out.push('');
+      out.push(joinPageText(tc.items), '');
     }
-    return out.join('\n');
+    const text = out.join('\n');
+    if (!text.replace(/\s/g, '')) {
+      throw new Error('الـPDF ده صور مش نص (سكانر). اعمله Export PDF من Word أو Google Docs، أو الصق النص.');
+    }
+    return text;
+  }
+
+  // pdf.js hands back one item per run of glyphs, with no spacing of its own.
+  // Lines are rebuilt from the baseline and words are separated from the gap
+  // between item boxes, so "C#" and "SQL Server" survive instead of arriving
+  // glued together or split into one word per line.
+  function joinPageText(items) {
+    const rows = [];
+    let row = null;
+    const flush = () => { if (row && row.parts.length) rows.push(row); row = null; };
+    for (const it of items) {
+      const str = String(it.str == null ? '' : it.str);
+      const tr = it.transform || [1, 0, 0, 1, 0, 0];
+      const h = Math.abs(it.height || tr[3] || 10) || 10;
+      const x = tr[4];
+      const y = tr[5];
+      const w = it.width || 0;
+      if (!str) { if (it.hasEOL) flush(); continue; }
+      if (!row || Math.abs(y - row.y) > Math.max(2, h * 0.5)) {
+        flush();
+        row = { y, parts: [{ x, x1: x + w, str }] };
+      } else {
+        const prev = row.parts[row.parts.length - 1];
+        const needsSpace = (x - prev.x1) > Math.max(0.5, h * 0.15) && !/\s$/.test(prev.str) && !/^\s/.test(str);
+        row.parts.push({ x, x1: x + w, str: needsSpace ? ' ' + str : str });
+      }
+      if (it.hasEOL) flush();
+    }
+    flush();
+    return rows.map((r) => {
+      let parts = r.parts;
+      for (let i = 1; i < parts.length; i += 1) {
+        if (parts[i].x < parts[i - 1].x - 1) { parts = parts.slice().sort((a, b) => a.x - b.x); break; }
+      }
+      return parts.map((p) => p.str).join('').replace(/\s+/g, ' ').trim();
+    }).filter(Boolean).join('\n');
   }
 
   async function readDocxText(file) {
@@ -1247,6 +1303,7 @@ window.JH_CONFIG = {
           <button class="btn tonal" data-cv="pick" style="margin-top:10px">اختار ملف</button>
           <input type="file" id="cvFile" accept=".pdf,.docx,.txt,.md" hidden>
         </div>
+        ${state.cvErr ? `<div class="note-box" style="border-inline-start-color:var(--error)">${esc(state.cvErr)}</div>` : ''}
         <div class="group">أو الصق النص</div>
         <textarea id="cvPaste" style="min-height:150px" placeholder="الصق نص السي في هنا"></textarea>
         <div class="sheet-actions">
@@ -1270,9 +1327,70 @@ window.JH_CONFIG = {
       ${good}${fixes}`;
   }
 
+  // Which CV the evaluation and the ranking are reading, in the person's own
+  // terms: the file, how much text came out of it, the roles and years it
+  // states, and the skills it gave up.
+  function cvSourceHtml() {
+    const rec = state.cvRec || {};
+    const from = rec.source === 'file' ? 'مقروء من ملف' : 'ملصوق كنص';
+    const when = rec.updatedAt ? new Date(rec.updatedAt).toLocaleDateString('ar-EG') : '';
+    const titles = (state.cv.titles || []).slice(0, 3);
+    const yrs = state.cv.yearsExperience || 0;
+    const top = state.cv.skills.slice().sort((a, b) => b.w - a.w).slice(0, 14);
+    return `
+      <div class="account-card">
+        <h3>سي فيك</h3>
+        <p>${rec.name ? '<b dir="ltr">' + esc(rec.name) + '</b> · ' : ''}${from} · ${state.cv.words} كلمة · ${state.cv.skills.length} مهارة${when ? ' · آخر تحديث ' + when : ''}</p>
+        <div class="group">التقييم والترشيح مبنيين على ده بالظبط</div>
+        <div class="kv" dir="auto">${titles.length ? esc(titles.join(' · ')) : 'مفيش مسميات وظيفية واضحة في النص'}</div>
+        <div class="kv">${yrs ? 'خبرة حوالي ' + yearsLabel(yrs) + ' (من تواريخ الخبرة في السي في)' : 'مفيش تواريخ خبرة واضحة في السي في'}</div>
+        <div>${top.map((x) => `<span class="skillchip hit">${esc(x.label)}</span>`).join('')}</div>
+        <div class="sheet-actions">
+          <button class="btn outline" data-cv="replace">استبدال</button>
+          <button class="btn text" data-cv="clear">مسح</button>
+        </div>
+      </div>`;
+  }
+
+  function yearsLabel(n) {
+    if (n === 1) return 'سنة واحدة';
+    if (n === 2) return 'سنتين';
+    if (n <= 10) return n + ' سنين';
+    return n + ' سنة';
+  }
+
+  const UNREADABLE = {
+    empty: 'الملف مفيهوش نص خالص — يا إما صورة (سكانر)، يا إما PDF محمي بكلمة سر.',
+    short: 'النص اللي طلع من الملف قصير أوي، يعني الصفحة اتقريت جزء منها بس.',
+    noskills: 'النص طلع من الملف، بس مفيش أي مهارة تقنية معروفة جواه. بيحصل لما خطوط الـPDF مش متعرّفة، أو لما المهارات تكون جوه صورة أو رسم.',
+  };
+
+  // A CV that reads as nothing is a broken read, not a CV with no skills, so it
+  // gets said plainly instead of being turned into a 0-skill score.
+  function cvUnreadableHtml() {
+    const c = state.cvCheck;
+    const rec = state.cvRec || {};
+    return `
+      <div class="account-card">
+        <h3>مقدرتش أقرا السي في</h3>
+        <p>${esc(UNREADABLE[c.reason] || UNREADABLE.noskills)}</p>
+        <div class="kv">${rec.name ? '<b dir="ltr">' + esc(rec.name) + '</b> · ' : ''}${c.words} كلمة و ${c.skills} مهارة اتقروا فعلاً</div>
+        <div class="note-box" style="border-inline-start-color:var(--error)">عشان كده مش بحسبلك سكور: سكور على نص ناقص بيطلع غلط ومش عادل للسي في بتاعك.</div>
+        <div class="group">الصق نص السي في هنا وأنا أكمّل عليه</div>
+        <textarea id="cvPaste" style="min-height:150px" placeholder="الصق نص السي في هنا"></textarea>
+        <div class="sheet-actions">
+          <button class="btn tonal" data-cv="savepaste">احفظ النص ده</button>
+          <button class="btn outline" data-cv="pick">اختار ملف تاني</button>
+          <button class="btn text" data-cv="force">كمّل بالتقييم برضه</button>
+        </div>
+        <input type="file" id="cvFile" accept=".pdf,.docx,.txt,.md" hidden>
+      </div>`;
+  }
+
   function renderCV() {
     meta.innerHTML = '';
     if (!state.cv || cvInput) { main.innerHTML = cvInputHtml(); return; }
+    if (state.cvCheck && !state.cvCheck.ok && !state.cvForce) { main.innerHTML = cvUnreadableHtml(); return; }
 
     const ev = state.ev;
     const g = ev.grade;
@@ -1299,17 +1417,9 @@ window.JH_CONFIG = {
       </button>`).join('');
 
     const conf = state.ai || AI_DEFAULT;
-    const when = state.cvRec && state.cvRec.updatedAt ? new Date(state.cvRec.updatedAt) : null;
 
     main.innerHTML = `
-      <div class="account-card">
-        <h3>سي فيك</h3>
-        <p>${state.cvRec && state.cvRec.source === 'file' ? 'مقروء من ملف' : 'ملصوق كنص'} · ${state.cv.words} كلمة · ${state.cv.skills.length} مهارة${when ? ' · آخر تحديث ' + when.toLocaleDateString('ar-EG') : ''}</p>
-        <div class="sheet-actions">
-          <button class="btn outline" data-cv="replace">استبدال</button>
-          <button class="btn text" data-cv="clear">مسح</button>
-        </div>
-      </div>
+      ${cvSourceHtml()}
 
       <div class="account-card">
         <h3>تقييم السي في</h3>
@@ -1354,14 +1464,17 @@ window.JH_CONFIG = {
   // ── CV: actions ─────────────────────────────────────────
   async function onCvFile(file) {
     const drop = document.querySelector('.drop');
+    state.cvErr = '';
+    cvInput = true;
     if (drop) drop.innerHTML = '<b><span class="spin"></span> بيقرا الملف…</b><div>' + esc(file.name) + '</div>';
     try {
       const text = await readCvFile(file);
-      saveCvText(text, 'file');
+      saveCvText(text, 'file', file.name || '');
       cvInput = false;
       render();
     } catch (err) {
-      if (drop) drop.innerHTML = '<b>مش قادر أقرا الملف</b><div>' + esc(err.message) + '</div><div style="margin-top:8px">جرّب تلصق النص تحت.</div>';
+      state.cvErr = (err && err.message) || 'مش قادر أقرا الملف.';
+      renderCV();
     }
   }
 
@@ -1421,7 +1534,7 @@ window.JH_CONFIG = {
     if (act === 'replace') { cvInput = true; renderCV(); return; }
     if (act === 'cancel') { cvInput = false; renderCV(); return; }
     if (act === 'savepaste') {
-      try { saveCvText($('#cvPaste').value, 'paste'); cvInput = false; render(); }
+      try { saveCvText($('#cvPaste').value, 'paste', ''); cvInput = false; render(); }
       catch (err) { alert(err.message); }
       return;
     }
@@ -1429,6 +1542,7 @@ window.JH_CONFIG = {
       if (confirm('تمسح السي في من المتصفح ده؟')) { clearCv(); cvInput = false; render(); }
       return;
     }
+    if (act === 'force') { state.cvForce = true; applyCV(state.cvRec); renderCV(); return; }
     if (act === 'all') { state.cvAll = !state.cvAll; renderCV(); return; }
     if (act === 'allmatches') {
       state.view = 'jobs'; state.sort = 'match'; state.minMatch = 0; state.limit = 40;
@@ -1484,7 +1598,7 @@ window.JH_CONFIG = {
   function openRewrite(jobId) {
     const job = ((state.data && state.data.jobs) || []).find((x) => x.id === jobId);
     if (!job) return;
-    if (!state.cv) { state.view = 'cv'; cvInput = true; render(); return; }
+    if (!cvUsable()) { state.view = 'cv'; cvInput = true; render(); return; }
     const lite = CVEngine.tailorLite(state.cv, job);
     state.rw = { job, text: lite.text, mode: 'lite' };
     paintRewrite(lite.gaps.length ? 'الفجوات اللي في الإعلان ومش في سي فيك: ' + lite.gaps.join('، ') : '');
