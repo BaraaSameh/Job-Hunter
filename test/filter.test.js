@@ -51,9 +51,11 @@ test('locations land in the right bucket', () => {
 
 test('filter keeps a wide technical range and drops noise', () => {
   assert.equal(keep(job(), cfg).keep, true);
-  assert.equal(keep(job({ title: 'Account Executive' }), cfg).keep, false);
+  assert.equal(keep(job({ title: 'Nurse' }), cfg).keep, false);
   assert.equal(keep(job({ title: 'Backend Engineer', location: 'USA Only' }), cfg).keep, false);
   assert.equal(keep(job({ title: 'Warehouse Operator', location: 'Cairo, Egypt' }), cfg).keep, false);
+  // Non-technical titles now have sections of their own: kept, not noise.
+  assert.equal(keep(job({ title: 'Account Executive' }), cfg).keep, true);
 });
 
 test('duplicates from two boards collapse to one', () => {
