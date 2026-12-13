@@ -43,6 +43,9 @@ function keep(job, cfg) {
   if (isNoise(job, cfg)) return { keep: false, reason: 'noise' };
   if (job.bucket === 'blocked') return { keep: false, reason: 'blocked-location' };
   if (job.bucket === 'other') return { keep: false, reason: 'other-location' };
+  // A title that names one of the non-technical families is what those sections
+  // exist for, so the tech-word test below does not apply to it.
+  if (job.category && job.category !== 'tech') return { keep: true, reason: 'ok' };
   const local = job.bucket === 'egypt' || job.bucket === 'gulf';
   if (!titleHasTech(job, cfg)) {
     const bodyHits = techScore(job, cfg);
