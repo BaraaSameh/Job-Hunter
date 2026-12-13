@@ -45,6 +45,9 @@ jobs:
       - name: Fetch, filter, push
         env:
           JOBHUNTER_JOOBLE: ${{ steps.jooble.outputs.run }}
+          # التشغيل بإيدك بيجيب الأقسام الستة كلها مرة واحدة، والدورات العادية
+          # بتلف على قسمين كل دورة (شوف categoriesForRun في src/sources/index.js).
+          JOBHUNTER_CATEGORIES: ${{ github.event_name == 'workflow_dispatch' && 'all' || '' }}
           # مفتاح لكل بلد. اللي مش موجود، البلد بتاعه بيتخطى والباقي بيكمل.
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}   # مصر
           JOOBLE_KEY_SA: ${{ secrets.JOOBLE_KEY_SA }}     # السعودية
