@@ -447,6 +447,9 @@
     devops: 0.5, 'other-tech': 0.52, mobile: 0.4, frontend: 0.4, other: 0.2,
   };
 
+  // Family ids that live in the same `role` column as the technical roles.
+  const NON_TECH_ROLES = ['sales', 'admin', 'customer-support', 'operations', 'marketing', 'teaching'];
+
   const SENIOR_RE = /\b(senior|sr\.?|lead|head|principal|staff|manager|director|architect|vp|chief|expert)\b/i;
   const JUNIOR_RE = /\b(junior|jr\.?|intern|internship|graduate|trainee|entry[-\s]?level|fresh)\b/i;
 
@@ -484,7 +487,9 @@
     const where = [job && job.location, job && job.company].filter(Boolean).join(' ');
     const reasons = [];
     if (SENIOR_RE.test(title)) reasons.push('المسمى senior / lead / manager');
-    if (NOISE_TITLE.test(title)) reasons.push('مش وظيفة تقنية');
+    // The page has non-technical sections, but the CV ranking stays technical:
+    // a sales or teaching posting is never a match for a developer's CV.
+    if ((job && NON_TECH_ROLES.indexOf(job.role) !== -1) || NOISE_TITLE.test(title)) reasons.push('مش وظيفة تقنية');
     else if (job && job.role === 'other') reasons.push('مش وظيفة تقنية');
     if (BLOCKED_REGION.test(title + ' ' + where)) reasons.push('مش مفتوحة لمصر');
     if (job && (job.bucket === 'blocked' || job.bucket === 'other')) reasons.push('موقع مش متاح');
