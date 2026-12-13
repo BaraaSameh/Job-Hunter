@@ -190,6 +190,50 @@
     return { email, phone, linkedin, github, portfolio, name };
   }
 
+  // ── text hygiene ─────────────────────────────────────────
+  // PDF text arrives with invisible junk: zero-width spaces inside words,
+  // non-breaking spaces, soft hyphens left at wrapped line ends. Any of them
+  // makes "C#" stop looking like "C#", so the text is cleaned once, before
+  // anything reads it.
+  const ZERO_WIDTH = /[\u200B-\u200F\u202A-\u202E\u2060\uFEFF\u00AD]/g;
+
+  function sanitizeText(input) {
+    let t = String(input == null ? '' : input);
+    t = t.replace(/\r\n?/g, '\n').replace(ZERO_WIDTH, '');
+    t = t.replace(/[\u00A0\u2007\u202F]/g, ' ');
+    // A word broken across lines: "maintain-\nability" is one word.
+    t = t.replace(/([A-Za-z])-\n\s*([a-z])/g, '$1$2');
+    t = t.replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n');
+    return t.replace(/\n{3,}/g, '\n\n').trim();
+  }
+
+  // Some PDFs give every glyph its own word: "T E C H N I C A L  S K I L L S".
+  // Only used as a retry after a normal read found no skills at all.
+  function repairLetterSpacing(text) {
+    const lines = String(text || '').split('\n').map((line) => {
+      const parts = line.trim().split(/\s+/).filter(Boolean);
+      if (parts.length < 6) return line;
+      const singles = parts.filter((p) => p.length <= 2).length;
+      return singles / parts.length >= 0.6 ? parts.join('') : line;
+    });
+    return lines.join('\n');
+  }
+
+  // ── did the file actually come through? ──────────────────
+  // A CV that scores 0 on every skill is a reading failure, not a CV with no
+  // skills. This says so, and the page shows it instead of a score.
+  const MIN_CV_WORDS = 120;
+
+  function extractionCheck(cv) {
+    const words = cv && cv.words ? cv.words : 0;
+    const skills = cv && cv.skillIds ? cv.skillIds.length : 0;
+    const chars = cv && cv.raw ? cv.raw.replace(/\s/g, '').length : 0;
+    if (!chars) return { ok: false, reason: 'empty', words, skills };
+    if (words < MIN_CV_WORDS) return { ok: false, reason: 'short', words, skills };
+    if (!skills) return { ok: false, reason: 'noskills', words, skills };
+    return { ok: true, reason: '', words, skills };
+  }
+
   function parseCV(text) {
     const raw = String(text || '').replace(/\r/g, '');
     const words = raw.trim() ? raw.trim().split(/\s+/).length : 0;
@@ -205,13 +249,90 @@
     const actionStart = bullets.filter((b) => ACTION_VERBS.includes(String(b).split(/\s+/)[0].toLowerCase().replace(/[^a-z]/g, ''))).length;
     const avgWords = bullets.length ? Math.round(bullets.reduce((n, b) => n + b.split(/\s+/).length, 0) / bullets.length) : 0;
     const years = (raw.match(/\b(19|20)\d{2}\b/g) || []).length;
+    const titles = titlesOf(raw, sections);
 
     return {
       raw, words, bullets, sections: Object.keys(sections), sectionText: sections,
       contact, skills, skillIds: skills.map((s) => s.id),
       metrics, weak, firstPerson, actionStart, avgWords, years,
+      titles, roles: rolesOf(sections, titles), yearsExperience: yearsInExperience(sections),
       has: (key) => Boolean(sections[key]),
     };
+  }
+
+  // Parse, and if the first read found no tech vocabulary at all, try the text
+  // with letter-spaced runs closed up before deciding the file was unreadable.
+  function parseCVSafe(text) {
+    const clean = sanitizeText(text);
+    let cv = parseCV(clean);
+    let check = extractionCheck(cv);
+    let repaired = false;
+    if (!check.ok && check.reason === 'noskills') {
+      const alt = repairLetterSpacing(clean);
+      if (alt !== clean) {
+        const retry = parseCV(alt);
+        const altCheck = extractionCheck(retry);
+        if (altCheck.ok) { cv = retry; check = altCheck; repaired = true; }
+      }
+    }
+    return { cv, check, repaired };
+  }
+
+  // Role phrases the CV itself uses, so job ranking runs on this CV and not on
+  // an assumed profile. Headline first, then each experience heading.
+  const ROLE_PHRASE = /((?:[A-Z.][A-Za-z.&#/+\-]*\s+){0,3}(?:Engineer|Developer|Programmer|Instructor|Trainer|Specialist|Analyst|Architect|Consultant|Lead))\b/;
+
+  function titlesOf(text, sections) {
+    const out = [];
+    const add = (t) => {
+      const s = String(t || '').replace(/\s+/g, ' ').replace(/[|,\s]+$/, '').trim();
+      if (s && s.length >= 4 && s.length <= 54 && !out.some((x) => x.toLowerCase() === s.toLowerCase())) out.push(s);
+    };
+    const lines = String(text || '').split('\n').map((l) => l.trim()).filter(Boolean);
+    for (const line of lines.slice(0, 8)) {
+      if (/^(summary|profile|about)/i.test(line)) break;
+      if (ROLE_PHRASE.test(line) && !/\d{4}\s*[-–]/.test(line)) { add((line.match(ROLE_PHRASE) || [])[0]); break; }
+    }
+    const exp = sections && sections.experience ? sections.experience : '';
+    for (const line of exp.split('\n')) {
+      const t = line.trim();
+      if (!t || t.length > 110 || /^[•▪◦‣·*]/.test(t)) continue;
+      const m = t.match(ROLE_PHRASE);
+      if (m) add(m[0]);
+    }
+    return out.slice(0, 8);
+  }
+
+  const ROLE_MAP = [
+    ['backend', /back[-\s]?end/i],
+    ['fullstack', /full[-\s]?stack/i],
+    ['frontend', /front[-\s]?end/i],
+    ['support', /(it|technical|desktop)\s+support|help\s*desk/i],
+    ['qa', /quality\s+assurance|\bqa\b|tester|testing/i],
+    ['devops', /devops|\bsre\b/i],
+    ['data', /data\s+(engineer|analyst|scientist)|machine\s+learning/i],
+    ['mobile', /(mobile|android|ios)\s+(developer|engineer)/i],
+  ];
+
+  // Only the CV's own role phrases and its summary, so a stray "frontend
+  // integration" inside one bullet cannot reclassify the whole CV.
+  function rolesOf(sections, titles) {
+    const summary = sections && sections.summary ? sections.summary : '';
+    const hay = [summary, (titles || []).join('\n')].join('\n');
+    const out = [];
+    for (const [role, re] of ROLE_MAP) if (re.test(hay)) out.push(role);
+    return out;
+  }
+
+  // Years of work shown in the CV: earliest year inside Experience to now.
+  // 0 means the CV does not say, and nothing is assumed in its place.
+  function yearsInExperience(sections) {
+    const exp = sections && sections.experience ? sections.experience : '';
+    if (!exp) return 0;
+    const nowYear = new Date().getFullYear();
+    const found = (exp.match(/\b(19|20)\d{2}\b/g) || []).map(Number).filter((y) => y >= 1985 && y <= nowYear + 1);
+    if (!found.length) return 0;
+    return Math.max(0, Math.min(45, nowYear - Math.min(...found)));
   }
 
   // ── evaluation ───────────────────────────────────────────
@@ -396,10 +517,17 @@
       reasons.push('الإعلان مش مكتوب فيه تقنيات، فالمطابقة على المسمى بس');
     }
 
-    const roleScore = ROLE_FIT[job.role] != null ? ROLE_FIT[job.role] : 0.4;
+    const roleBase = ROLE_FIT[job.role] != null ? ROLE_FIT[job.role] : 0.4;
+    // A track the CV itself shows ranks above the same posting for a CV that
+    // never mentions that track. Read from the CV, never from a stored profile.
+    const cvRoles = cv.roles || [];
+    const roleScore = cvRoles.includes(job.role) ? Math.min(1, roleBase + 0.08) : roleBase;
+    const cvYears = cv.yearsExperience || 0;
     let senScore = 0.85;
-    if (SENIOR_RE.test(job.title || '')) { senScore = 0.25; reasons.push('المسمى senior/lead وانت لسه junior'); }
-    else if (JUNIOR_RE.test(job.title || '')) { senScore = 1; reasons.push('junior / تدريب'); }
+    if (SENIOR_RE.test(job.title || '')) {
+      senScore = cvYears >= 5 ? 0.7 : 0.25;
+      reasons.push(cvYears && cvYears < 5 ? `المسمى senior/lead وسي فيك بيقول ${cvYears} سنة خبرة` : 'المسمى senior/lead');
+    } else if (JUNIOR_RE.test(job.title || '')) { senScore = 1; reasons.push('junior / تدريب'); }
 
     const locScore = { egypt: 1, gulf: 0.9, worldwide: 0.8, 'remote-unknown': 0.7 }[job.bucket] || 0.5;
 
@@ -572,6 +700,7 @@
 
   return {
     SKILLS, SKILL_BY_ID, detectSkills, detectSkillIds,
+    sanitizeText, repairLetterSpacing, extractionCheck, parseCVSafe, MIN_CV_WORDS,
     parseCV, evaluate, matchJob, rankJobs, matchLabel, gradeOf,
     eligibility, companyQuality, SENIOR_RE, NOISE_TITLE, BLOCKED_REGION,
     tailorLite, buildEvaluatePrompt, buildRewritePrompt, extractJson,
