@@ -116,6 +116,12 @@ a { color: inherit; }
   border-radius: 18px; font-weight: 700;
 }
 .section-pill .n { opacity: .7; font-size: 12px; margin-inline-start: 6px; }
+/* second row: job families (تقني / مبيعات / أدمن / ...) */
+.sections.families { padding-top: 0; }
+.sections.families .section-pill { height: 36px; padding: 0 14px; font-size: 13px; border-radius: 14px; }
+.sections.families .section-pill[aria-selected="true"] { border-radius: 12px; }
+/* wide screens have room to show every family at once */
+@media (min-width: 760px) { .sections.families { flex-wrap: wrap; overflow: visible; } }
 
 /* ── search + chips ──────────────────────────────────── */
 .searchbar { position: relative; margin-bottom: 10px; }
@@ -337,6 +343,17 @@ select.ai-input { appearance: none; }
     <button class="section-pill" role="tab" data-bucket="worldwide">ريموت عالمي <span class="n" data-count="worldwide"></span></button>
   </nav>
 
+  <nav class="sections families" id="families" role="tablist" aria-label="مجال الشغل">
+    <button class="section-pill" role="tab" data-family="all" aria-selected="true">كل المجالات <span class="n" data-fcount="all"></span></button>
+    <button class="section-pill" role="tab" data-family="tech">تقني <span class="n" data-fcount="tech"></span></button>
+    <button class="section-pill" role="tab" data-family="sales">مبيعات <span class="n" data-fcount="sales"></span></button>
+    <button class="section-pill" role="tab" data-family="admin">أدمن ومكتب <span class="n" data-fcount="admin"></span></button>
+    <button class="section-pill" role="tab" data-family="customer-support">دعم عملاء <span class="n" data-fcount="customer-support"></span></button>
+    <button class="section-pill" role="tab" data-family="operations">عمليات ولوجستيك <span class="n" data-fcount="operations"></span></button>
+    <button class="section-pill" role="tab" data-family="marketing">تسويق وسوشيال <span class="n" data-fcount="marketing"></span></button>
+    <button class="section-pill" role="tab" data-family="teaching">تدريس <span class="n" data-fcount="teaching"></span></button>
+  </nav>
+
   <div class="searchbar">
     <input id="q" type="search" placeholder="دور بالاسم أو الشركة أو الكلمة (مثال: .NET)" autocomplete="off">
     <span class="lens">⌕</span>
@@ -546,9 +563,36 @@ window.JH_CONFIG = {
     'remote-unknown': { label: 'ريموت', cls: 'loc-worldwide' },
   };
 
+  // Job families. `role` in the database carries either a technical role
+  // (backend, support, qa ...) or one of the six non-technical family ids, so
+  // the family pills are a filter over that one column.
+  const TECH_ROLES = ['backend', 'frontend', 'fullstack', 'support', 'qa', 'data', 'devops', 'mobile', 'other-tech', 'other'];
+  const FAMILY = {
+    tech:               { label: 'تقني',            roles: TECH_ROLES },
+    sales:              { label: 'مبيعات',          roles: ['sales'] },
+    admin:              { label: 'أدمن ومكتب',      roles: ['admin'] },
+    'customer-support': { label: 'دعم عملاء',       roles: ['customer-support'] },
+    operations:         { label: 'عمليات ولوجستيك', roles: ['operations'] },
+    marketing:          { label: 'تسويق وسوشيال',   roles: ['marketing'] },
+    teaching:           { label: 'تدريس',           roles: ['teaching'] },
+  };
+  const ROLE_LABEL = {
+    backend: 'Backend', frontend: 'Frontend', fullstack: 'Full stack',
+    support: 'دعم فني / IT', qa: 'QA', data: 'Data / AI', devops: 'DevOps / Cloud',
+    mobile: 'Mobile', 'other-tech': 'تقني (عام)', other: 'غير مصنف',
+    sales: 'مبيعات', admin: 'أدمن ومكتب', 'customer-support': 'دعم عملاء',
+    operations: 'عمليات ولوجستيك', marketing: 'تسويق وسوشيال', teaching: 'تدريس',
+  };
+  const familyOfJob = (j) => {
+    const role = (j && j.role) || 'other';
+    return Object.keys(FAMILY).find((k) => FAMILY[k].roles.includes(role)) || 'tech';
+  };
+  const roleLabelOf = (j) => (j && (j.roleLabel || ROLE_LABEL[j.role])) || '';
+
   const state = {
     view: 'jobs',
     bucket: 'all',
+    family: 'all',
     q: '',
     chips: { junior: false, fresh: false, saved: false, applied: false },
     role: 'all',
@@ -645,6 +689,7 @@ window.JH_CONFIG = {
 
     let out = jobs.filter((j) => {
       if (state.bucket !== 'all' && j.bucket !== state.bucket) return false;
+      if (state.family !== 'all' && familyOfJob(j) !== state.family) return false;
       if (state.role !== 'all' && j.role !== state.role) return false;
       if (state.source !== 'all' && j.source !== state.source) return false;
       if (state.chips.junior && !j.junior) return false;
@@ -654,7 +699,7 @@ window.JH_CONFIG = {
       if (cutoff && t < cutoff) return false;
       if (ageCut && t < ageCut) return false;
       if (q) {
-        const hay = [j.title, j.company, j.location, j.roleLabel, (j.tags || []).join(' '), j.sourceName].join(' ').toLowerCase();
+        const hay = [j.title, j.company, j.location, roleLabelOf(j), (j.tags || []).join(' '), j.sourceName].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
       if (state.minMatch && cvUsable()) {
@@ -685,6 +730,7 @@ window.JH_CONFIG = {
         <div class="co" dir="auto">${esc(j.company || 'شركة مش مذكورة')}</div>
         <div class="row">
           <span class="pill ${b.cls}" dir="auto">${esc(j.location || b.label)}</span>
+          ${familyOfJob(j) !== 'tech' ? `<span class="pill" dir="auto">${esc(FAMILY[familyOfJob(j)].label)}</span>` : ''}
           <span class="pill" dir="auto">${esc(j.sourceName || j.source || '')}</span>
           ${j.junior ? '<span class="pill fresh">junior</span>' : ''}
           ${stMeta ? `<span class="status-tag" style="color:${stMeta.color};background:color-mix(in srgb, ${stMeta.color} 15%, transparent)">${stMeta.label}</span>` : ''}
@@ -715,11 +761,19 @@ window.JH_CONFIG = {
     const counts = { egypt: 0, gulf: 0, worldwide: 0 };
     all.forEach((j) => { if (counts[j.bucket] != null) counts[j.bucket] += 1; });
 
-    document.querySelectorAll('.section-pill').forEach((p) => {
+    document.querySelectorAll('#sections .section-pill').forEach((p) => {
       const b = p.dataset.bucket;
       const n = p.querySelector('.n');
       n.textContent = b === 'all' ? all.length : (counts[b] || 0);
       p.setAttribute('aria-selected', String(b === state.bucket));
+    });
+
+    const famCounts = { all: all.length };
+    all.forEach((j) => { const f = familyOfJob(j); famCounts[f] = (famCounts[f] || 0) + 1; });
+    document.querySelectorAll('#families .section-pill').forEach((p) => {
+      const f = p.dataset.family;
+      p.querySelector('.n').textContent = famCounts[f] || 0;
+      p.setAttribute('aria-selected', String(f === state.family));
     });
 
     const gen = state.data && state.data.generatedAt ? new Date(state.data.generatedAt) : null;
@@ -729,7 +783,16 @@ window.JH_CONFIG = {
       + (gen ? `<span>آخر تحديث ${gen.toLocaleString('ar-EG', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}</span>` : '');
 
     if (!list.length) {
-      main.innerHTML = emptyState('مفيش نتايج بالفلاتر دي', 'جرّب تشيل فلتر أو تدور بكلمة أوسع.');
+      // A family the ingest has not filled yet reads differently from a filter
+      // that simply hid everything.
+      if (state.family !== 'all' && !(famCounts[state.family] > 0)) {
+        main.innerHTML = emptyState(
+          `${FAMILY[state.family].label}: لسه مفيش وظايف`,
+          'القسم ده بيتجاب من Jooble بالتبادل (قسمين كل دورة)، فأول تحديث بعد النشر هيملاه. استنى الدورة الجاية أو شوف قسم تاني.',
+        );
+      } else {
+        main.innerHTML = emptyState('مفيش نتايج بالفلاتر دي', 'جرّب تشيل فلتر أو تدور بكلمة أوسع.');
+      }
       return;
     }
     const slice = list.slice(0, state.limit);
@@ -902,7 +965,7 @@ window.JH_CONFIG = {
   const filtersSheet = $('#filtersSheet');
   function openFilters() {
     const roleMap = {};
-    ((state.data && state.data.jobs) || []).forEach((j) => { if (j.role) roleMap[j.role] = j.roleLabel || j.role; });
+    ((state.data && state.data.jobs) || []).forEach((j) => { if (j.role) roleMap[j.role] = roleLabelOf(j) || j.role; });
     const roles = Object.keys(roleMap);
     const sources = [...new Set(((state.data && state.data.jobs) || []).map((j) => j.sourceName || j.source).filter(Boolean))];
     const chip = (key, value, label, current) => `<button class="chip" data-f="${key}" data-v="${esc(value)}" aria-pressed="${String(current === value)}">${esc(label)}</button>`;
@@ -939,13 +1002,13 @@ window.JH_CONFIG = {
 
   // ── wiring ───────────────────────────────────────────────
   function savePrefs() {
-    const { bucket, role, source, age, sort, chips, minMatch } = state;
-    localStorage.setItem(LS.prefs, JSON.stringify({ bucket, role, source, age, sort, chips, minMatch }));
+    const { bucket, family, role, source, age, sort, chips, minMatch } = state;
+    localStorage.setItem(LS.prefs, JSON.stringify({ bucket, family, role, source, age, sort, chips, minMatch }));
   }
   function loadPrefs() {
     try {
       const p = JSON.parse(localStorage.getItem(LS.prefs) || '{}');
-      Object.assign(state, { bucket: p.bucket || 'all', role: p.role || 'all', source: p.source || 'all', age: p.age || 0, sort: p.sort || 'newest', minMatch: p.minMatch || 0 });
+      Object.assign(state, { bucket: p.bucket || 'all', family: p.family || 'all', role: p.role || 'all', source: p.source || 'all', age: p.age || 0, sort: p.sort || 'newest', minMatch: p.minMatch || 0 });
       if (p.chips) Object.assign(state.chips, p.chips);
     } catch { /* ignore */ }
   }
@@ -954,6 +1017,13 @@ window.JH_CONFIG = {
     const p = e.target.closest('.section-pill');
     if (!p) return;
     state.bucket = p.dataset.bucket;
+    state.limit = 40;
+    savePrefs(); render();
+  });
+  $('#families').addEventListener('click', (e) => {
+    const p = e.target.closest('.section-pill');
+    if (!p) return;
+    state.family = p.dataset.family;
     state.limit = 40;
     savePrefs(); render();
   });
