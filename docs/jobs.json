@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T16:37:37.577Z",
-  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T07:56:42.026Z",
+  "date": "2026-12-16",
   "stats": {
-    "collected": 1815,
+    "collected": 1804,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 413,
+        "count": 402,
         "error": null
       },
       {
@@ -49,26 +49,312 @@
       }
     ]
   },
-  "count": 238,
-  "newCount": 20,
+  "count": 225,
+  "newCount": 16,
   "jobs": [
     {
-      "id": "9af728acd3e1",
-      "title": "Senior Software Engineer - JavaScript/Vue (UK Remote)",
-      "company": "Dayshape",
-      "role": "frontend",
-      "roleLabel": "Frontend",
+      "id": "11266a4d3ff2",
+      "title": "Senior Product Engineer",
+      "company": "prolific",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
       "junior": false,
       "bucket": "worldwide",
-      "location": "UK Remote",
-      "remote": false,
+      "location": "Remote",
+      "remote": true,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dayshape/senior-software-engineer-javascript-vue-uk-remote-104670",
-      "postedAt": "2026-12-15T15:40:19.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-240577",
+      "postedAt": "2026-12-16T06:55:28.000Z",
       "salary": null,
       "tags": [
         "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f10527686770",
+      "title": "Director, Integrated Marketing - Germany",
+      "company": "life360",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/life360/remote-director-integrated-marketing-germany-408036",
+      "postedAt": "2026-12-16T06:55:28.000Z",
+      "salary": null,
+      "tags": [
+        "Marketing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "470855ef1445",
+      "title": "Technical Support Specialist",
+      "company": "Sugarai",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "UK - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sugarai/remote-technical-support-specialist-472944",
+      "postedAt": "2026-12-16T06:40:15.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Experience"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "77447307b275",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-57564",
+      "postedAt": "2026-12-16T06:31:51.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f9fa8561f698",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-131187",
+      "postedAt": "2026-12-16T06:31:51.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9b3a9436cdb3",
+      "title": "SEO Specialist",
+      "company": "TransPerfect",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/transperfect/remote-seo-specialist-berlin-145852",
+      "postedAt": "2026-12-16T06:31:51.000Z",
+      "salary": null,
+      "tags": [
+        "Project Management",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2682008a7597",
+      "title": "Account Executive Enterprise",
+      "company": "Livestorm",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/livestorm/remote-account-executive-enterprise-paris-146240",
+      "postedAt": "2026-12-16T06:31:49.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f70c21f8aa65",
+      "title": "Senior Customer Engineer Middle East, Oil & Gas",
+      "company": "Armada",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "UAE",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/162287-senior-customer-engineer-middle-east-oil-gas",
+      "postedAt": "2026-12-16T02:57:05.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9a450c1955ae",
+      "title": "Site Reliability Engineer",
+      "company": "Supabase",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
+      "postedAt": "2026-12-16T02:56:14.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "bec58a81b979",
+      "title": "Platform Engineer, Managed Postgres",
+      "company": "Supabase",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
+      "postedAt": "2026-12-16T02:56:13.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "347fd993ad58",
+      "title": "AI Platform Engineer",
+      "company": "Supabase",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+      "postedAt": "2026-12-16T02:56:11.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c57bf8bd875e",
+      "title": "Senior Technical Success Manager",
+      "company": "Snyk",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Germany - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/snyk/senior-technical-success-manager-berlin-256192",
+      "postedAt": "2026-12-15T21:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "GTM"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "43be2c793a4a",
+      "title": "Senior UICC/eUICC/eSIM Engineer",
+      "company": "emnify",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin, DACH remote, Poland Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/emnify/remote-senior-uicc-euicc-esim-engineer-344013",
+      "postedAt": "2026-12-15T18:55:28.000Z",
+      "salary": null,
+      "tags": [
+        "Product & Portfolio"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "177d4a1ee8ea",
+      "title": "Senior Account Executive - Airline or Airline Catering (Europe, remote)",
+      "company": "LimeFlight",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/limeflight/senior-account-executive-airline-or-airline-catering-europe-remote-berlin-74559",
+      "postedAt": "2026-12-15T18:31:34.000Z",
+      "salary": null,
+      "tags": [
+        "Growth",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c3439dc68bc8",
+      "title": "Customs AI Integration & Automation Engineer (France)",
+      "company": "Customs Support Group",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "postedAt": "2026-12-15T18:31:30.000Z",
+      "salary": null,
+      "tags": [
+        "IT & Tech",
+        "Remote"
       ],
       "isNew": true
     },
@@ -88,30 +374,7 @@
       "postedAt": "2026-12-15T14:24:12.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "2e919a2162ab",
-      "title": "Marketing Intern (Media Fundry / 512 Ventures)",
-      "company": "512 Ventures",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": true,
-      "bucket": "gulf",
-      "location": "United Arab Emirates, United Kingdom",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/512-ventures/jobs/marketing-intern-media-fundry-512-ventures?utm_source=api",
-      "postedAt": "2026-12-15T14:17:32.000Z",
-      "salary": null,
-      "tags": [
-        "Marketing",
-        "Digital-Marketing",
-        "Social-Media",
-        "Content-Marketing"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f82b0d5c8e7b",
@@ -129,7 +392,7 @@
       "postedAt": "2026-12-15T13:29:09.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bd909a47c742",
@@ -147,58 +410,6 @@
       "postedAt": "2026-12-15T13:17:07.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "447e24f420eb",
-      "title": "AI Trainer (Physical Sciences)",
-      "company": "micro1",
-      "role": "teaching",
-      "roleLabel": "تدريس",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
-      "postedAt": "2026-12-15T13:00:06.000Z",
-      "salary": null,
-      "tags": [
-        "Chemistry-AI-Trainer",
-        "AI-Chemistry-Trainer",
-        "Technical-AI-Trainer",
-        "AI-Model-Trainer",
-        "AI-Data-Trainer",
-        "AI-Training"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "3cf7dde48941",
-      "title": "AI Trainer (ML Engineering)",
-      "company": "micro1",
-      "role": "teaching",
-      "roleLabel": "تدريس",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-      "postedAt": "2026-12-15T13:00:06.000Z",
-      "salary": null,
-      "tags": [
-        "AI-Model-Trainer",
-        "AI-ML-Training",
-        "Freelance-Engineering-AI-Trainer",
-        "AI-Training-Data-Engineer",
-        "Technical-AI-Trainer",
-        "AI-Data-Trainer",
-        "AI-Language-Model-Trainer",
-        "Data-Science"
-      ],
       "isNew": false
     },
     {
@@ -219,7 +430,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "14dc21c2fbef",
@@ -239,89 +450,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
-    },
-    {
-      "id": "34592f47fe2d",
-      "title": "Account Executive France",
-      "company": "Aikido Security",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/aikido-security/remote-account-executive-france-paris-347721",
-      "postedAt": "2026-12-15T06:31:42.000Z",
-      "salary": null,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "c72c1dd27cb4",
-      "title": "Senior Product Engineer",
-      "company": "Cosuno",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Berlin/Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-engineer-berlin-428491",
-      "postedAt": "2026-12-15T03:40:18.000Z",
-      "salary": null,
-      "tags": [
-        "Tech"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "97aa5f2ed5b3",
-      "title": "Marketing MTPE Linguist (Payments & Fintech) – Offers & Promotions - Georgian (ka-GE) · Russian for Kazakhstan (ru-KZ) · Kazakh (kk-KZ) · Montenegrin (cnr)",
-      "company": "LILT (Production)",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409",
-      "postedAt": "2026-12-15T03:40:14.000Z",
-      "salary": null,
-      "tags": [
-        "LiltLancer Community"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "4a03a3df143f",
-      "title": "Technicien de Maintenance IRVE / Field Engineer",
-      "company": "Fastned",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/fastned/remote-technicien-de-maintenance-irve-field-engineer-sud-est-60421",
-      "postedAt": "2026-12-15T03:31:29.000Z",
-      "salary": null,
-      "tags": [
-        "Field Operations",
-        "Remote"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2601bda78c3c",
@@ -341,129 +470,26 @@
       "tags": [
         "Marketing & Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "5f29d9076c51",
-      "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote (Deutschland)",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-      "postedAt": "2026-12-15T03:12:48.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps",
-        "Terraform",
-        "Kubernetes",
-        "OpenShift",
-        "LI-Remote",
-        "Remote",
-        "remote germany"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "268d6bb10739",
-      "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote (Deutschland)",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-      "postedAt": "2026-12-15T03:12:48.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps",
-        "Terraform",
-        "Kubernetes",
-        "OpenShift",
-        "KI-Plattform",
-        "CI/CD-Pipelines",
-        "OpenTofu",
-        "Ansible"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "9d48649ed6c6",
-      "title": "Senior Operations specialist - P&C claims (f/m/x)",
-      "company": "Feather",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EU Remote | Berlin",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/feather/remote-senior-operations-specialist-pc-claims-205058",
-      "postedAt": "2026-12-15T03:12:47.000Z",
-      "salary": null,
-      "tags": [
-        "Claims",
-        "P&C claims",
-        "Claims processing",
-        "Automation",
-        "Operations",
-        "Insurtech"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "50b675336bf2",
-      "title": "Agentic Software Engineer (m/w/d) - Erneuerbare Energien",
-      "company": "Allgeier Inovar Gmbh",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Deutschland remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800",
-      "postedAt": "2026-12-15T03:12:47.000Z",
-      "salary": null,
-      "tags": [
-        "Softwarearchitektur",
-        "KI-Agenten",
-        "Claude Code",
-        "pec-Driven Development",
-        "API-Design",
-        "OpenAPI",
-        "React",
-        "TypeScript"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a1649b1d9f20",
-      "title": "(Senior) Account Executive (m/w/d)",
-      "company": "Jedox GmbH",
+      "id": "1ecdc034b798",
+      "title": "Account Executive, Commercial, KSA",
+      "company": "Zoom",
       "role": "sales",
       "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Germany remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/jedox-gmbh/remote-senior-account-executive-430236",
-      "postedAt": "2026-12-15T03:12:41.000Z",
+      "location": "EMEA",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-ksa-zoom-1138953",
+      "postedAt": "2026-12-14T20:00:23.000Z",
       "salary": null,
-      "tags": [],
+      "tags": [
+        "sales"
+      ],
       "isNew": true
     },
     {
@@ -523,7 +549,7 @@
         "programming",
         "api"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "37bb82547e32",
@@ -544,26 +570,6 @@
       "isNew": false
     },
     {
-      "id": "c032bae20b05",
-      "title": "Senior Product Strategy Manager",
-      "company": "Binance",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "UAE, UK",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/169029-senior-product-strategy-manager",
-      "postedAt": "2026-12-14T12:01:23.000Z",
-      "salary": null,
-      "tags": [
-        "Product & Operations"
-      ],
-      "isNew": false
-    },
-    {
       "id": "d80bf37f5d2b",
       "title": "Customer Success Professionals — Explore an Independent Role",
       "company": "LiveHappy Initiative",
@@ -580,47 +586,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f6008f3c2186",
-      "title": "Staff Customer Engineer",
-      "company": "Collibra",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "UAE",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/168912-staff-customer-engineer",
-      "postedAt": "2026-12-14T08:32:34.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4a844e2bb867",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "postedAt": "2026-12-14T00:31:34.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering",
-        "Remote"
       ],
       "isNew": false
     },
@@ -701,26 +666,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5aa380522fa4",
-      "title": "Senior Solution Engineer - DACH",
-      "company": "Sitecore",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote (CHE)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sitecore/senior-solution-engineer-dach-bern-153525",
-      "postedAt": "2026-12-12T21:40:15.000Z",
-      "salary": null,
-      "tags": [
-        "GTM - Sales"
       ],
       "isNew": false
     },
@@ -1247,26 +1192,6 @@
       "isNew": false
     },
     {
-      "id": "d3c72d6504e9",
-      "title": "Technical Support Engineer",
-      "company": "BeyondTrust",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-09T18:32:18.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
       "id": "2a95388bc088",
       "title": "Senior Sales Engineer, Identity Security",
       "company": "Keeper Security",
@@ -1347,80 +1272,6 @@
       "isNew": false
     },
     {
-      "id": "106ce7a3d734",
-      "title": "Field Marketing Associate",
-      "company": "Skydio",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
-      "postedAt": "2026-12-09T16:00:11.000Z",
-      "salary": null,
-      "tags": [
-        "infosec",
-        "technical",
-        "customer support",
-        "dev",
-        "marketing",
-        "travel",
-        "exec",
-        "finance"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c19b74c690c0",
-      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
-      "company": "Coconut",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
-      "postedAt": "2026-12-09T08:00:08.000Z",
-      "salary": null,
-      "tags": [
-        "dev",
-        "exec",
-        "technical",
-        "customer support",
-        "testing",
-        "marketing",
-        "web dev",
-        "video"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "439848362137",
-      "title": "Senior Machine Learning Systems Engineer",
-      "company": "Reddit",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-09T06:03:54.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
       "id": "fc16f1a5257c",
       "title": "Senior Sales Engineer (EMEA)",
       "company": "Keeper Security",
@@ -1457,26 +1308,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "906f5e67de10",
-      "title": "Commercial Sales Engineer - SMB",
-      "company": "Zscaler",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-smb?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-09T06:02:15.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
       ],
       "isNew": false
     },
@@ -3251,7 +3082,7 @@
       "postedAt": "2026-12-02T07:23:13.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2a2b9c0003c7",
@@ -3601,24 +3432,6 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50718487",
       "postedAt": "2026-12-01T17:58:24.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "6633f81f8323",
-      "title": "Applied AI Engineer",
-      "company": "Lyra",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Full-Time | Hybrid Remote SF (US Citizenship Required)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50718427",
-      "postedAt": "2026-12-01T17:54:28.000Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -4691,126 +4504,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2b5292b0ecd4",
-      "title": "Director, Enterprise Sales",
-      "company": "Keeper Security",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-enterprise-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-25T06:01:41.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a1ba8ff02069",
-      "title": "Customer Success Manager, Bilingual (Spanish)",
-      "company": "Keeper Security",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager-bilingual-spanish?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-11-25T06:01:41.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "e0dee8be409f",
-      "title": "Director, Sales - SLED",
-      "company": "Ping Identity",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-24T18:32:27.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "bbaa4bd22f38",
-      "title": "Engineering Manager - Grafana Infrastructure (Remote, UK)",
-      "company": "Grafana Labs",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-24T18:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "df6b7ffcd19d",
-      "title": "Engineering Manager - Grafana Infrastructure (Remote, Spain)",
-      "company": "Grafana Labs",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-spain?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-24T18:31:35.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9850f850c261",
-      "title": "Customer Reliability Engineer",
-      "company": "Tailscale",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-customer-reliability-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-11-24T18:31:20.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
       ],
       "isNew": false
     }
