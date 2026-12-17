@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T07:01:39.844Z",
+  "generatedAt": "2026-12-17T14:07:23.909Z",
   "date": "2026-12-17",
   "stats": {
-    "collected": 1807,
+    "collected": 1801,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 401,
+        "count": 395,
         "error": null
       },
       {
@@ -49,9 +49,143 @@
       }
     ]
   },
-  "count": 223,
-  "newCount": 14,
+  "count": 226,
+  "newCount": 6,
   "jobs": [
+    {
+      "id": "94a1f8de09bd",
+      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+      "company": "micro1",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
+      "postedAt": "2026-12-17T13:00:08.000Z",
+      "salary": "90-155 USD",
+      "tags": [
+        "Mechanical-Design-Engineer",
+        "Mechanical-Engineer",
+        "Mechanical-Product-Engineer",
+        "Design-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c11c62218597",
+      "title": "Data Engineering Manager",
+      "company": "All Your BI",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
+      "postedAt": "2026-12-17T12:51:24.000Z",
+      "salary": null,
+      "tags": [
+        "Delivery",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "2a3e7648e531",
+      "title": "Account Executive",
+      "company": "dell",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Bahrain",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/dell/jobs/account-executive?utm_source=api",
+      "postedAt": "2026-12-17T12:27:17.000Z",
+      "salary": null,
+      "tags": [
+        "Account-Executive",
+        "Sales",
+        "Business-Development-Representative",
+        "Customer-Account-Executive",
+        "Client-Account-Executive",
+        "Business-Account-Executive",
+        "Account-Executive-US"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "069c10df9f1c",
+      "title": "Online Math Teacher",
+      "company": "Jadeclass Education",
+      "role": "teaching",
+      "roleLabel": "تدريس",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/jadeclass-education/jobs/online-math-teacher?utm_source=api",
+      "postedAt": "2026-12-17T11:22:15.000Z",
+      "salary": "50-66 USD",
+      "tags": [
+        "Online-Math-Teacher",
+        "Math-Teacher",
+        "Mathematics-Teacher",
+        "Online-Tutor",
+        "Online-Teacher"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "852b002d39fb",
+      "title": "Senior TypeScript Engineer: Customer Data Integrations",
+      "company": "Constructor",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
+      "postedAt": "2026-12-17T09:40:23.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9fce4c4eaf69",
+      "title": "Technical Account Manager- DACH",
+      "company": "Camunda",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-technical-account-manager-dach-270537",
+      "postedAt": "2026-12-17T09:40:11.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Success"
+      ],
+      "isNew": true
+    },
     {
       "id": "ea7972e3abdd",
       "title": "Senior Sales Engineer - Majors (Germany)",
@@ -70,51 +204,7 @@
       "tags": [
         "Enterprise Sales Engineering"
       ],
-      "isNew": true
-    },
-    {
-      "id": "ccfe488b59a8",
-      "title": "Technical Sales Manager (Middle East, North Africa & Turkey)",
-      "company": "Thermoteknix Systems Limited",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates, United Kingdom",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/thermoteknix-systems-limited/jobs/technical-sales-manager-middle-east-north-africa-turkey?utm_source=api",
-      "postedAt": "2026-12-17T03:54:54.000Z",
-      "salary": null,
-      "tags": [
-        "Technical-Sales-Manager",
-        "Sales-Manager",
-        "Regional-Sales-Manager",
-        "Industrial-Sales-Manager",
-        "Key-Account-Manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "b3c6f4980ed2",
-      "title": "Sales Development Representative- UK German Speaker",
-      "company": "Netboxlabs",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "UK, Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/netboxlabs/sales-development-representative-uk-german-speaker-london-297942",
-      "postedAt": "2026-12-17T03:40:18.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ed29fe7c8737",
@@ -134,7 +224,7 @@
       "tags": [
         "G&A"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ded5c60ceec9",
@@ -154,7 +244,7 @@
       "tags": [
         "Marketing & Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b6109f46ffa0",
@@ -174,7 +264,7 @@
       "tags": [
         "Inside Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c73b7c620d9f",
@@ -215,7 +305,7 @@
         "Technology",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ec211aa9453a",
@@ -236,7 +326,7 @@
         "Technology",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f36b8bd61b34",
@@ -277,7 +367,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1acac058469e",
@@ -297,7 +387,7 @@
       "tags": [
         "Customer Success"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6f479dd7e695",
@@ -317,7 +407,7 @@
       "tags": [
         "Engineering II"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e912785d3ec1",
@@ -337,7 +427,7 @@
       "tags": [
         "Sales & Business Development"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a0511b789753",
@@ -357,7 +447,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "102516f8d390",
@@ -376,26 +466,6 @@
       "salary": null,
       "tags": [
         "Sales & Business Development"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "65f7cb2091c9",
-      "title": "Enterprise Account Executive",
-      "company": "Oscilar",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote - UK",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/oscilar/remote-enterprise-account-executive-367718",
-      "postedAt": "2026-12-16T21:40:12.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
       ],
       "isNew": false
     },
@@ -416,6 +486,26 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "cc07a28fbc71",
+      "title": "Enterprise Account Executive - Israel",
+      "company": "ClickHouse",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-israel-clickhouse-1139051",
+      "postedAt": "2026-12-16T11:20:07.000Z",
+      "salary": null,
+      "tags": [
+        "sales"
+      ],
+      "isNew": true
     },
     {
       "id": "b4282b7c7e90",
@@ -3590,26 +3680,6 @@
       "postedAt": "2026-12-01T16:02:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "520999dc2b61",
-      "title": "Technical Account Manager",
-      "company": "BeyondTrust",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-01T06:02:12.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
       "isNew": false
     },
     {
