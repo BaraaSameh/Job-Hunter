@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T18:48:26.177Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T00:50:55.552Z",
+  "date": "2026-12-17",
   "stats": {
-    "collected": 2607,
+    "collected": 2608,
     "sourcesOk": 8,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 401,
+        "count": 402,
         "error": null
       },
       {
@@ -55,9 +55,290 @@
       }
     ]
   },
-  "count": 524,
-  "newCount": 93,
+  "count": 528,
+  "newCount": 15,
   "jobs": [
+    {
+      "id": "c73b7c620d9f",
+      "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
+      "company": "Working Solutions",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-17T00:32:23.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f8043f99a455",
+      "title": "Brine Processing Engineer",
+      "company": "Saudi Aramco (ASC)",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/8117352513600971939",
+      "postedAt": "2026-12-16T23:03:47.053Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "0f3cf20b3d48",
+      "title": "Junior B&P sales representative",
+      "company": "TrackMan",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": true,
+      "bucket": "egypt",
+      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/trackman/jobs/junior-b-p-sales-representative?utm_source=api",
+      "postedAt": "2026-12-16T22:49:55.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Business-Development-Representative",
+        "Account-Executive",
+        "Company-Sales-Representative"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "26af059dd54b",
+      "title": "SECURITY ARCHITECT - CLOUD NATIVE (CILIUM/ISOVALENT)",
+      "company": "Duncan & Ross",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/duncan-ross/jobs/security-architect-cloud-native-cilium-isovalent?utm_source=api",
+      "postedAt": "2026-12-16T22:39:15.000Z",
+      "salary": null,
+      "tags": [
+        "Security-Architect",
+        "Cloud-Security-Architect",
+        "Cyber-Security-Architect",
+        "Kubernetes-Security-Architect"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "67cc98edc762",
+      "title": "Principal Engineer, Solutions Architecture",
+      "company": "dell",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/dell/jobs/principal-engineer-solutions-architecture?utm_source=api",
+      "postedAt": "2026-12-16T22:33:26.000Z",
+      "salary": null,
+      "tags": [
+        "Solutions-Architect",
+        "Principal-Engineer",
+        "System-Architect",
+        "AI-Infrastructure-Engineer",
+        "HPC-Engineer"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "6aef67d415aa",
+      "title": "Remote Outbound Sales Executive | $100K+ Earning Potential",
+      "company": "The Profitable Florist",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/the-profitable-florist/jobs/remote-outbound-sales-executive-100k-earning-potential?utm_source=api",
+      "postedAt": "2026-12-16T22:32:39.000Z",
+      "salary": null,
+      "tags": [
+        "High-Upside-SaaS-Sales-Executive",
+        "SaaS-Sales-Executive-With-Commission",
+        "Outbound-Sales-Representative",
+        "Sales-Executive",
+        "Outside-Sales-Representative",
+        "Inside-Sales-Executive"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "580772cc2055",
+      "title": "SEO and Partnerships Lead",
+      "company": "Awesome Solutions",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager?utm_source=api",
+      "postedAt": "2026-12-16T22:32:37.000Z",
+      "salary": "24000-45000 USD",
+      "tags": [
+        "SEO-Lead",
+        "Partnerships-Lead",
+        "SEO-Team-Lead",
+        "Sales-and-Partnerships-Lead",
+        "Partnership-Lead",
+        "Agency-Partnerships-Lead",
+        "Growth-Partnerships-Lead",
+        "SEO-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e26f4bfd9bae",
+      "title": "Launch your own software desk: monthly allowance from day one + profit share",
+      "company": "Arkscale Ventures",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+      "postedAt": "2026-12-16T22:32:37.000Z",
+      "salary": null,
+      "tags": [
+        "Software-Development-Business-Owner",
+        "Software-Developer",
+        "Software-Engineer",
+        "Software-Development-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b7bdd7f353ce",
+      "title": "Strategic Account Executive, Public Sector",
+      "company": "Axon",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-6321399621675356441",
+      "postedAt": "2026-12-16T22:00:26.717Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "65f7cb2091c9",
+      "title": "Enterprise Account Executive",
+      "company": "Oscilar",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote - UK",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oscilar/remote-enterprise-account-executive-367718",
+      "postedAt": "2026-12-16T21:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a6e0616292d7",
+      "title": "B2B Sponsorship Sales Executive",
+      "company": "Pmmalliance",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Hybrid, or Fully Remote within the UK",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/remote-b2b-sponsorship-sales-executive-162114",
+      "postedAt": "2026-12-16T21:40:11.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "65eb7f83b613",
+      "title": "Staff Security Engineer - Blue Team (UK)",
+      "company": "Olo",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "United Kingdom, Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-staff-security-engineer-blue-team-uk-155386",
+      "postedAt": "2026-12-16T21:27:32.000Z",
+      "salary": null,
+      "tags": [
+        "Security"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "112cf9311b81",
+      "title": "Security Engineer - Blue Team",
+      "company": "Olo",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "United Kingdom, Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
+      "postedAt": "2026-12-16T21:27:32.000Z",
+      "salary": null,
+      "tags": [
+        "Security"
+      ],
+      "isNew": true
+    },
     {
       "id": "6db57ab396b6",
       "title": "Rotating Equipment Engineer",
@@ -74,48 +355,7 @@
       "postedAt": "2026-12-16T17:06:31.343Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "ffa41cf615aa",
-      "title": "Advanced Academic Teacher",
-      "company": "Saudi Aramco (ASC)",
-      "role": "teaching",
-      "roleLabel": "تدريس",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-3200619999163964197",
-      "postedAt": "2026-12-16T17:06:31.320Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "43e42ffffeef",
-      "title": "Senior DevOps Engineer / SRE (100% Remote)",
-      "company": "Powerprozesse",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Egypt, Estonia, Hungary, Latvia, Lithuania, Morocco, North Macedonia, Romania, Serbia, Slovakia, Slovenia, Tunisia, Turkey",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/powerprozesse/jobs/senior-devops-engineer-sre-100-remote-7241909217?utm_source=api",
-      "postedAt": "2026-12-16T16:10:39.000Z",
-      "salary": "2500-5000 USD",
-      "tags": [
-        "DevOps-Engineer",
-        "Site-Reliability-Engineer",
-        "Infrastructure-Engineer",
-        "Platform-Engineer"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "82f591ff4e53",
@@ -133,7 +373,7 @@
       "postedAt": "2026-12-16T13:45:32.409Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b90f84bf5a9c",
@@ -151,7 +391,7 @@
       "postedAt": "2026-12-16T13:44:36.514Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a67594007047",
@@ -169,28 +409,7 @@
       "postedAt": "2026-12-16T13:38:59.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "5a5b29c3d006",
-      "title": "Account Executive, UK (m/f/d)",
-      "company": "Chaos",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chaos/remote-account-executive-uk-london-271170",
-      "postedAt": "2026-12-16T12:31:34.000Z",
-      "salary": null,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b4282b7c7e90",
@@ -210,7 +429,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0921657f64ac",
@@ -228,42 +447,22 @@
       "postedAt": "2026-12-16T09:57:10.431Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "f0e345151430",
-      "title": "Major Account Executive, Netherlands Public Sector",
-      "company": "gitlab",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-major-account-executive-netherlands-public-sector-190325",
-      "postedAt": "2026-12-16T09:55:25.000Z",
-      "salary": null,
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "428b2b0c12e4",
+      "id": "18554cf787e2",
       "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
       "company": "ecosio",
       "role": "sales",
       "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia, France - Remote",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote",
       "remote": false,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-374364",
-      "postedAt": "2026-12-16T09:55:25.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-168605",
+      "postedAt": "2026-12-16T09:55:24.000Z",
       "salary": null,
       "tags": [
         "Sales"
@@ -288,7 +487,7 @@
       "tags": [
         "EMEA - Enterprise"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59e348fa6c9d",
@@ -308,7 +507,7 @@
       "tags": [
         "Sales Manager"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e0149084949b",
@@ -326,28 +525,7 @@
       "postedAt": "2026-12-16T09:35:29.328Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "a671533d75fd",
-      "title": "Senior AI/ML Engineer (m/w/d)",
-      "company": "Recare Deutschland GmbH",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-ai-ml-engineer-berlin-180648",
-      "postedAt": "2026-12-16T09:31:21.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "954e622cfdc7",
@@ -365,7 +543,7 @@
       "postedAt": "2026-12-16T09:22:59.743Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7a1ab836bb61",
@@ -383,7 +561,7 @@
       "postedAt": "2026-12-16T09:20:41.850Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8b5f41053a4b",
@@ -401,7 +579,7 @@
       "postedAt": "2026-12-16T09:20:41.157Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d163e661d4fd",
@@ -419,7 +597,7 @@
       "postedAt": "2026-12-16T09:20:40.730Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dd51ba691120",
@@ -437,7 +615,7 @@
       "postedAt": "2026-12-16T09:20:39.370Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5ed8fb9f7e72",
@@ -455,7 +633,7 @@
       "postedAt": "2026-12-16T09:20:37.997Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ac6073e18067",
@@ -473,7 +651,7 @@
       "postedAt": "2026-12-16T09:20:37.853Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bdca9a5ae2fa",
@@ -491,7 +669,7 @@
       "postedAt": "2026-12-16T09:20:37.220Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30f8c4838fe5",
@@ -509,7 +687,7 @@
       "postedAt": "2026-12-16T09:20:36.647Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b72f205b82b6",
@@ -527,7 +705,7 @@
       "postedAt": "2026-12-16T09:20:36.120Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2682008a7597",
@@ -646,7 +824,7 @@
       "postedAt": "2026-12-16T02:50:03.274Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c8d9fa294b4b",
@@ -664,43 +842,7 @@
       "postedAt": "2026-12-16T02:50:03.261Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "11ff42cf1c22",
-      "title": "Principal Engineer, Solutions Architecture",
-      "company": "Dell",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/1521408637686942296",
-      "postedAt": "2026-12-16T02:50:03.194Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "63e0d73cb850",
-      "title": "Scheduling Engineer",
-      "company": "Saudi Aramco (ASC)",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/7482818476448138609",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "632d0e9c4bd1",
@@ -1132,7 +1274,7 @@
       "postedAt": "2026-12-15T21:50:01.753Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b7f3c05f3c0",
@@ -1150,7 +1292,7 @@
       "postedAt": "2026-12-15T20:49:56.329Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "58c5afe8bb57",
@@ -1168,7 +1310,7 @@
       "postedAt": "2026-12-15T17:17:39.393Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7614c5458b04",
@@ -1186,7 +1328,7 @@
       "postedAt": "2026-12-15T17:17:26.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0def23272387",
@@ -1204,7 +1346,7 @@
       "postedAt": "2026-12-15T15:49:58.066Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "040afd6f273d",
@@ -1276,7 +1418,7 @@
       "postedAt": "2026-12-15T12:58:21.927Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e12b2ec2a7a9",
@@ -1294,7 +1436,7 @@
       "postedAt": "2026-12-15T12:58:21.909Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "66c63769fc94",
@@ -1312,7 +1454,7 @@
       "postedAt": "2026-12-15T12:55:52.558Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "14dc21c2fbef",
@@ -1368,7 +1510,7 @@
       "postedAt": "2026-12-15T09:28:11.961Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eef0a770947c",
@@ -1404,7 +1546,7 @@
       "postedAt": "2026-12-15T09:20:08.123Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fbed566310ae",
@@ -1440,7 +1582,7 @@
       "postedAt": "2026-12-15T02:49:59.356Z",
       "salary": "$162000 per year",
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d59457ab317a",
@@ -1458,7 +1600,7 @@
       "postedAt": "2026-12-15T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8289bb8c56f8",
@@ -1476,7 +1618,7 @@
       "postedAt": "2026-12-15T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a61f1b04c044",
@@ -1494,7 +1636,7 @@
       "postedAt": "2026-12-15T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d8eefb18ed3f",
@@ -1512,7 +1654,7 @@
       "postedAt": "2026-12-15T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5bdfbe461c77",
@@ -1530,79 +1672,7 @@
       "postedAt": "2026-12-15T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "2ed728349c33",
-      "title": "Oracle Fusion Technical Consultant - استشاري تقني لنظام أوراكل",
-      "company": "UKF Administrative",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/253656009858617231",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "5db15605fa14",
-      "title": "Software Engineer (Safety & Certification Tooling)",
-      "company": "Glydways",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-605072466999862841",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "68a6dfc72d43",
-      "title": "Staff Software Engineer",
-      "company": "Nium",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-1460378033421082069",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "971405c3fea5",
-      "title": "Senior Officer - Information Security",
-      "company": "n Inv",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Kuwait",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-8030701468955695903",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fa4ff547af79",
@@ -1743,6 +1813,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/7338161071648348632",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "2ed728349c33",
+      "title": "Oracle Fusion Technical Consultant - استشاري تقني لنظام أوراكل",
+      "company": "UKF Administrative",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/253656009858617231",
       "postedAt": "2026-12-15T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -1929,6 +2017,60 @@
       "isNew": false
     },
     {
+      "id": "5db15605fa14",
+      "title": "Software Engineer (Safety & Certification Tooling)",
+      "company": "Glydways",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-605072466999862841",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "68a6dfc72d43",
+      "title": "Staff Software Engineer",
+      "company": "Nium",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-1460378033421082069",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "971405c3fea5",
+      "title": "Senior Officer - Information Security",
+      "company": "n Inv",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-8030701468955695903",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "1ecdc034b798",
       "title": "Account Executive, Commercial, KSA",
       "company": "Zoom",
@@ -1982,7 +2124,7 @@
       "postedAt": "2026-12-14T17:19:03.040Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7b204ab1bf39",
@@ -2000,7 +2142,7 @@
       "postedAt": "2026-12-14T17:18:32.540Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16e35b07bfbd",
@@ -2059,7 +2201,7 @@
       "postedAt": "2026-12-14T13:51:26.300Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e15cb4624f8e",
@@ -2077,7 +2219,7 @@
       "postedAt": "2026-12-14T13:40:28.855Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "37bb82547e32",
@@ -2098,24 +2240,6 @@
       "isNew": false
     },
     {
-      "id": "9134a3e76205",
-      "title": "Geological Data Scientist",
-      "company": "Saudi Aramco (ASC)",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-4138848996769410041",
-      "postedAt": "2026-12-14T11:03:49.313Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "90454bc92174",
       "title": "Business Intelligence Developer",
       "company": "Power Holding",
@@ -2131,7 +2255,7 @@
       "postedAt": "2026-12-14T09:23:20.693Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d80bf37f5d2b",
@@ -2169,7 +2293,7 @@
       "postedAt": "2026-12-14T02:50:01.017Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f85fa20c8426",
@@ -2187,7 +2311,7 @@
       "postedAt": "2026-12-14T01:43:31.430Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5371b6857f2d",
@@ -2205,7 +2329,7 @@
       "postedAt": "2026-12-14T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9939b1cce544",
@@ -2223,7 +2347,7 @@
       "postedAt": "2026-12-14T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cf247cdcbb4b",
@@ -2241,115 +2365,7 @@
       "postedAt": "2026-12-14T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "d76d9c6ea430",
-      "title": "Digital Technology Experienced Professional - Application Operations Engine",
-      "company": "Baker Hughes",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-4829118997375104663",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "d126425d56d7",
-      "title": "Corporate Account Executive (Remote, SAU)",
-      "company": "CrowdStrike Saudi Limited",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/8826232480914724135",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "e1f3cf0d99e0",
-      "title": "Manager - Operations & Support Services/Al Ain British Academy (Immediate Start)",
-      "company": "Aldar Education",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/8693558978947309520",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "fc2fe0c909a3",
-      "title": "Director, Software Engineering",
-      "company": "Spark Advisors",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/7444849331977111348",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "9bab29f52134",
-      "title": "Technical Assistant",
-      "company": "Nisa Travel Agency",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Kuwait City",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/4062378989182634117",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "07548492a941",
-      "title": "Sales consultant",
-      "company": "LBCK",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Kuwait",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/-8803393164703710472",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6324a552c1ac",
@@ -2424,6 +2440,24 @@
       "isNew": false
     },
     {
+      "id": "d126425d56d7",
+      "title": "Corporate Account Executive (Remote, SAU)",
+      "company": "CrowdStrike Saudi Limited",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/8826232480914724135",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "2a80511bc58e",
       "title": "Software Developer (Open AI+.NET)",
       "company": "Yallo Retail",
@@ -2436,24 +2470,6 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/7897807326976276973",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "adc13e1331b9",
-      "title": "Lead Software Engineer",
-      "company": "QuantTrax",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "United Arab Emirates",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-1835899118607452832",
       "postedAt": "2026-12-14T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2604,6 +2620,24 @@
       "isNew": false
     },
     {
+      "id": "e1f3cf0d99e0",
+      "title": "Manager - Operations & Support Services/Al Ain British Academy (Immediate Start)",
+      "company": "Aldar Education",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/8693558978947309520",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "f382bbe9f5a3",
       "title": "Senior Software Engineer - UKG/Kronos Developer & Support",
       "company": "Grupo AXO",
@@ -2670,6 +2704,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/7335900834099245780",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "fc2fe0c909a3",
+      "title": "Director, Software Engineering",
+      "company": "Spark Advisors",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://qa.jooble.org/jdp/7444849331977111348",
       "postedAt": "2026-12-14T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -2802,6 +2854,42 @@
       "isNew": false
     },
     {
+      "id": "9bab29f52134",
+      "title": "Technical Assistant",
+      "company": "Nisa Travel Agency",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait City",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/4062378989182634117",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "07548492a941",
+      "title": "Sales consultant",
+      "company": "LBCK",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-8803393164703710472",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "c20e18f3e57a",
       "title": "Technical Support Specialist",
       "company": "Developmental Food Works Company",
@@ -2817,7 +2905,7 @@
       "postedAt": "2026-12-13T21:30:13.841Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8ce0b3d67a0a",
@@ -2951,7 +3039,7 @@
       "postedAt": "2026-12-13T16:18:59.760Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "df9fef1c422e",
@@ -2969,7 +3057,7 @@
       "postedAt": "2026-12-13T16:18:53.977Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a470288494a6",
@@ -2987,7 +3075,7 @@
       "postedAt": "2026-12-13T16:18:53.057Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e26dcd03f343",
@@ -3005,7 +3093,7 @@
       "postedAt": "2026-12-13T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b57ae2a0caae",
@@ -3023,7 +3111,25 @@
       "postedAt": "2026-12-13T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "7140364f28d7",
+      "title": "Middle Software Engineer",
+      "company": "QuantTrax",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-6281764845621078626",
+      "postedAt": "2026-12-13T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
     },
     {
       "id": "7989c34d314d",
@@ -3401,7 +3507,7 @@
       "postedAt": "2026-12-12T23:49:57.647Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0db267038a1d",
@@ -3419,7 +3525,7 @@
       "postedAt": "2026-12-12T22:49:56.693Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6e05bedefd63",
@@ -3502,6 +3608,24 @@
       "isNew": false
     },
     {
+      "id": "a63a810e6e4e",
+      "title": "Software Engineer, AI Orchestration (OSS)",
+      "company": "Astronomer",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-6303984667973352370",
+      "postedAt": "2026-12-12T16:50:07.413Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
       "id": "e4591afca357",
       "title": "Software Engineer - RMS",
       "company": "Mark43",
@@ -3518,6 +3642,24 @@
       "salary": null,
       "tags": [],
       "isNew": false
+    },
+    {
+      "id": "07d3b93a0c5b",
+      "title": "Senior/ Staff Software Engineer",
+      "company": "Cyberhaven",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-7295355705979348404",
+      "postedAt": "2026-12-12T16:49:56.887Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
     },
     {
       "id": "5e0ad8adbea7",
@@ -4315,24 +4457,6 @@
       "isNew": false
     },
     {
-      "id": "c79dd40d97c1",
-      "title": "Sr. Logistics Analyst",
-      "company": "Lucid Motors",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-787115837943647287",
-      "postedAt": "2026-12-11T09:32:34.009Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "db0175553602",
       "title": "Sr. Customer Success Manager",
       "company": "Redis",
@@ -4346,6 +4470,42 @@
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/4698031156373102879",
       "postedAt": "2026-12-11T09:31:20.561Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "4191906810bf",
+      "title": "Sr. Logistics Analyst",
+      "company": "Lucid Motors",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-4553537563158955463",
+      "postedAt": "2026-12-11T09:29:30.005Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "35785e988641",
+      "title": "Logistics Manager",
+      "company": "Lucid Motors",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-4323549125492672361",
+      "postedAt": "2026-12-11T09:29:29.769Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -4418,6 +4578,24 @@
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-701805248540752026",
       "postedAt": "2026-12-11T00:16:15.995Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "57d7405e1949",
+      "title": "Sr. Software Engineer",
+      "company": "ASCENDING Inc.",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/638204037851984857",
+      "postedAt": "2026-12-10T22:50:04.223Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -4614,22 +4792,22 @@
       "postedAt": "2026-12-10T16:00:17.147Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "e8f62bbcceec",
-      "title": "Field Deployment Engineer",
-      "company": "harmattan-ai",
+      "id": "e0b5403a58d5",
+      "title": "C++ Senior Software Engineer",
+      "company": "",
       "role": "other-tech",
       "roleLabel": "تقني (عام)",
       "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
+      "bucket": "egypt",
+      "location": "New Cairo",
       "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/8099165976591226367",
-      "postedAt": "2026-12-10T15:56:47.360Z",
+      "url": "https://eg.jooble.org/jdp/5926237068871659813",
+      "postedAt": "2026-12-10T13:09:28.273Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -4648,24 +4826,6 @@
       "sourceName": "Jooble",
       "url": "https://sa.jooble.org/jdp/6591058418523152925",
       "postedAt": "2026-12-10T11:03:21.207Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "0ffc1ec238ba",
-      "title": "Logistics Manager",
-      "company": "Lucid Motors",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/2219658209280803401",
-      "postedAt": "2026-12-10T09:31:36.035Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -4716,36 +4876,18 @@
       "isNew": false
     },
     {
-      "id": "aa1a97c4ffd3",
-      "title": "NET Technical Consultant",
-      "company": "alfanar",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Riyadh",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/2032668940140725856",
-      "postedAt": "2026-12-10T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "8492e34518b2",
-      "title": "Full-Stack Product Developer - Robotics Software",
-      "company": "Alex Staff Agency",
+      "id": "3a9f97a9fed9",
+      "title": "Full-Stack Developer (Project Based)",
+      "company": "BayanTech",
       "role": "fullstack",
       "roleLabel": "Full stack",
       "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
+      "bucket": "egypt",
+      "location": "Giza",
+      "remote": false,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-6469779078346749684",
+      "url": "https://eg.jooble.org/jdp/-91255199832722312",
       "postedAt": "2026-12-10T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -4764,6 +4906,60 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/2038210432861702752",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "910506c973a3",
+      "title": "Field Deployment Engineer",
+      "company": "Harmattan AI",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/5769748934899515338",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "aa1a97c4ffd3",
+      "title": "NET Technical Consultant",
+      "company": "alfanar",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Riyadh",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/2032668940140725856",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "8492e34518b2",
+      "title": "Full-Stack Product Developer - Robotics Software",
+      "company": "Alex Staff Agency",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-6469779078346749684",
       "postedAt": "2026-12-10T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -4867,24 +5063,6 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": false
-    },
-    {
-      "id": "263f3508e9d7",
-      "title": "Senior Frontend Developer (React)",
-      "company": "Qureos Inc",
-      "role": "frontend",
-      "roleLabel": "Frontend",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-5383110590704855020",
-      "postedAt": "2026-12-09T16:21:14.518Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     },
     {
@@ -5020,96 +5198,6 @@
       "isNew": false
     },
     {
-      "id": "979d9c17ff47",
-      "title": "Technical Support Team Lead",
-      "company": "Cognna",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/4157829698012452386",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "69bc4862465d",
-      "title": "Junior .Net Full Stack Developer",
-      "company": "Nano Health Suite",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": true,
-      "bucket": "gulf",
-      "location": "Dubai",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/3907339350358134928",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "468c3ed8ffad",
-      "title": "Technical Support Manager",
-      "company": "Güntner GmbH & Co. KG",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Dubai",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/3397464278648010595",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "1ecfbe3903bb",
-      "title": "Technical Customer Support",
-      "company": "Splash Software",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Dubai",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-3453878642627802636",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "368b3af2b633",
-      "title": "Software Engineer - Growth Foundations",
-      "company": "Kraken",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/4379727081544340194",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "7f97e3757ee7",
       "title": "Junior Salesforce Developer",
       "company": "Positively Languages",
@@ -5140,6 +5228,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-4745497927780330420",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "979d9c17ff47",
+      "title": "Technical Support Team Lead",
+      "company": "Cognna",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/4157829698012452386",
       "postedAt": "2026-12-09T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -5182,6 +5288,42 @@
       "isNew": false
     },
     {
+      "id": "69bc4862465d",
+      "title": "Junior .Net Full Stack Developer",
+      "company": "Nano Health Suite",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": true,
+      "bucket": "gulf",
+      "location": "Dubai",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/3907339350358134928",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "468c3ed8ffad",
+      "title": "Technical Support Manager",
+      "company": "Güntner GmbH & Co. KG",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Dubai",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/3397464278648010595",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "0d206eb47b8d",
       "title": "Technical Support Engineer",
       "company": "BR2169 Grid Solutions SAS (Dubai Branch)",
@@ -5200,6 +5342,24 @@
       "isNew": false
     },
     {
+      "id": "1ecfbe3903bb",
+      "title": "Technical Customer Support",
+      "company": "Splash Software",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Dubai",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/-3453878642627802636",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "ca1dca769dab",
       "title": "AS/400 Developer",
       "company": "VAM Systems",
@@ -5212,6 +5372,24 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://qa.jooble.org/jdp/7983503615378965334",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "368b3af2b633",
+      "title": "Software Engineer - Growth Foundations",
+      "company": "Kraken",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/4379727081544340194",
       "postedAt": "2026-12-09T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -5359,24 +5537,6 @@
       "isNew": false
     },
     {
-      "id": "3ccebddf13dc",
-      "title": "Flow Assurance Engineer",
-      "company": "Saudi Aramco (ASC)",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/3136941301892671457",
-      "postedAt": "2026-12-08T17:03:46.323Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "314f5be0f84b",
       "title": "Gas Reservoir Engineer",
       "company": "Saudi Aramco (ASC)",
@@ -5446,7 +5606,7 @@
       "postedAt": "2026-12-08T11:03:49.887Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "51ddcb1b3a34",
@@ -6135,7 +6295,7 @@
       "postedAt": "2026-12-07T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c353e26b5c33",
@@ -6153,7 +6313,7 @@
       "postedAt": "2026-12-07T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "577f0529e7ec",
@@ -6171,10 +6331,10 @@
       "postedAt": "2026-12-07T00:00:00.000Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "3795db0e76e2",
+      "id": "bda77a4a35b3",
       "title": "Senior .NET Developer",
       "company": "Emergent Software",
       "role": "backend",
@@ -6185,8 +6345,8 @@
       "remote": true,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/6387367041109483713",
-      "postedAt": "2026-12-06T23:49:54.800Z",
+      "url": "https://kw.jooble.org/jdp/-926680439189616352",
+      "postedAt": "2026-12-06T22:49:56.763Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -6310,42 +6470,6 @@
       "isNew": false
     },
     {
-      "id": "07663f0a4ac7",
-      "title": "Operations & Technical Support Specialists",
-      "company": "inovar",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Riyadh",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://sa.jooble.org/jdp/-7624869464680674650",
-      "postedAt": "2026-12-06T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "3debf240b34c",
-      "title": "Oracle Applications Developer",
-      "company": "AIMS",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Kuwait City",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/4562305836320796596",
-      "postedAt": "2026-12-06T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "296f2ce99571",
       "title": "Chief Engineer",
       "company": "Careers at Marriott",
@@ -6400,6 +6524,42 @@
       "isNew": false
     },
     {
+      "id": "07663f0a4ac7",
+      "title": "Operations & Technical Support Specialists",
+      "company": "inovar",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Riyadh",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://sa.jooble.org/jdp/-7624869464680674650",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "3debf240b34c",
+      "title": "Oracle Applications Developer",
+      "company": "AIMS",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Kuwait City",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/4562305836320796596",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "81a12bd230b9",
       "title": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100 hr) W",
       "company": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100 hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https: clera-labs.com projects coding-expert-ai-trainer I'm Alex, co-founder of Clera. Happy to answer questions about the project in the thread. More on the work and experience in my reply.",
@@ -6433,7 +6593,7 @@
       "postedAt": "2026-12-05T22:55:21.300Z",
       "salary": null,
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d78273343bc1",
@@ -6471,7 +6631,7 @@
       "postedAt": "2026-12-05T16:55:20.443Z",
       "salary": "$2000 per year",
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "744a08a474a5",
@@ -6863,7 +7023,7 @@
       "postedAt": "2026-12-04T16:50:05.913Z",
       "salary": "$2000 per year",
       "tags": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f6db671edcc4",
@@ -7258,24 +7418,6 @@
       "isNew": false
     },
     {
-      "id": "d4e62115d1ad",
-      "title": "Software Engineer - App Stores",
-      "company": "Canonical",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/6659714465813425519",
-      "postedAt": "2026-12-03T22:50:08.223Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "088c02364502",
       "title": "Ubuntu Software Engineer",
       "company": "Canonical",
@@ -7392,24 +7534,6 @@
       "isNew": false
     },
     {
-      "id": "56ebcfbd802e",
-      "title": ".NET Developer",
-      "company": "United States Department of Defense",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/-4593682746714950936",
-      "postedAt": "2026-12-03T17:50:02.070Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
       "id": "61ab0ce66b7c",
       "title": "Independent Sales Rep, AI Voice Calling Software (Commission Only)",
       "company": "Topcalls ( https: www.topcalls.ai )",
@@ -7423,6 +7547,24 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50748941",
       "postedAt": "2026-12-03T17:09:39.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "1c252ef01e98",
+      "title": ".NET Developer",
+      "company": "United States Department of Defense",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://kw.jooble.org/jdp/-5256423463533052897",
+      "postedAt": "2026-12-03T16:50:04.163Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -7704,24 +7846,6 @@
       "isNew": false
     },
     {
-      "id": "e052aadddc52",
-      "title": "Senior ServiceNow Developer",
-      "company": "Capgemini",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-4155789649041466454",
-      "postedAt": "2026-12-03T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
       "id": "6f604c1b5979",
       "title": "Spa Receptionist",
       "company": "Careers at Marriott",
@@ -7734,6 +7858,42 @@
       "source": "jooble",
       "sourceName": "Jooble",
       "url": "https://eg.jooble.org/jdp/-8486596238070946721",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "7e39ecf11cb1",
+      "title": "Software Engineer II",
+      "company": "Pathward",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/5633157567788465574",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "e052aadddc52",
+      "title": "Senior ServiceNow Developer",
+      "company": "Capgemini",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Cairo",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://eg.jooble.org/jdp/-4155789649041466454",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "salary": null,
       "tags": [],
@@ -7975,24 +8135,6 @@
       "url": "https://news.ycombinator.com/item?id=50732742",
       "postedAt": "2026-12-02T17:53:03.000Z",
       "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "05e47cda3b28",
-      "title": "Software Engineer, Node",
-      "company": "Matter Labs",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://kw.jooble.org/jdp/4939197199399166033",
-      "postedAt": "2026-12-02T16:50:06.340Z",
-      "salary": "$150000 - 187000 per year",
       "tags": [],
       "isNew": false
     },
@@ -8839,7 +8981,7 @@
       "isNew": false
     },
     {
-      "id": "722e5207dae4",
+      "id": "ad716373dd0b",
       "title": "Software Engineer",
       "company": "Ben Fatto",
       "role": "other-tech",
@@ -8850,8 +8992,8 @@
       "remote": true,
       "source": "jooble",
       "sourceName": "Jooble",
-      "url": "https://qa.jooble.org/jdp/-2000174106133855431",
-      "postedAt": "2026-11-30T23:49:57.283Z",
+      "url": "https://eg.jooble.org/jdp/-3336756876307269531",
+      "postedAt": "2026-11-30T22:49:55.657Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -9720,6 +9862,24 @@
       "isNew": false
     },
     {
+      "id": "64c19b7e4825",
+      "title": ".NET Full Stack Developer",
+      "company": "EMP GoWin",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Dubai",
+      "remote": false,
+      "source": "jooble",
+      "sourceName": "Jooble",
+      "url": "https://ae.jooble.org/jdp/4785951625797148280",
+      "postedAt": "2026-11-26T11:36:50.913Z",
+      "salary": null,
+      "tags": [],
+      "isNew": false
+    },
+    {
       "id": "3a1269cf3319",
       "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
       "company": "Grafana Labs",
@@ -9825,60 +9985,6 @@
       "sourceName": "Jooble",
       "url": "https://ae.jooble.org/jdp/-3377997813529576600",
       "postedAt": "2026-11-26T02:50:00.420Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "34a93298aee7",
-      "title": "Junior Oracle Fusion Technical Developer",
-      "company": "egabi Solutions",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": true,
-      "bucket": "egypt",
-      "location": "Cairo",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/6616983503888212680",
-      "postedAt": "2026-11-26T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "be936d1c45d8",
-      "title": "Senior Technical Support Consultant - Finastra Trade Innovation",
-      "company": "Luxoft",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://eg.jooble.org/jdp/-7493271170915449561",
-      "postedAt": "2026-11-26T00:00:00.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "0fba6fe622da",
-      "title": "FSTD Support Technical Assitant",
-      "company": "CAE Middle East",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Sharjah",
-      "remote": false,
-      "source": "jooble",
-      "sourceName": "Jooble",
-      "url": "https://ae.jooble.org/jdp/7090281904484436220",
-      "postedAt": "2026-11-26T00:00:00.000Z",
       "salary": null,
       "tags": [],
       "isNew": false
