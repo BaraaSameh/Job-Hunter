@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:57:55.615Z",
+  "generatedAt": "2026-12-18T14:51:04.151Z",
   "date": "2026-12-18",
   "stats": {
     "collected": 1783,
@@ -8,7 +8,7 @@
       {
         "name": "remotive",
         "label": "Remotive",
-        "count": 12,
+        "count": 13,
         "error": null
       },
       {
@@ -44,139 +44,158 @@
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 234,
+        "count": 233,
         "error": null
       }
     ]
   },
   "count": 199,
-  "newCount": 10,
+  "newCount": 6,
   "jobs": [
     {
-      "id": "72b39ce676a3",
-      "title": "German Voice Actor - AI Trainer",
-      "company": "Invisible Technologies",
-      "role": "teaching",
-      "roleLabel": "تدريس",
+      "id": "5997cdc5c18e",
+      "title": "Account Executive, Commercial Accounts",
+      "company": "veeamsoftware",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-accounts-450956",
+      "postedAt": "2026-12-18T12:55:18.000Z",
+      "salary": null,
+      "tags": [
+        "Field Sales",
+        "Central 1000030"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4f205ead3cec",
+      "title": "Senior Account Executive, Commercial Accounts",
+      "company": "veeamsoftware",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
+      "postedAt": "2026-12-18T12:55:18.000Z",
+      "salary": null,
+      "tags": [
+        "Field Sales",
+        "Central 1000030"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "79d92bcc3be1",
+      "title": "Business Copywriter and Storyteller",
+      "company": "Kinship Ventures",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
       "bucket": "remote-unknown",
       "location": "",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/inv/jobs/german-voice-actor-ai-trainer?utm_source=api",
-      "postedAt": "2026-12-18T07:05:27.000Z",
-      "salary": "6-65 USD",
+      "url": "https://himalayas.app/companies/kinship-ventures/jobs/business-copywriter-and-storyteller?utm_source=api",
+      "postedAt": "2026-12-18T12:46:35.000Z",
+      "salary": "15-20 USD",
       "tags": [
-        "Voice-Acting",
-        "AI-Training",
-        "Data-Annotation",
-        "Linguistics",
-        "Entertainment"
+        "Business-Copywriter",
+        "Content-Writer",
+        "Business-Writing",
+        "Copywriter",
+        "Ghost-Writer"
       ],
       "isNew": true
     },
     {
-      "id": "e45580680c02",
-      "title": "Head of Sales",
-      "company": "VAS-X",
-      "role": "sales",
-      "roleLabel": "مبيعات",
+      "id": "c9c95f35e67c",
+      "title": "Portfolio Growth Marketing Expert",
+      "company": "Multiplier Holdings",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
       "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/vas-x/jobs/head-of-sales?utm_source=api",
-      "postedAt": "2026-12-18T06:56:52.000Z",
-      "salary": null,
-      "tags": [
-        "Head-of-Sales",
-        "Sales-Director",
-        "Enterprise-Sales-Director",
-        "B2B-Sales-Leadership",
-        "Sales-Strategy"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "c724f4fa1366",
-      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
-      "company": "gitlab",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
+      "location": "UK - Remote",
+      "remote": false,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
-      "postedAt": "2026-12-18T06:55:31.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/multiplier-holdings/remote-portfolio-growth-marketing-expert-180337",
+      "postedAt": "2026-12-18T12:40:14.000Z",
       "salary": null,
       "tags": [
-        "Platforms Engineering"
+        "Business Operations"
       ],
       "isNew": true
     },
     {
-      "id": "693c359ff042",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "company": "gitlab",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
-      "postedAt": "2026-12-18T06:55:31.000Z",
-      "salary": null,
-      "tags": [
-        "AI Engineering"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "d84967af4bb4",
-      "title": "Engineering Manager, Architecture Engineering",
-      "company": "gitlab",
+      "id": "afae7dcfb5ef",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
       "role": "other-tech",
       "roleLabel": "تقني (عام)",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote",
+      "location": "Remote job",
       "remote": true,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-396087",
-      "postedAt": "2026-12-18T06:55:31.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
+      "postedAt": "2026-12-18T12:31:49.000Z",
       "salary": null,
       "tags": [
-        "Architecture Engineering"
+        "Software Engineering",
+        "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "72b8a340d0eb",
-      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
-      "company": "gitlab",
-      "role": "backend",
-      "roleLabel": "Backend",
+      "id": "503fced29006",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "role": "qa",
+      "roleLabel": "QA",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
-      "postedAt": "2026-12-18T06:55:31.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
+      "postedAt": "2026-12-18T09:55:16.000Z",
       "salary": null,
       "tags": [
-        "DevOps Engineering"
+        "Web App Development"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "3e4b52117333",
+      "title": "Staff Machine Learning Engineer, Pricing and Customization",
+      "company": "Hopper",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "England - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hopper/remote-staff-machine-learning-engineer-pricing-and-customization-61269",
+      "postedAt": "2026-12-18T09:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Travel Tech"
       ],
       "isNew": true
     },
@@ -198,7 +217,47 @@
       "tags": [
         "EMEA - Enterprise"
       ],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "c724f4fa1366",
+      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
+      "company": "gitlab",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
+      "postedAt": "2026-12-18T06:55:31.000Z",
+      "salary": null,
+      "tags": [
+        "Platforms Engineering"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "693c359ff042",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "company": "gitlab",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
+      "postedAt": "2026-12-18T06:55:31.000Z",
+      "salary": null,
+      "tags": [
+        "AI Engineering"
+      ],
+      "isNew": false
     },
     {
       "id": "5cf45486b1ca",
@@ -221,6 +280,46 @@
       "isNew": false
     },
     {
+      "id": "d84967af4bb4",
+      "title": "Engineering Manager, Architecture Engineering",
+      "company": "gitlab",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-396087",
+      "postedAt": "2026-12-18T06:55:31.000Z",
+      "salary": null,
+      "tags": [
+        "Architecture Engineering"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "72b8a340d0eb",
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "company": "gitlab",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
+      "postedAt": "2026-12-18T06:55:31.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps Engineering"
+      ],
+      "isNew": false
+    },
+    {
       "id": "bb1fef1cd184",
       "title": "Senior Product Engineer II",
       "company": "prolific",
@@ -238,7 +337,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f774f1fba7d5",
@@ -258,7 +357,7 @@
       "tags": [
         "S&M"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "63e2252e73fe",
@@ -278,7 +377,7 @@
       "tags": [
         "DevOps & Infrastructure"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b5290c4e872",
@@ -362,67 +461,6 @@
       "isNew": false
     },
     {
-      "id": "3c51c53e9d9a",
-      "title": "Senior Account Executive - Americas",
-      "company": "Hopae",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/hopae/remote-senior-account-executive-americas-116695",
-      "postedAt": "2026-12-17T15:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "Revenue"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2e2988345e2d",
-      "title": "Head of Revenue Operations",
-      "company": "Haut Ai",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-revenue-operations-71869",
-      "postedAt": "2026-12-17T15:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c11c62218597",
-      "title": "Data Engineering Manager",
-      "company": "All Your BI",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
-      "postedAt": "2026-12-17T12:51:24.000Z",
-      "salary": null,
-      "tags": [
-        "Delivery",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
       "id": "c73b7c620d9f",
       "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
       "company": "Working Solutions",
@@ -439,26 +477,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d6528844118b",
-      "title": "Account Executive - French-speaking Switzerland (Romandie)",
-      "company": "Exeon Analytics",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "remote or office, Zürich, Switzerland",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/exeon-analytics/remote-account-executive-french-speaking-switzerland-romandie-399732",
-      "postedAt": "2026-12-17T00:31:23.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
       ],
       "isNew": false
     },
@@ -498,24 +516,6 @@
       "tags": [
         "sales"
       ],
-      "isNew": false
-    },
-    {
-      "id": "1ab65d20ae17",
-      "title": "CTO, Founding Engineer",
-      "company": "Starloom AI",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (worldwide)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50905278",
-      "postedAt": "2026-12-15T14:24:12.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     },
     {
@@ -850,9 +850,9 @@
       "isNew": false
     },
     {
-      "id": "787a071e31b3",
+      "id": "9b9a6cf817c9",
       "title": "Head of Engineering, Head of Applied AI, Lead Full Stack Engineer",
-      "company": "Global Development Incubator (GDI)",
+      "company": "UPDATE (Dec 18): Applications for the Lead Full Stack Engineer role will close at 11:59 p.m. on Sunday, December 20 (Anywhere on Earth time). The Head of Engineering and Head of Applied AI roles remain open. Global Development Incubator (GDI)",
       "role": "data",
       "roleLabel": "Data / AI",
       "junior": false,
@@ -865,7 +865,7 @@
       "postedAt": "2026-12-11T19:56:42.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "445b65239c6a",
