@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T14:51:04.151Z",
+  "generatedAt": "2026-12-18T19:37:39.258Z",
   "date": "2026-12-18",
   "stats": {
-    "collected": 1783,
+    "collected": 1781,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,38 +38,136 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 377,
+        "count": 376,
         "error": null
       },
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 233,
+        "count": 232,
         "error": null
       }
     ]
   },
-  "count": 199,
+  "count": 190,
   "newCount": 6,
   "jobs": [
     {
-      "id": "5997cdc5c18e",
-      "title": "Account Executive, Commercial Accounts",
-      "company": "veeamsoftware",
-      "role": "sales",
-      "roleLabel": "مبيعات",
+      "id": "e3ef41f2efba",
+      "title": "HR Generalist",
+      "company": "COGNNA",
+      "role": "other",
+      "roleLabel": "غير مصنف",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/cognna/jobs/hr-generalist?utm_source=api",
+      "postedAt": "2026-12-18T18:54:02.000Z",
+      "salary": null,
+      "tags": [
+        "HR-Generalist",
+        "Talent-Acquisition-Specialist",
+        "Technical-Recruiter",
+        "Human-Resources-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "32943b7ea470",
+      "title": "Audio Editor for Dialogue / Audio Post-Production - Freelance AI Trainer Project",
+      "company": "Invisible Technologies",
+      "role": "teaching",
+      "roleLabel": "تدريس",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/inv/jobs/audio-editor-for-dialogue-audio-post-production-freelance-ai-trainer-project?utm_source=api",
+      "postedAt": "2026-12-18T18:15:35.000Z",
+      "salary": "15-30 USD",
+      "tags": [
+        "Audio-Editor",
+        "Audio-Engineer",
+        "Dialogue-Editor",
+        "Audio-Post-Production",
+        "Multimedia-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f25fcb22f853",
+      "title": "SEO and Partnerships Lead (Remote, India)",
+      "company": "Awesome Solutions",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager?utm_source=api",
+      "postedAt": "2026-12-18T17:47:48.000Z",
+      "salary": "24000-36000 USD",
+      "tags": [
+        "SEO-Lead",
+        "Partnerships-Lead",
+        "SEO-Team-Lead",
+        "Sales-and-Partnerships-Lead",
+        "Partnership-Lead",
+        "Agency-Partnerships-Lead",
+        "Growth-Partnerships-Lead",
+        "SEO-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "58f97cc2141e",
+      "title": "Hungarian Voice Actor - AI Trainer",
+      "company": "Invisible Technologies",
+      "role": "teaching",
+      "roleLabel": "تدريس",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/inv/jobs/hungarian-voice-actor-ai-trainer?utm_source=api",
+      "postedAt": "2026-12-18T17:37:34.000Z",
+      "salary": "6-65 USD",
+      "tags": [
+        "Language-and-Linguistics",
+        "Voice-Acting",
+        "AI-Training",
+        "Linguistics",
+        "Voice-Over"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9facb4c94fe4",
+      "title": "SQL Developer – AI Prompting & Context Engineering",
+      "company": "Bromcom Computers Plc",
+      "role": "data",
+      "roleLabel": "Data / AI",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote",
+      "location": "Remote job",
       "remote": true,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-accounts-450956",
-      "postedAt": "2026-12-18T12:55:18.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
+      "postedAt": "2026-12-18T15:31:53.000Z",
       "salary": null,
       "tags": [
-        "Field Sales",
-        "Central 1000030"
+        "Software & QA",
+        "Remote"
       ],
       "isNew": true
     },
@@ -92,31 +190,28 @@
         "Field Sales",
         "Central 1000030"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "79d92bcc3be1",
-      "title": "Business Copywriter and Storyteller",
-      "company": "Kinship Ventures",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
+      "id": "5997cdc5c18e",
+      "title": "Account Executive, Commercial Accounts",
+      "company": "veeamsoftware",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
+      "bucket": "worldwide",
+      "location": "Remote",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/kinship-ventures/jobs/business-copywriter-and-storyteller?utm_source=api",
-      "postedAt": "2026-12-18T12:46:35.000Z",
-      "salary": "15-20 USD",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-accounts-450956",
+      "postedAt": "2026-12-18T12:55:18.000Z",
+      "salary": null,
       "tags": [
-        "Business-Copywriter",
-        "Content-Writer",
-        "Business-Writing",
-        "Copywriter",
-        "Ghost-Writer"
+        "Field Sales",
+        "Central 1000030"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c9c95f35e67c",
@@ -136,7 +231,7 @@
       "tags": [
         "Business Operations"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "afae7dcfb5ef",
@@ -197,7 +292,7 @@
       "tags": [
         "Travel Tech"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f2761adf12d2",
@@ -216,146 +311,6 @@
       "salary": null,
       "tags": [
         "EMEA - Enterprise"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c724f4fa1366",
-      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
-      "company": "gitlab",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
-      "postedAt": "2026-12-18T06:55:31.000Z",
-      "salary": null,
-      "tags": [
-        "Platforms Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "693c359ff042",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "company": "gitlab",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
-      "postedAt": "2026-12-18T06:55:31.000Z",
-      "salary": null,
-      "tags": [
-        "AI Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5cf45486b1ca",
-      "title": "Engineering Manager, Architecture Engineering: Async",
-      "company": "gitlab",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-async-321004",
-      "postedAt": "2026-12-18T06:55:31.000Z",
-      "salary": null,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d84967af4bb4",
-      "title": "Engineering Manager, Architecture Engineering",
-      "company": "gitlab",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-396087",
-      "postedAt": "2026-12-18T06:55:31.000Z",
-      "salary": null,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "72b8a340d0eb",
-      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
-      "company": "gitlab",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
-      "postedAt": "2026-12-18T06:55:31.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "bb1fef1cd184",
-      "title": "Senior Product Engineer II",
-      "company": "prolific",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-ii-43989",
-      "postedAt": "2026-12-18T06:55:22.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f774f1fba7d5",
-      "title": "Account Executive",
-      "company": "Livekit",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Germany (Remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/livekit/remote-account-executive-401827",
-      "postedAt": "2026-12-18T03:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "S&M"
       ],
       "isNew": false
     },
@@ -400,65 +355,28 @@
       "isNew": false
     },
     {
-      "id": "9b5f0e38914b",
-      "title": "Technical Program Manager, Software",
-      "company": "Swarmaero",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "39570e7dc0c4",
+      "title": "Head of Marketing & Communications",
+      "company": "garden3d",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
+      "bucket": "remote-unknown",
+      "location": "",
       "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
-      "postedAt": "2026-12-18T00:40:23.000Z",
-      "salary": null,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+      "postedAt": "2026-12-17T16:52:19.000Z",
+      "salary": "$140k - $250k",
       "tags": [
-        "Program Management"
+        "senior",
+        "marketing",
+        "design",
+        "full time",
+        "content writing"
       ],
-      "isNew": false
-    },
-    {
-      "id": "e6907bd480bd",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-27639",
-      "postedAt": "2026-12-17T21:51:31.000Z",
-      "salary": null,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ac8934d24257",
-      "title": "AI Product Engineer",
-      "company": "Finary",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
-      "postedAt": "2026-12-17T21:40:22.000Z",
-      "salary": null,
-      "tags": [
-        "Operations"
-      ],
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "c73b7c620d9f",
@@ -863,24 +781,6 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50858355",
       "postedAt": "2026-12-11T19:56:42.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": true
-    },
-    {
-      "id": "445b65239c6a",
-      "title": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL",
-      "company": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé CV: https: www.linkedin.com in eddyvalverde",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50858341",
-      "postedAt": "2026-12-11T19:55:50.000Z",
       "salary": null,
       "tags": [],
       "isNew": false
@@ -1734,6 +1634,26 @@
       "postedAt": "2026-12-07T18:30:15.000Z",
       "salary": null,
       "tags": [],
+      "isNew": false
+    },
+    {
+      "id": "51b7b6e788fb",
+      "title": "Engineering Manager, Architecture Engineering: Async",
+      "company": "GitLab",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-07T06:05:17.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
       "isNew": false
     },
     {
@@ -3889,86 +3809,6 @@
       "sourceName": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "postedAt": "2026-11-28T06:01:00.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1042155276a0",
-      "title": "Enterprise Sales Executive (UK)",
-      "company": "Keeper Security",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-27T18:32:51.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "3a7840ba8243",
-      "title": "Commercial Sales Engineer - East",
-      "company": "Zscaler",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-11-27T18:32:38.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a5b469425f77",
-      "title": "Staff Security Engineer - SecOps & Threats",
-      "company": "6sense",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-secops-threats?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-27T18:31:47.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "47d4251383bb",
-      "title": "Sales Development Representative- Federal- East Coast",
-      "company": "Ping Identity",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-development-representative-federal-east-coast?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-27T18:31:37.000Z",
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
