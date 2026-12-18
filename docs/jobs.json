@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T19:37:39.258Z",
-  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T23:29:54.656Z",
+  "date": "2026-12-19",
   "stats": {
-    "collected": 1781,
+    "collected": 1782,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,115 +38,433 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 376,
+        "count": 378,
         "error": null
       },
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 232,
+        "count": 231,
         "error": null
       }
     ]
   },
-  "count": 190,
-  "newCount": 6,
+  "count": 201,
+  "newCount": 19,
   "jobs": [
     {
-      "id": "e3ef41f2efba",
-      "title": "HR Generalist",
-      "company": "COGNNA",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/cognna/jobs/hr-generalist?utm_source=api",
-      "postedAt": "2026-12-18T18:54:02.000Z",
-      "salary": null,
-      "tags": [
-        "HR-Generalist",
-        "Talent-Acquisition-Specialist",
-        "Technical-Recruiter",
-        "Human-Resources-Specialist"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "32943b7ea470",
-      "title": "Audio Editor for Dialogue / Audio Post-Production - Freelance AI Trainer Project",
-      "company": "Invisible Technologies",
-      "role": "teaching",
-      "roleLabel": "تدريس",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/inv/jobs/audio-editor-for-dialogue-audio-post-production-freelance-ai-trainer-project?utm_source=api",
-      "postedAt": "2026-12-18T18:15:35.000Z",
-      "salary": "15-30 USD",
-      "tags": [
-        "Audio-Editor",
-        "Audio-Engineer",
-        "Dialogue-Editor",
-        "Audio-Post-Production",
-        "Multimedia-Specialist"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f25fcb22f853",
-      "title": "SEO and Partnerships Lead (Remote, India)",
-      "company": "Awesome Solutions",
+      "id": "9082a0fb7ef7",
+      "title": "Creative Brand Designer | Branding, AI & Motion | Contractor",
+      "company": "Birg",
       "role": "marketing",
       "roleLabel": "تسويق وسوشيال",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
+      "bucket": "egypt",
+      "location": "Egypt, Philippines, Poland, Serbia, Slovenia, Vietnam",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager?utm_source=api",
-      "postedAt": "2026-12-18T17:47:48.000Z",
-      "salary": "24000-36000 USD",
+      "url": "https://himalayas.app/companies/birg/jobs/creative-brand-designer-branding-ai-motion-contractor?utm_source=api",
+      "postedAt": "2026-12-18T23:04:14.000Z",
+      "salary": null,
       "tags": [
-        "SEO-Lead",
-        "Partnerships-Lead",
-        "SEO-Team-Lead",
-        "Sales-and-Partnerships-Lead",
-        "Partnership-Lead",
-        "Agency-Partnerships-Lead",
-        "Growth-Partnerships-Lead",
-        "SEO-Manager"
+        "Brand-Designer",
+        "Graphic-Designer",
+        "Visual-Designer",
+        "Motion-Graphics-Designer"
       ],
       "isNew": true
     },
     {
-      "id": "58f97cc2141e",
-      "title": "Hungarian Voice Actor - AI Trainer",
-      "company": "Invisible Technologies",
-      "role": "teaching",
-      "roleLabel": "تدريس",
+      "id": "cedd3c7c5ba7",
+      "title": "Customer Support Representative - Egypt",
+      "company": "Community Phone",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/community-phone/jobs/customer-support-representative-egypt?utm_source=api",
+      "postedAt": "2026-12-18T21:52:53.000Z",
+      "salary": "6-6 USD",
+      "tags": [
+        "Customer-Support-Representative",
+        "Customer-Service",
+        "Call-Center-Representative",
+        "Client-Services-Specialist",
+        "Customer-Success-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a59e486c140c",
+      "title": "Carrier Relations Manager – Telecom Procurement (Remote)",
+      "company": "Keepgo",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "remote-unknown",
       "location": "",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/inv/jobs/hungarian-voice-actor-ai-trainer?utm_source=api",
-      "postedAt": "2026-12-18T17:37:34.000Z",
-      "salary": "6-65 USD",
+      "url": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
+      "postedAt": "2026-12-18T21:41:02.000Z",
+      "salary": null,
       "tags": [
-        "Language-and-Linguistics",
-        "Voice-Acting",
-        "AI-Training",
-        "Linguistics",
-        "Voice-Over"
+        "Telecommunications-Procurement-Manager",
+        "Carrier-Relations-Manager",
+        "Telecom-Partnerships-Manager",
+        "Telecom-Procurement-Director",
+        "Procurement-Manager",
+        "Procurement-Specialist",
+        "Strategic-Partnerships-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "acdfe1947f75",
+      "title": "Customer Success Manager (Legal Teams)",
+      "company": "Wansom AI",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams?utm_source=api",
+      "postedAt": "2026-12-18T21:41:02.000Z",
+      "salary": null,
+      "tags": [
+        "Legal-Technology-Customer-Success-Manager",
+        "Legal-Customer-Success",
+        "Customer-Success-Manager",
+        "Customer-Success",
+        "Enterprise-Customer-Success-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b01711de0a20",
+      "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+      "company": "Wansom AI",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
+      "postedAt": "2026-12-18T21:41:02.000Z",
+      "salary": null,
+      "tags": [
+        "Full-Stack-Developer-(Next.Js-React)",
+        "Full-Stack-Engineer",
+        "Full-Stack-Developer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e7b1ddc7fa15",
+      "title": "AI Engineer (LLM Applications)",
+      "company": "Wansom AI",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
+      "postedAt": "2026-12-18T21:41:01.000Z",
+      "salary": null,
+      "tags": [
+        "AI-LLM-Engineer",
+        "LLM-Applications-Engineer",
+        "AI-LLM-Software-Engineer",
+        "LLM-Engineer",
+        "AI-LLM-Research-Engineer",
+        "LLM-Applications-Engineering",
+        "AI-Applications-Engineer",
+        "AI-Application-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e610dfdb8661",
+      "title": "Staff Engineer",
+      "company": "Pennylane SAS",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
+      "postedAt": "2026-12-18T21:40:14.000Z",
+      "salary": null,
+      "tags": [
+        "Tech"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "17651c7b3840",
+      "title": "Junior Software/Data Engineer",
+      "company": "CoW DAO",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": true,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+      "postedAt": "2026-12-18T21:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f164289bacc0",
+      "title": "Research Engineer Intern (Multimodal LLM)",
+      "company": "Tether Operations Limited",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": true,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7a9fb52b3d2e",
+      "title": "AI Research Engineer (Agentic Post-training) - 100% Remote Worldwide",
+      "company": "Tether Operations Limited",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-post-training-100-remote-worldwide-united-kindom-96603",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c25054a3fd04",
+      "title": "AI Research Engineer (Multi-Modal & Vision) - 100% Remote Worldwide",
+      "company": "Tether Operations Limited",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-multi-modal-vision-100-remote-worldwide-united-kindom-72011",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "30566fcb475b",
+      "title": "AI Research Engineer (Model Compression & Quantization)",
+      "company": "Tether Operations Limited",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-model-compression-quantization-united-kindom-159748",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9dd94dbca0c3",
+      "title": "AI Research Engineer (Model Compression & Quantization) - 100% Remote Worldwide",
+      "company": "Tether Operations Limited",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-model-compression-quantization-100-remote-worldwide-united-kindom-348511",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a2963deb8ff4",
+      "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+      "company": "Tether Operations Limited",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-pre-training-llm-multi-modal-united-kindom-497269",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "61b9149c3e3b",
+      "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal) - 100% Remote Worldwide",
+      "company": "Tether Operations Limited",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-pre-training-llm-multi-modal-100-remote-worldwide-united-kindom-442530",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "74903a5e76a1",
+      "title": "Product Engineering Lead (QVAC) (100% remote)",
+      "company": "Tether Operations Limited",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/product-engineering-lead-qvac-100-remote-london-273021",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "18b6f6c0732c",
+      "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+      "company": "Tether Operations Limited",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "79e8a3ea5542",
+      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+      "company": "Tether Operations Limited",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/fullstack-engineer-agenticops-100-remote-united-kindom-333132",
+      "postedAt": "2026-12-18T21:31:36.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "908b87626dbe",
+      "title": "Account Manager (m/w/d)",
+      "company": "Cosuno",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin/Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-berlin-453863",
+      "postedAt": "2026-12-18T18:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Success I Subcontractor"
       ],
       "isNew": true
     },
@@ -169,7 +487,7 @@
         "Software & QA",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4f205ead3cec",
@@ -214,26 +532,6 @@
       "isNew": false
     },
     {
-      "id": "c9c95f35e67c",
-      "title": "Portfolio Growth Marketing Expert",
-      "company": "Multiplier Holdings",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "UK - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/multiplier-holdings/remote-portfolio-growth-marketing-expert-180337",
-      "postedAt": "2026-12-18T12:40:14.000Z",
-      "salary": null,
-      "tags": [
-        "Business Operations"
-      ],
-      "isNew": false
-    },
-    {
       "id": "afae7dcfb5ef",
       "title": "Software Test Engineer",
       "company": "SwissPeak Partners GmbH",
@@ -251,46 +549,6 @@
       "tags": [
         "Software Engineering",
         "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "503fced29006",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "role": "qa",
-      "roleLabel": "QA",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
-      "postedAt": "2026-12-18T09:55:16.000Z",
-      "salary": null,
-      "tags": [
-        "Web App Development"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "3e4b52117333",
-      "title": "Staff Machine Learning Engineer, Pricing and Customization",
-      "company": "Hopper",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "England - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hopper/remote-staff-machine-learning-engineer-pricing-and-customization-61269",
-      "postedAt": "2026-12-18T09:40:12.000Z",
-      "salary": null,
-      "tags": [
-        "Travel Tech"
       ],
       "isNew": false
     },
@@ -335,26 +593,6 @@
       "isNew": false
     },
     {
-      "id": "4b5290c4e872",
-      "title": "Account Executive New Business, French Market (based in Barcelona)",
-      "company": "Theknotworldwide",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298",
-      "postedAt": "2026-12-18T00:55:25.000Z",
-      "salary": null,
-      "tags": [
-        "New Business"
-      ],
-      "isNew": false
-    },
-    {
       "id": "39570e7dc0c4",
       "title": "Head of Marketing & Communications",
       "company": "garden3d",
@@ -376,7 +614,7 @@
         "full time",
         "content writing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c73b7c620d9f",
