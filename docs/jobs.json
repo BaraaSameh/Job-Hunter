@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T04:48:44.188Z",
+  "generatedAt": "2026-12-19T10:35:35.049Z",
   "date": "2026-12-19",
   "stats": {
-    "collected": 1780,
+    "collected": 1766,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 378,
+        "count": 364,
         "error": null
       },
       {
@@ -49,9 +49,365 @@
       }
     ]
   },
-  "count": 196,
-  "newCount": 3,
+  "count": 199,
+  "newCount": 17,
   "jobs": [
+    {
+      "id": "7a9081b586c0",
+      "title": "Staff Engineer | Voyagu",
+      "company": "Hirehire",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
+      "postedAt": "2026-12-19T06:40:28.000Z",
+      "salary": null,
+      "tags": [
+        "AI/ML/Tech"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fbc15b71f3ae",
+      "title": "Sales Engineer (EMEA)",
+      "company": "Constructor",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+      "postedAt": "2026-12-19T06:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c03560b3ebaa",
+      "title": "Machine Learning Engineer: Ranking & Personalization",
+      "company": "Constructor",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
+      "postedAt": "2026-12-19T06:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "85092cf78996",
+      "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
+      "company": "Natuvion GmbH",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
+      "postedAt": "2026-12-19T06:31:43.000Z",
+      "salary": null,
+      "tags": [
+        "Product Development",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1a1b7a2150ca",
+      "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
+      "company": "Natuvion GmbH",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
+      "postedAt": "2026-12-19T06:31:43.000Z",
+      "salary": null,
+      "tags": [
+        "Product Development",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6a8e2e5ab54d",
+      "title": "Influencer Management & Influencer Marketing Coordinator",
+      "company": "POSEIDON",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/poseidon-comms/jobs/influencer-management-influencer-marketing-coordinator?utm_source=api",
+      "postedAt": "2026-12-19T05:42:18.000Z",
+      "salary": null,
+      "tags": [
+        "Influencer-Marketing-Coordinator",
+        "Influencer-Manager",
+        "Influencer-Marketing-Manager",
+        "Social-Media-Marketing-Coordinator",
+        "Public-Relations-Coordinator"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ff1f3c23b463",
+      "title": "Backend Engineer",
+      "company": "micro1",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api",
+      "postedAt": "2026-12-19T05:20:30.000Z",
+      "salary": "60-110 USD",
+      "tags": [
+        "Backend-Engineer",
+        "Backend-Engineering",
+        "Backend-Infrastructure-Engineer",
+        "Backend-Systems-Engineer",
+        "Backend-Services-Engineer",
+        "Product-Backend-Engineer",
+        "Backend-Platform-Engineer",
+        "Backend-Design-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0384eb03c1c2",
+      "title": "Growth Marketing Manager, Platform (Developer Tools)",
+      "company": "Bitrise",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/bitrise/jobs/growth-marketing-manager-platform-developer-tools?utm_source=api",
+      "postedAt": "2026-12-19T04:12:45.000Z",
+      "salary": null,
+      "tags": [
+        "Growth-Marketing-Manager",
+        "Product-Marketing-Manager",
+        "Developer-Marketing-Manager",
+        "Marketing-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0b72f435eb34",
+      "title": "Sales Account Executive",
+      "company": "Everfield",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "France - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/everfield/sales-account-executive-paris-318020",
+      "postedAt": "2026-12-19T03:40:16.000Z",
+      "salary": null,
+      "tags": [
+        "Synergee"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6297fa933faa",
+      "title": "Senior Manager, Application Security",
+      "company": "Consensys",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/163118-senior-manager-application-security",
+      "postedAt": "2026-12-19T02:49:49.000Z",
+      "salary": null,
+      "tags": [
+        "Cybersecurity"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "791ed8499744",
+      "title": "Machine Learning Engineer (Governance ML Platform)",
+      "company": "EDB",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/155746-machine-learning-engineer-governance-ml-platform",
+      "postedAt": "2026-12-19T02:48:08.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "56cb08f8c8e6",
+      "title": "Enterprise Customer Success Manager (French speaker)",
+      "company": "Canonical",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/155706-enterprise-customer-success-manager-french-speaker",
+      "postedAt": "2026-12-19T02:47:57.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support & Success"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "42b6eb99c3be",
+      "title": "Enterprise Customer Success Manager",
+      "company": "Canonical",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/155703-enterprise-customer-success-manager-9",
+      "postedAt": "2026-12-19T02:47:56.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Support & Success"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5c7a8485bdb5",
+      "title": "Software Engineer - Auth",
+      "company": "Supabase",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "postedAt": "2026-12-19T02:46:56.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f284ee3b3543",
+      "title": "Channel Partner Sales Executive, UKI",
+      "company": "Canonical",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/146233-channel-partner-sales-executive-uki",
+      "postedAt": "2026-12-19T02:46:45.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a5cd0b1f1721",
+      "title": "Affiliate Business Development Manager - MENA",
+      "company": "OKX",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/146041-affiliate-business-development-manager-mena",
+      "postedAt": "2026-12-19T02:46:43.000Z",
+      "salary": null,
+      "tags": [
+        "Business Development"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "41e7c94a02d1",
+      "title": "Enterprise Account Executive, EMEA",
+      "company": "Cresta",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA, UK",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/150869-enterprise-account-executive-emea",
+      "postedAt": "2026-12-19T02:46:31.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
     {
       "id": "62359d77d387",
       "title": "Account Executive, Commercial",
@@ -70,7 +426,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "15bd46fac2be",
@@ -90,7 +446,7 @@
       "tags": [
         "Dedicated Engineering Teams"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e610dfdb8661",
@@ -129,216 +485,6 @@
       "salary": null,
       "tags": [
         "Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f164289bacc0",
-      "title": "Research Engineer Intern (Multimodal LLM)",
-      "company": "Tether Operations Limited",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": true,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "7a9fb52b3d2e",
-      "title": "AI Research Engineer (Agentic Post-training) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-post-training-100-remote-worldwide-united-kindom-96603",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c25054a3fd04",
-      "title": "AI Research Engineer (Multi-Modal & Vision) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-multi-modal-vision-100-remote-worldwide-united-kindom-72011",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "30566fcb475b",
-      "title": "AI Research Engineer (Model Compression & Quantization)",
-      "company": "Tether Operations Limited",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-model-compression-quantization-united-kindom-159748",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9dd94dbca0c3",
-      "title": "AI Research Engineer (Model Compression & Quantization) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-model-compression-quantization-100-remote-worldwide-united-kindom-348511",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a2963deb8ff4",
-      "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
-      "company": "Tether Operations Limited",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-pre-training-llm-multi-modal-united-kindom-497269",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "61b9149c3e3b",
-      "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-pre-training-llm-multi-modal-100-remote-worldwide-united-kindom-442530",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "74903a5e76a1",
-      "title": "Product Engineering Lead (QVAC) (100% remote)",
-      "company": "Tether Operations Limited",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/product-engineering-lead-qvac-100-remote-london-273021",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "18b6f6c0732c",
-      "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
-      "company": "Tether Operations Limited",
-      "role": "mobile",
-      "roleLabel": "Mobile",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "79e8a3ea5542",
-      "title": "Fullstack Engineer - AgenticOps (100% Remote)",
-      "company": "Tether Operations Limited",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/fullstack-engineer-agenticops-100-remote-united-kindom-333132",
-      "postedAt": "2026-12-18T21:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering",
-        "Remote"
       ],
       "isNew": false
     },
@@ -425,26 +571,6 @@
       "isNew": false
     },
     {
-      "id": "63e2252e73fe",
-      "title": "Platform Engineer - Compute",
-      "company": "Supabase",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-      "postedAt": "2026-12-18T02:30:41.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "isNew": false
-    },
-    {
       "id": "f1a20d80d29c",
       "title": "Senior Software Engineer AI Enablement",
       "company": "NinjaOne",
@@ -469,7 +595,7 @@
         "engineer",
         "digital nomad"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "39570e7dc0c4",
@@ -663,29 +789,6 @@
       "postedAt": "2026-12-14T17:09:17.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "3894adf063d0",
-      "title": "Platform Engineer",
-      "company": "Kagi",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
-      "postedAt": "2026-12-14T15:17:14.000Z",
-      "salary": "$90k - $140k",
-      "tags": [
-        "dev",
-        "engineer",
-        "programming",
-        "api"
-      ],
       "isNew": false
     },
     {
@@ -2409,26 +2512,6 @@
       "isNew": false
     },
     {
-      "id": "8e6035d3340f",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Ping Identity",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-04T06:02:22.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
       "id": "064f2a3925a3",
       "title": "Senior Renewals Account Manager",
       "company": "Ping Identity",
@@ -3909,26 +3992,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "8cedee9fce18",
-      "title": "Senior Software Engineer",
-      "company": "Talkspace",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-11-28T06:01:00.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
       ],
       "isNew": false
     }
