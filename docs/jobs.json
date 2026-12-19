@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T23:29:54.656Z",
+  "generatedAt": "2026-12-19T04:48:44.188Z",
   "date": "2026-12-19",
   "stats": {
-    "collected": 1782,
+    "collected": 1780,
     "sourcesOk": 7,
     "sources": [
       {
@@ -20,7 +20,7 @@
       {
         "name": "remoteok",
         "label": "Remote OK",
-        "count": 100,
+        "count": 99,
         "error": null
       },
       {
@@ -44,157 +44,51 @@
       {
         "name": "hn",
         "label": "HN Who is hiring",
-        "count": 231,
+        "count": 230,
         "error": null
       }
     ]
   },
-  "count": 201,
-  "newCount": 19,
+  "count": 196,
+  "newCount": 3,
   "jobs": [
     {
-      "id": "9082a0fb7ef7",
-      "title": "Creative Brand Designer | Branding, AI & Motion | Contractor",
-      "company": "Birg",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
+      "id": "62359d77d387",
+      "title": "Account Executive, Commercial",
+      "company": "Temporal Technologies",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt, Philippines, Poland, Serbia, Slovenia, Vietnam",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/birg/jobs/creative-brand-designer-branding-ai-motion-contractor?utm_source=api",
-      "postedAt": "2026-12-18T23:04:14.000Z",
+      "bucket": "worldwide",
+      "location": "United Kingdom (Remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-account-executive-commercial-195738",
+      "postedAt": "2026-12-19T00:40:14.000Z",
       "salary": null,
       "tags": [
-        "Brand-Designer",
-        "Graphic-Designer",
-        "Visual-Designer",
-        "Motion-Graphics-Designer"
+        "Sales"
       ],
       "isNew": true
     },
     {
-      "id": "cedd3c7c5ba7",
-      "title": "Customer Support Representative - Egypt",
-      "company": "Community Phone",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
+      "id": "15bd46fac2be",
+      "title": "QA Automation Engineer (Backend)",
+      "company": "Ideasoft",
+      "role": "qa",
+      "roleLabel": "QA",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
+      "bucket": "worldwide",
+      "location": "Remote",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/community-phone/jobs/customer-support-representative-egypt?utm_source=api",
-      "postedAt": "2026-12-18T21:52:53.000Z",
-      "salary": "6-6 USD",
-      "tags": [
-        "Customer-Support-Representative",
-        "Customer-Service",
-        "Call-Center-Representative",
-        "Client-Services-Specialist",
-        "Customer-Success-Specialist"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a59e486c140c",
-      "title": "Carrier Relations Manager – Telecom Procurement (Remote)",
-      "company": "Keepgo",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
-      "postedAt": "2026-12-18T21:41:02.000Z",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "postedAt": "2026-12-19T00:40:13.000Z",
       "salary": null,
       "tags": [
-        "Telecommunications-Procurement-Manager",
-        "Carrier-Relations-Manager",
-        "Telecom-Partnerships-Manager",
-        "Telecom-Procurement-Director",
-        "Procurement-Manager",
-        "Procurement-Specialist",
-        "Strategic-Partnerships-Manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "acdfe1947f75",
-      "title": "Customer Success Manager (Legal Teams)",
-      "company": "Wansom AI",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams?utm_source=api",
-      "postedAt": "2026-12-18T21:41:02.000Z",
-      "salary": null,
-      "tags": [
-        "Legal-Technology-Customer-Success-Manager",
-        "Legal-Customer-Success",
-        "Customer-Success-Manager",
-        "Customer-Success",
-        "Enterprise-Customer-Success-Manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "b01711de0a20",
-      "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
-      "company": "Wansom AI",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
-      "postedAt": "2026-12-18T21:41:02.000Z",
-      "salary": null,
-      "tags": [
-        "Full-Stack-Developer-(Next.Js-React)",
-        "Full-Stack-Engineer",
-        "Full-Stack-Developer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "e7b1ddc7fa15",
-      "title": "AI Engineer (LLM Applications)",
-      "company": "Wansom AI",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
-      "postedAt": "2026-12-18T21:41:01.000Z",
-      "salary": null,
-      "tags": [
-        "AI-LLM-Engineer",
-        "LLM-Applications-Engineer",
-        "AI-LLM-Software-Engineer",
-        "LLM-Engineer",
-        "AI-LLM-Research-Engineer",
-        "LLM-Applications-Engineering",
-        "AI-Applications-Engineer",
-        "AI-Application-Engineer"
+        "Dedicated Engineering Teams"
       ],
       "isNew": true
     },
@@ -216,7 +110,7 @@
       "tags": [
         "Tech"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17651c7b3840",
@@ -236,7 +130,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f164289bacc0",
@@ -257,7 +151,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7a9fb52b3d2e",
@@ -278,7 +172,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c25054a3fd04",
@@ -299,7 +193,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30566fcb475b",
@@ -320,7 +214,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9dd94dbca0c3",
@@ -341,7 +235,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2963deb8ff4",
@@ -362,7 +256,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "61b9149c3e3b",
@@ -383,7 +277,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "74903a5e76a1",
@@ -404,7 +298,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "18b6f6c0732c",
@@ -425,7 +319,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "79e8a3ea5542",
@@ -446,7 +340,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "908b87626dbe",
@@ -466,27 +360,6 @@
       "tags": [
         "Customer Success I Subcontractor"
       ],
-      "isNew": true
-    },
-    {
-      "id": "9facb4c94fe4",
-      "title": "SQL Developer – AI Prompting & Context Engineering",
-      "company": "Bromcom Computers Plc",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-      "postedAt": "2026-12-18T15:31:53.000Z",
-      "salary": null,
-      "tags": [
-        "Software & QA",
-        "Remote"
-      ],
       "isNew": false
     },
     {
@@ -502,27 +375,6 @@
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
-      "postedAt": "2026-12-18T12:55:18.000Z",
-      "salary": null,
-      "tags": [
-        "Field Sales",
-        "Central 1000030"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5997cdc5c18e",
-      "title": "Account Executive, Commercial Accounts",
-      "company": "veeamsoftware",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-accounts-450956",
       "postedAt": "2026-12-18T12:55:18.000Z",
       "salary": null,
       "tags": [
@@ -553,22 +405,22 @@
       "isNew": false
     },
     {
-      "id": "f2761adf12d2",
-      "title": "Strategic Account Executive, France",
-      "company": "gitlab",
-      "role": "sales",
-      "roleLabel": "مبيعات",
+      "id": "26316c11c274",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "company": "GitLab",
+      "role": "data",
+      "roleLabel": "Data / AI",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote",
+      "location": "EMEA",
       "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-strategic-account-executive-france-382126",
-      "postedAt": "2026-12-18T06:55:31.000Z",
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+      "postedAt": "2026-12-18T03:20:06.000Z",
       "salary": null,
       "tags": [
-        "EMEA - Enterprise"
+        "programming"
       ],
       "isNew": false
     },
@@ -591,6 +443,33 @@
         "DevOps & Infrastructure"
       ],
       "isNew": false
+    },
+    {
+      "id": "f1a20d80d29c",
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "postedAt": "2026-12-18T00:00:40.000Z",
+      "salary": null,
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ],
+      "isNew": true
     },
     {
       "id": "39570e7dc0c4",
