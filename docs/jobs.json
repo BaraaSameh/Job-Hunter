@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T19:41:02.400Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T22:54:21.032Z",
+  "date": "2026-12-20",
   "stats": {
     "collected": 1757,
     "sourcesOk": 7,
@@ -49,30 +49,170 @@
       }
     ]
   },
-  "count": 197,
-  "newCount": 1,
+  "count": 204,
+  "newCount": 8,
   "jobs": [
     {
-      "id": "1e074875a3c7",
-      "title": "Service Delivery Leader",
-      "company": "Palo Alto Networks",
-      "role": "other",
-      "roleLabel": "غير مصنف",
+      "id": "d4822a652045",
+      "title": "Principal Data Engineer",
+      "company": "Baringa",
+      "role": "data",
+      "roleLabel": "Data / AI",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+      "postedAt": "2026-12-19T21:55:27.000Z",
+      "salary": null,
+      "tags": [
+        "Technology and Cyber"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7615c0543da2",
+      "title": "Sales Development Representative (French Speaking)",
+      "company": "Livekit",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "London (Remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-french-speaking-london-492430",
+      "postedAt": "2026-12-19T21:40:20.000Z",
+      "salary": null,
+      "tags": [
+        "S&M"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b3d3f53f8e92",
+      "title": "Sales Development Representative (German Speaking)",
+      "company": "Livekit",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "London (Remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-german-speaking-london-99586",
+      "postedAt": "2026-12-19T21:40:20.000Z",
+      "salary": null,
+      "tags": [
+        "S&M"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8bc1cfdd0037",
+      "title": "Sales Development Representative",
+      "company": "Livekit",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "London (Remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-london-121151",
+      "postedAt": "2026-12-19T21:40:20.000Z",
+      "salary": null,
+      "tags": [
+        "S&M"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "28ad9a1e9920",
+      "title": "DevOps Engineer (Intermediate)",
+      "company": "Mama Money",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/palo-alto-networks/jobs/service-delivery-leader-6173671173?utm_source=api",
-      "postedAt": "2026-12-19T18:45:51.000Z",
+      "url": "https://himalayas.app/companies/mama-money/jobs/devops-engineer-intermediate?utm_source=api",
+      "postedAt": "2026-12-19T20:50:06.000Z",
       "salary": null,
       "tags": [
-        "Service-Delivery-Lead",
-        "Service-Delivery-Manager",
+        "DevOps-Engineer",
+        "Site-Reliability-Engineer",
+        "Platform-Engineer",
+        "Cloud-Infrastructure-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "184563cf2575",
+      "title": "Customer Success Manager",
+      "company": "Entersekt",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/entersekt/jobs/customer-success-manager?utm_source=api",
+      "postedAt": "2026-12-19T19:51:58.000Z",
+      "salary": null,
+      "tags": [
         "Customer-Success-Manager",
-        "Technical-Account-Manager",
-        "Customer-Delivery-Manager"
+        "Account-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "52c62eff4a39",
+      "title": "Lead Full Stack Engineer",
+      "company": "Akersystems",
+      "role": "fullstack",
+      "roleLabel": "Full stack",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote/Home Based",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
+      "postedAt": "2026-12-19T18:55:24.000Z",
+      "salary": null,
+      "tags": [
+        "Delivery"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e90bf5a18452",
+      "title": "Senior Design Engineer, AEC (Data Centers)",
+      "company": "Build",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+      "postedAt": "2026-12-19T18:40:14.000Z",
+      "salary": null,
+      "tags": [
+        "Domain"
       ],
       "isNew": true
     },
@@ -117,26 +257,6 @@
       "isNew": false
     },
     {
-      "id": "ccd3bcb6401c",
-      "title": "Senior Manager, Document Control",
-      "company": "Volta",
-      "role": "admin",
-      "roleLabel": "أدمن ومكتب",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "United Kingdom - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-document-control-london-10804",
-      "postedAt": "2026-12-19T09:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "Delivery"
-      ],
-      "isNew": false
-    },
-    {
       "id": "e20ecdbc03de",
       "title": "Enterprise Account Executive - BeNeLux",
       "company": "Monday.com",
@@ -173,6 +293,26 @@
       "salary": null,
       "tags": [
         "Consulting"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "ccd3bcb6401c",
+      "title": "Senior Manager, Document Control",
+      "company": "Volta",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "United Kingdom - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-document-control-london-10804",
+      "postedAt": "2026-12-19T09:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Delivery"
       ],
       "isNew": false
     },
