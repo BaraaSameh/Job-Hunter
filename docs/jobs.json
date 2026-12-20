@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T07:51:13.514Z",
+  "generatedAt": "2026-12-20T14:15:59.284Z",
   "date": "2026-12-20",
   "stats": {
-    "collected": 1755,
+    "collected": 1756,
     "sourcesOk": 7,
     "sources": [
       {
         "name": "remotive",
         "label": "Remotive",
-        "count": 13,
+        "count": 14,
         "error": null
       },
       {
@@ -50,8 +50,131 @@
     ]
   },
   "count": 198,
-  "newCount": 7,
+  "newCount": 6,
   "jobs": [
+    {
+      "id": "fd5bc583c9a5",
+      "title": "Operations AI Specialist",
+      "company": "vHive",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/vhive/jobs/operations-ai-specialist?utm_source=api",
+      "postedAt": "2026-12-20T13:03:05.000Z",
+      "salary": null,
+      "tags": [
+        "AI-Operations-Specialist",
+        "AI-Automation-Engineer",
+        "AI-Workflow-Engineer",
+        "AI-Agent-Developer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6ee7d71bdc93",
+      "title": "Staff Security Engineer, Agentic",
+      "company": "Duck Duck Go",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398",
+      "postedAt": "2026-12-20T12:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "41b30a6ed3fe",
+      "title": "Staff Security Engineer, AppSec",
+      "company": "Duck Duck Go",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
+      "postedAt": "2026-12-20T12:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b0f13d9b8bfb",
+      "title": "AI Systems Engineer",
+      "company": "Menlosecurity",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA - U.K.",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863",
+      "postedAt": "2026-12-20T09:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "R&D"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "dec7e8223f42",
+      "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
+      "company": "Databricks",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "UAE",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/170147-sr-specialist-solutions-architect-data-engineering-warehousing-uae",
+      "postedAt": "2026-12-20T09:17:19.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4a18362cb0c9",
+      "title": "Principal Software Architect",
+      "company": "Testlio",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA, USA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+      "postedAt": "2026-12-20T09:14:52.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "isNew": true
+    },
     {
       "id": "1374deabf3b1",
       "title": "(Senior) Java Test Automation Engineer (m/f/d)",
@@ -70,7 +193,7 @@
       "tags": [
         "Messaging Development"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c409cbdb4b9",
@@ -90,7 +213,7 @@
       "tags": [
         "Sec Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "30526f429844",
@@ -110,7 +233,7 @@
       "tags": [
         "EMEA - Enterprise"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a20757117509",
@@ -130,7 +253,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "28c294ca6f08",
@@ -150,7 +273,7 @@
       "tags": [
         "Customer Success"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2248d6c91e27",
@@ -170,7 +293,7 @@
       "tags": [
         "Engineering & Product"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "38a6700374bd",
@@ -190,7 +313,7 @@
       "tags": [
         "Engineering & Product"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d4822a652045",
@@ -491,126 +614,6 @@
       "salary": null,
       "tags": [
         "Synergee"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "6297fa933faa",
-      "title": "Senior Manager, Application Security",
-      "company": "Consensys",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/163118-senior-manager-application-security",
-      "postedAt": "2026-12-19T02:49:49.000Z",
-      "salary": null,
-      "tags": [
-        "Cybersecurity"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "791ed8499744",
-      "title": "Machine Learning Engineer (Governance ML Platform)",
-      "company": "EDB",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/155746-machine-learning-engineer-governance-ml-platform",
-      "postedAt": "2026-12-19T02:48:08.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "56cb08f8c8e6",
-      "title": "Enterprise Customer Success Manager (French speaker)",
-      "company": "Canonical",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/155706-enterprise-customer-success-manager-french-speaker",
-      "postedAt": "2026-12-19T02:47:57.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support & Success"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "42b6eb99c3be",
-      "title": "Enterprise Customer Success Manager",
-      "company": "Canonical",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/155703-enterprise-customer-success-manager-9",
-      "postedAt": "2026-12-19T02:47:56.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support & Success"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "15bd46fac2be",
-      "title": "QA Automation Engineer (Backend)",
-      "company": "Ideasoft",
-      "role": "qa",
-      "roleLabel": "QA",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
-      "postedAt": "2026-12-19T00:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "Dedicated Engineering Teams"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "17651c7b3840",
-      "title": "Junior Software/Data Engineer",
-      "company": "CoW DAO",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": true,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-      "postedAt": "2026-12-18T21:40:12.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
       ],
       "isNew": false
     },
