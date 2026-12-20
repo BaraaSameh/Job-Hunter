@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:54:21.032Z",
+  "generatedAt": "2026-12-20T01:46:08.897Z",
   "date": "2026-12-20",
   "stats": {
     "collected": 1757,
@@ -49,9 +49,56 @@
       }
     ]
   },
-  "count": 204,
-  "newCount": 8,
+  "count": 203,
+  "newCount": 2,
   "jobs": [
+    {
+      "id": "a2a2fc025dd0",
+      "title": "SASRemote_Software Engineer 5 (Sharjah, AE)",
+      "company": "Air Arabia PJSC",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/air-arabia-pjsc/jobs/sasremote_software-engineer-5-sharjah-ae?utm_source=api",
+      "postedAt": "2026-12-20T00:53:20.000Z",
+      "salary": null,
+      "tags": [
+        "Software-Engineer",
+        "DevOps-Engineer",
+        "Site-Reliability-Engineer",
+        "Software-Developer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a3d945d4d4c1",
+      "title": "Growth Manager",
+      "company": "Valenture Institute",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/valenture-institute/jobs/growth-manager?utm_source=api",
+      "postedAt": "2026-12-20T00:51:55.000Z",
+      "salary": null,
+      "tags": [
+        "Growth-Manager",
+        "Growth-Marketing-Manager",
+        "Performance-Marketing-Manager",
+        "Lifecycle-Marketing-Manager",
+        "Digital-Marketing-Manager"
+      ],
+      "isNew": true
+    },
     {
       "id": "d4822a652045",
       "title": "Principal Data Engineer",
@@ -70,7 +117,7 @@
       "tags": [
         "Technology and Cyber"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7615c0543da2",
@@ -90,7 +137,7 @@
       "tags": [
         "S&M"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b3d3f53f8e92",
@@ -110,7 +157,7 @@
       "tags": [
         "S&M"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8bc1cfdd0037",
@@ -130,51 +177,7 @@
       "tags": [
         "S&M"
       ],
-      "isNew": true
-    },
-    {
-      "id": "28ad9a1e9920",
-      "title": "DevOps Engineer (Intermediate)",
-      "company": "Mama Money",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/mama-money/jobs/devops-engineer-intermediate?utm_source=api",
-      "postedAt": "2026-12-19T20:50:06.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps-Engineer",
-        "Site-Reliability-Engineer",
-        "Platform-Engineer",
-        "Cloud-Infrastructure-Engineer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "184563cf2575",
-      "title": "Customer Success Manager",
-      "company": "Entersekt",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/entersekt/jobs/customer-success-manager?utm_source=api",
-      "postedAt": "2026-12-19T19:51:58.000Z",
-      "salary": null,
-      "tags": [
-        "Customer-Success-Manager",
-        "Account-Manager"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "52c62eff4a39",
@@ -194,7 +197,7 @@
       "tags": [
         "Delivery"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e90bf5a18452",
@@ -214,7 +217,7 @@
       "tags": [
         "Domain"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6ce29b1fd6c7",
@@ -373,26 +376,6 @@
       "salary": null,
       "tags": [
         "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c03560b3ebaa",
-      "title": "Machine Learning Engineer: Ranking & Personalization",
-      "company": "Constructor",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
-      "postedAt": "2026-12-19T06:40:12.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
       ],
       "isNew": false
     },
