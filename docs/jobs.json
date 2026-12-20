@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T19:11:59.819Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T23:18:34.901Z",
+  "date": "2026-12-21",
   "stats": {
     "collected": 1747,
     "sourcesOk": 7,
@@ -49,53 +49,54 @@
       }
     ]
   },
-  "count": 191,
+  "count": 189,
   "newCount": 2,
   "jobs": [
     {
-      "id": "b874ab326d53",
-      "title": "Head of Technical Content",
-      "company": "Tameson",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "8de1c7da022a",
+      "title": "Solutions Architect - AI Factory, North Africa",
+      "company": "NVIDIA",
+      "role": "data",
+      "roleLabel": "Data / AI",
       "junior": false,
-      "bucket": "worldwide",
-      "location": "Algeria, Brazil, Bulgaria, Chile, Colombia, Croatia, Czechia, Hungary, Mexico, Peru, Poland, Portugal, Romania, Serbia, Slovakia, South Africa, Spain",
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/tameson/jobs/head-of-technical-content?utm_source=api",
-      "postedAt": "2026-12-20T18:47:04.000Z",
+      "url": "https://himalayas.app/companies/nvidia/jobs/solutions-architect-ai-factory-north-africa?utm_source=api",
+      "postedAt": "2026-12-20T22:08:09.000Z",
       "salary": null,
       "tags": [
-        "Technical-Content-Lead",
-        "Content-Director",
-        "Technical-Content-Manager",
-        "Technical-Writer",
-        "SEO-Specialist"
+        "Solutions-Architect",
+        "AI-Solutions-Architect",
+        "Infrastructure-Architect",
+        "Cloud-Solutions-Architect",
+        "Technical-Consultant"
       ],
-      "isNew": false
+      "isNew": true
     },
     {
-      "id": "a39bf7b27d56",
-      "title": "Executive Assistant / Administrative Coordinator (Client Success)",
-      "company": "Affinity International",
-      "role": "admin",
-      "roleLabel": "أدمن ومكتب",
+      "id": "a03ea503fc2f",
+      "title": "AI Training Specialist - Arabic Language Expert",
+      "company": "Rise Data Labs",
+      "role": "data",
+      "roleLabel": "Data / AI",
       "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
+      "bucket": "egypt",
+      "location": "Algeria, Bahrain, Egypt, Iraq, Jordan, Kuwait, Lebanon, Libya, Oman, Qatar, Saudi Arabia, Syrian Arab Republic, Tunisia, United Arab Emirates, Yemen",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/affinity-international/jobs/executive-assistant-administrative-coordinator-client-success?utm_source=api",
-      "postedAt": "2026-12-20T18:04:29.000Z",
+      "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-arabic-language-expert?utm_source=api",
+      "postedAt": "2026-12-20T21:42:46.000Z",
       "salary": null,
       "tags": [
-        "Executive-Assistant",
-        "Administrative-Coordinator",
-        "Client-Success-Coordinator",
-        "Account-Coordinator"
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Data-Labeling-Specialist",
+        "Language-Data-Specialist",
+        "AI-Quality-Assurance-Specialist"
       ],
       "isNew": true
     },
@@ -117,7 +118,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6ee7d71bdc93",
@@ -360,26 +361,6 @@
       "isNew": false
     },
     {
-      "id": "d4822a652045",
-      "title": "Principal Data Engineer",
-      "company": "Baringa",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
-      "postedAt": "2026-12-19T21:55:27.000Z",
-      "salary": null,
-      "tags": [
-        "Technology and Cyber"
-      ],
-      "isNew": false
-    },
-    {
       "id": "e90bf5a18452",
       "title": "Senior Design Engineer, AEC (Data Centers)",
       "company": "Build",
@@ -558,26 +539,6 @@
       "tags": [
         "Product Development",
         "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0b72f435eb34",
-      "title": "Sales Account Executive",
-      "company": "Everfield",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "France - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/everfield/sales-account-executive-paris-318020",
-      "postedAt": "2026-12-19T03:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "Synergee"
       ],
       "isNew": false
     },
