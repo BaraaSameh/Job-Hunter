@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:16:40.339Z",
+  "generatedAt": "2026-12-22T19:03:54.174Z",
   "date": "2026-12-22",
   "stats": {
     "collected": 1739,
@@ -49,133 +49,94 @@
       }
     ]
   },
-  "count": 174,
-  "newCount": 14,
+  "count": 151,
+  "newCount": 3,
   "jobs": [
     {
-      "id": "1ec6e99db4b3",
-      "title": "Regional Network Management Intern – Middle East & North Africa (MENA)",
-      "company": "Aflatoun International",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": true,
+      "id": "86426da12595",
+      "title": "Senior Site Reliability Engineer",
+      "company": "Alpaca",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
       "bucket": "egypt",
       "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/aflatoun-international/jobs/regional-network-management-intern-middle-east-north-africa-mena?utm_source=api",
-      "postedAt": "2026-12-22T09:01:53.000Z",
-      "salary": "400-400 EUR",
-      "tags": [
-        "Regional-Network-Management-Intern",
-        "Regional-Programme-Intern",
-        "Program-Coordination-Intern",
-        "Partnership-Development",
-        "Training-and-Events-Intern"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "66315d454fc7",
-      "title": "Marketing Specialist Reels Editor",
-      "company": "Segadty",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/segadty/jobs/marketing-specialist-reels-editor?utm_source=api",
-      "postedAt": "2026-12-22T08:48:31.000Z",
+      "url": "https://himalayas.app/companies/alpaca/jobs/senior-site-reliability-engineer?utm_source=api",
+      "postedAt": "2026-12-22T16:52:41.000Z",
       "salary": null,
       "tags": [
-        "Marketing-Specialist",
-        "Digital-Marketing-Specialist",
-        "Social-Media-Marketing-Specialist",
-        "Content-Marketing-Specialist"
+        "Site-Reliability-Engineer",
+        "DevOps-Engineer",
+        "Platform-Engineer",
+        "Infrastructure-Engineer",
+        "Backend-Engineer"
       ],
       "isNew": true
     },
     {
-      "id": "dcece770685c",
-      "title": "Strategy & Growth Leader, Global AI Sales",
-      "company": "purestorage",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-strategy-growth-leader-global-ai-sales-443078",
-      "postedAt": "2026-12-22T06:55:19.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "5869268b446a",
-      "title": "Account Executive, National Security (UK)",
-      "company": "purestorage",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-account-executive-national-security-uk-367283",
-      "postedAt": "2026-12-22T06:55:19.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f99264429eb8",
-      "title": "Field Engineer",
-      "company": "AIM",
+      "id": "b874ab326d53",
+      "title": "Head of Technical Content",
+      "company": "Tameson",
       "role": "other-tech",
       "roleLabel": "تقني (عام)",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Remote",
+      "location": "Algeria, Brazil, Bulgaria, Chile, Colombia, Croatia, Czechia, Hungary, Mexico, Peru, Poland, Portugal, Romania, Serbia, Slovakia, South Africa, Spain",
       "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/aim/remote-field-engineer-386654",
-      "postedAt": "2026-12-22T06:40:11.000Z",
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/tameson/jobs/head-of-technical-content?utm_source=api",
+      "postedAt": "2026-12-22T16:17:13.000Z",
       "salary": null,
       "tags": [
-        "Engineering"
+        "Technical-Content-Lead",
+        "Content-Director",
+        "Technical-Content-Manager",
+        "Technical-Writer",
+        "SEO-Specialist"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "e7dd26dedb09",
+      "title": "Account Manager",
+      "company": "Ria Money Transfer",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Nürnberg [Remote]",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/account-manager-nurnberg-328061",
+      "postedAt": "2026-12-22T15:40:30.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
       ],
       "isNew": true
     },
     {
-      "id": "ba9957015bc0",
-      "title": "Staff Backend Engineer (Go), Application Lifecycle",
-      "company": "gitlab",
-      "role": "backend",
-      "roleLabel": "Backend",
+      "id": "ed54e7bd36e8",
+      "title": "Customer Operations Executive (3-month FTC)",
+      "company": "Moneybox",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "worldwide",
       "location": "Remote",
       "remote": true,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-application-lifecycle-459966",
-      "postedAt": "2026-12-22T03:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771",
+      "postedAt": "2026-12-22T15:40:25.000Z",
       "salary": null,
       "tags": [
-        "Platforms Engineering"
+        "Operations"
       ],
       "isNew": true
     },
@@ -197,27 +158,7 @@
       "tags": [
         "EMEA - Commercial"
       ],
-      "isNew": true
-    },
-    {
-      "id": "382ffea21dcd",
-      "title": "Strategic Account Executive, IBERIA (100% hunting role)",
-      "company": "Sonatype",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "UK - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sonatype/remote-strategic-account-executive-iberia-100-hunting-role-276991",
-      "postedAt": "2026-12-22T03:07:42.000Z",
-      "salary": null,
-      "tags": [
-        "Sales - EMEA - Southwest"
-      ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "971e4c86bce1",
@@ -237,7 +178,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b1191bf5f13f",
@@ -257,7 +198,7 @@
       "tags": [
         "Customer Support & Success"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "25eb9da66c61",
@@ -277,7 +218,7 @@
       "tags": [
         "Technical Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a25604191dd0",
@@ -297,7 +238,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "039aac4e86bd",
@@ -317,7 +258,7 @@
       "tags": [
         "QA & Testing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ebc2df2dbd45",
@@ -336,46 +277,6 @@
       "salary": null,
       "tags": [
         "QA & Testing"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "f7c1273151c9",
-      "title": "Senior Value Engineer - Police / Bundeswehr",
-      "company": "celonis",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-police-bundeswehr-307009",
-      "postedAt": "2026-12-22T00:55:46.000Z",
-      "salary": null,
-      "tags": [
-        "Value Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "09bbf39de2ef",
-      "title": "Senior Machine Learning Engineer, Pricing & Customization",
-      "company": "Hopper",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "United Kingdom - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hopper/remote-senior-machine-learning-engineer-pricing-customization-390180",
-      "postedAt": "2026-12-22T00:40:09.000Z",
-      "salary": null,
-      "tags": [
-        "Travel Tech"
       ],
       "isNew": false
     },
@@ -396,87 +297,6 @@
       "salary": null,
       "tags": [
         "Technical Success"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ef5a4a508c25",
-      "title": "Senior FullStack Engineer",
-      "company": "Gorgias",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "United Kingdom | Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gorgias/senior-fullstack-engineer-uk-242548",
-      "postedAt": "2026-12-21T18:40:23.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "dcb95cbaa4ad",
-      "title": "Product Marketing Manager | AI-native (d/f/m)",
-      "company": "Luminovo GmbH",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "🇪🇺 Europe (remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-product-marketing-manager-ai-native-57143",
-      "postedAt": "2026-12-21T18:40:20.000Z",
-      "salary": null,
-      "tags": [
-        "Revenue"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "60d2e862406c",
-      "title": "Customer Success Manager - PCB (d/f/m)",
-      "company": "Luminovo GmbH",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "🇪🇺 Germany (remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-customer-success-manager-pcb-238513",
-      "postedAt": "2026-12-21T18:40:20.000Z",
-      "salary": null,
-      "tags": [
-        "Revenue"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0386bb156edc",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-57472",
-      "postedAt": "2026-12-21T15:31:49.000Z",
-      "salary": null,
-      "tags": [
-        "Technology",
-        "Remote"
       ],
       "isNew": false
     },
@@ -537,46 +357,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "e20ecdbc03de",
-      "title": "Enterprise Account Executive - BeNeLux",
-      "company": "Monday.com",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Amsterdam (Remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mondaycom/enterprise-account-executive-benelux-amsterdam-494564",
-      "postedAt": "2026-12-19T09:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "Consulting"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "b541192b4d61",
-      "title": "Partner Growth Manager - North Europe",
-      "company": "Monday.com",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Amsterdam (Remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mondaycom/partner-growth-manager-north-europe-amsterdam-331384",
-      "postedAt": "2026-12-19T09:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "Consulting"
       ],
       "isNew": false
     },
@@ -3256,228 +3036,6 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": false
-    },
-    {
-      "id": "827a33aef05c",
-      "title": "Staff Software Engineer - Product Security",
-      "company": "Maven Clinic",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-01T18:33:55.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d40119363a12",
-      "title": "Customer Success Architect, Japan",
-      "company": "GitLab",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-01T18:32:55.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "6e5072654c5a",
-      "title": "Forward Deployed Engineer",
-      "company": "Tailscale",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-01T18:32:13.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2b1117a68d63",
-      "title": "Tether Holepunch – Senior Node.js Software Engineer – 100% Remote Worldwide Tether is look",
-      "company": "Tether Holepunch – Senior Node.js Software Engineer – 100% Remote Worldwide Tether is looking for a Senior Node.js Software Engineer to join the Holepunch team and help build and maintain its P2P technology stack. What you'll do: Develop and maintain core P2P infrastructure. Contribute to an ecosystem of 1,500+ public npm modules. Build scalable, modular Node.js applications. Optimize distributed systems and network performance. Requirements: Strong production experience with Node.js. Experience with modular architectures and npm packages. Solid testing and debugging skills. Knowledge or interest in P2P and distributed systems. Nice to have: C C++, networking protocols, and open-source contributions. Apply: https: careers.tether.io o senior-nodejs-software-engineer-...",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50718487",
-      "postedAt": "2026-12-01T17:58:24.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "27aa95ca6f96",
-      "title": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialis",
-      "company": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50717205",
-      "postedAt": "2026-12-01T16:39:41.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "fbe218ad785c",
-      "title": "AI Engineer",
-      "company": "Mastra YC'25",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (AMER or EMEA time zones)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50717119",
-      "postedAt": "2026-12-01T16:35:07.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "30572639032b",
-      "title": "Product Engineer",
-      "company": "ClearWatt",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "London, UK | ONSITE (in person, not remote) | Full-time",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50717068",
-      "postedAt": "2026-12-01T16:31:18.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "32b23d47203a",
-      "title": "Software Engineer",
-      "company": "Grist Labs",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Full-time | NYC OR REMOTE | $100k-$120k + equity",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50716993",
-      "postedAt": "2026-12-01T16:25:07.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "a9e2a22188bf",
-      "title": "Automation Engineer",
-      "company": "Furnace Direct",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50716976",
-      "postedAt": "2026-12-01T16:23:46.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "34d1554a6357",
-      "title": "Engineer",
-      "company": "Qualcomm",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Canada | Full Time | Remote(Canada)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50716653",
-      "postedAt": "2026-12-01T16:03:27.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "538a0858fec3",
-      "title": "Agentic QA Engineer",
-      "company": "We The Flywheel",
-      "role": "qa",
-      "roleLabel": "QA",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (worldwide)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50716636",
-      "postedAt": "2026-12-01T16:02:53.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "9d04463c16cc",
-      "title": "Founding engineer, as an owner",
-      "company": "Tasig",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (US; East Coast time preferred)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50716612",
-      "postedAt": "2026-12-01T16:02:00.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
