@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T23:46:49.926Z",
+  "generatedAt": "2026-12-23T05:42:26.871Z",
   "date": "2026-12-23",
   "stats": {
-    "collected": 1744,
+    "collected": 1743,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 343,
+        "count": 342,
         "error": null
       },
       {
@@ -49,148 +49,226 @@
       }
     ]
   },
-  "count": 154,
-  "newCount": 10,
+  "count": 156,
+  "newCount": 9,
   "jobs": [
     {
-      "id": "85ce23de2311",
-      "title": "Regional Sales Head, Telco (EMEA)",
-      "company": "Sanas.ai",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/sanas-ai/jobs/regional-sales-head-telco-emea?utm_source=api",
-      "postedAt": "2026-12-22T22:34:09.000Z",
-      "salary": null,
-      "tags": [
-        "Enterprise-Sales-Director",
-        "Head-of-Sales",
-        "Carrier-Sales-Executive",
-        "Regional-Head-Of-Sales",
-        "Telecom-Sales-Director"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "18bc1dea9d09",
-      "title": "Data & Insights Technical Consultant (CJA) (100% Remote) (EMEA Only)",
-      "company": "Allshore Talent",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/allshore-talent/jobs/data-insights-technical-consultant-cja-100-remote-emea-only?utm_source=api",
-      "postedAt": "2026-12-22T21:57:27.000Z",
-      "salary": null,
-      "tags": [
-        "Data-and-Insights-Consultant",
-        "Technical-Consultant",
-        "Analytics-Consultant",
-        "Adobe-Experience-Platform-Consultant",
-        "Customer-Journey-Strategist"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "b0ddd378205c",
-      "title": "Data Architect (100% Remote) (EMEA Only)",
-      "company": "Allshore Talent",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/allshore-talent/jobs/data-architect-100-remote-emea-only?utm_source=api",
-      "postedAt": "2026-12-22T21:54:39.000Z",
-      "salary": null,
-      "tags": [
-        "Data-Architect",
-        "Data-Engineer",
-        "Data-Consultant",
-        "Solutions-Architect"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "90a63772e90c",
-      "title": "Data & Insights Business Consultant (CJA) (100% Remote) (EMEA Only)",
-      "company": "Allshore Talent",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/allshore-talent/jobs/data-insights-business-consultant-cja-100-remote-emea-only?utm_source=api",
-      "postedAt": "2026-12-22T21:52:56.000Z",
-      "salary": null,
-      "tags": [
-        "Data-and-Insights-Consultant",
-        "Business-Consultant",
-        "Data-Analytics-Consultant",
-        "Digital-Analytics-Consultant",
-        "Adobe-Analytics-Consultant"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "34f050d95bfe",
-      "title": "Strategic Account Executive - MENA",
-      "company": "GitLab",
+      "id": "b2ac6ab5cdcf",
+      "title": "Channel Sales Engineer - UAE",
+      "company": "ExtraHop Networks",
       "role": "sales",
       "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "gulf",
-      "location": "Saudi Arabia, United Arab Emirates",
+      "location": "United Arab Emirates",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/gitlab-com/jobs/strategic-account-executive-mena?utm_source=api",
-      "postedAt": "2026-12-22T21:49:58.000Z",
+      "url": "https://himalayas.app/companies/extrahop-networks/jobs/channel-sales-engineer-uae?utm_source=api",
+      "postedAt": "2026-12-23T04:51:24.000Z",
       "salary": null,
       "tags": [
-        "Strategic-Account-Executive",
-        "Enterprise-Account-Executive",
-        "Saas-Account-Executive",
-        "Account-Executive"
+        "Sales-Engineer",
+        "Channel-Sales-Engineer",
+        "Security-Sales-Engineer",
+        "Solutions-Engineer",
+        "Pre-Sales-Engineer"
       ],
       "isNew": true
     },
     {
-      "id": "5feb0855a89a",
-      "title": "Boomi Technical Consultant - Remote",
-      "company": "Müller`s Solutions",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "db29499fe65c",
+      "title": "Customer Support (Part-time)",
+      "company": "Boosta",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
+      "bucket": "remote-unknown",
+      "location": "",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/muller-s-solutions/jobs/boomi-technical-consultant-remote?utm_source=api",
-      "postedAt": "2026-12-22T21:45:59.000Z",
+      "url": "https://himalayas.app/companies/boosta/jobs/customer-support-part-time?utm_source=api",
+      "postedAt": "2026-12-23T03:43:50.000Z",
       "salary": null,
       "tags": [
-        "Integration-Consultant",
-        "Boomi-Developer",
-        "Integration-Developer",
-        "Technical-Consultant",
-        "IPaaS-Developer"
+        "Customer-Support-Specialist",
+        "Customer-Support-Representative",
+        "Technical-Support-Specialist",
+        "Customer-Success-Specialist",
+        "Support-Agent"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "85f943db10ea",
+      "title": "Cinder Expert Network",
+      "company": "Cinder",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-218613",
+      "postedAt": "2026-12-23T03:40:16.000Z",
+      "salary": null,
+      "tags": [
+        "Talent Community"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "59bbf24ebb91",
+      "title": "Customer Success Manager - Southwest Europe",
+      "company": "Trackman A/S",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/trackman-as/remote-customer-success-manager-southwest-europe-france-83745",
+      "postedAt": "2026-12-23T03:31:46.000Z",
+      "salary": null,
+      "tags": [
+        "Sales / Business Dev.",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ad3703bc3427",
+      "title": "Senior Backend Engineer (Go) (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
+      "postedAt": "2026-12-23T03:31:45.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "10564153b7c4",
+      "title": "Senior Data Engineer (m/f/d)",
+      "company": "Recare Deutschland GmbH",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+      "postedAt": "2026-12-23T03:31:45.000Z",
+      "salary": null,
+      "tags": [
+        "Product",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f399100dd1af",
+      "title": "Staff Offensive Security Engineer",
+      "company": "Block Labs",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Hungary, Ireland, Italy, Kosovo, Malta, Montenegro, Poland, Portugal, Romania, Serbia, South Africa, Spain",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/block-labs/jobs/staff-offensive-security-engineer?utm_source=api",
+      "postedAt": "2026-12-23T03:24:42.000Z",
+      "salary": null,
+      "tags": [
+        "Offensive-Security-Engineer",
+        "Offensive-Security-Specialist",
+        "Penetration-Tester",
+        "Security-Engineer",
+        "Cybersecurity-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b1005b068aba",
+      "title": "Senior Sales Development Representative (EU, Remote)",
+      "company": "Hire Hangar",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "France, Italy, Poland, South Africa, Ukraine, United Kingdom",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/hire-hangar/jobs/senior-sales-development-representative-eu-remote-9066379041?utm_source=api",
+      "postedAt": "2026-12-23T03:18:52.000Z",
+      "salary": "2000-5000 USD",
+      "tags": [
+        "EMEA-Sales-Development-Representative",
+        "Sales-Development-Representative",
+        "Outbound-Sales-Development-Representative",
+        "Sales-Development-Representative-Italy",
+        "Sales-Development",
+        "Sales-Development-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8fdda462a0bd",
+      "title": "Technical Support Engineer (APAC)",
+      "company": "Lovable",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+      "postedAt": "2026-12-23T00:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Experience"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c70611071bcf",
+      "title": "Associate Director, Customer Success",
+      "company": "Spring Health",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
+      "postedAt": "2026-12-23T00:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
       ],
       "isNew": true
     },
@@ -212,7 +290,7 @@
       "tags": [
         "CXO"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "02c4b0567afa",
@@ -232,7 +310,7 @@
       "tags": [
         "Delivery"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3ddf21694583",
@@ -253,7 +331,7 @@
         "Engineering",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ce5562d712af",
@@ -273,7 +351,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6f530f84ed3d",
@@ -553,26 +631,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "26316c11c274",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "company": "GitLab",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-      "postedAt": "2026-12-18T03:20:06.000Z",
-      "salary": null,
-      "tags": [
-        "programming"
       ],
       "isNew": false
     },
@@ -3087,24 +3145,6 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": false
-    },
-    {
-      "id": "73118a48bdf1",
-      "title": "Various Software Engineering Roles",
-      "company": "Prophet Town LLC",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "US – Remote and Hybrid | English fluency required | Full-time",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50723126",
-      "postedAt": "2026-12-02T00:11:40.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
