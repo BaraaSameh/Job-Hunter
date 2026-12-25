@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T17:35:13.162Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T22:41:35.229Z",
+  "date": "2026-12-26",
   "stats": {
-    "collected": 1722,
+    "collected": 1718,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 325,
+        "count": 321,
         "error": null
       },
       {
@@ -49,29 +49,107 @@
       }
     ]
   },
-  "count": 106,
-  "newCount": 9,
+  "count": 108,
+  "newCount": 4,
   "jobs": [
     {
-      "id": "3b2d70de96a6",
-      "title": "Performance Intelligence Thermal Subject Matter Expert",
-      "company": "GE Vernova",
-      "role": "other",
-      "roleLabel": "غير مصنف",
+      "id": "15a618bd4a87",
+      "title": "Brand & Marketing Lead",
+      "company": "HeyDelegate",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
-      "bucket": "gulf",
-      "location": "Spain, United Arab Emirates",
+      "bucket": "egypt",
+      "location": "Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Côte d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Réunion, Saint Helena, Ascension and Tristan da Cunha, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Tanzania, Togo, Tunisia, Uganda, Western Sahara, Zambia, Zimbabwe",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/ge-vernova/jobs/performance-intelligence-thermal-subject-matter-expert?utm_source=api",
-      "postedAt": "2026-12-25T15:58:23.000Z",
-      "salary": "50400-75600 EUR",
+      "url": "https://himalayas.app/companies/heydelegate/jobs/brand-marketing-lead?utm_source=api",
+      "postedAt": "2026-12-25T19:31:29.000Z",
+      "salary": null,
       "tags": [
-        "Subject-Matter-Expert",
-        "Applications-Engineer",
-        "Technical-Consultant",
-        "Solutions-Engineer"
+        "Brand-Marketing-Lead",
+        "Brand-Strategist",
+        "Brand-Manager",
+        "Marketing-Manager",
+        "Integrated-Marketing-Manager",
+        "Brand-Marketing-Manager",
+        "Brand-Lead",
+        "Marketing-Brand-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "a677a08342ef",
+      "title": "Full-Cycle Sales Executive (BPO and Outsourcing)",
+      "company": "HeyDelegate",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Kenya, South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/heydelegate/jobs/full-cycle-sales-executive-bpo-and-outsourcing?utm_source=api",
+      "postedAt": "2026-12-25T19:31:28.000Z",
+      "salary": null,
+      "tags": [
+        "Sales-Executive",
+        "Account-Executive",
+        "B2B-Sales-Executive",
+        "Business-Development-Executive",
+        "BPO-Sales-Executive",
+        "BPO-Sales",
+        "Services-Sales-Executive",
+        "Sales-Business-Development-Executive"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2aa40b15091e",
+      "title": "Blockchain Developer",
+      "company": "Kognitiv Academy Ltd",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates, United Kingdom",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/kognitiv-academy-ltd/jobs/blockchain-developer?utm_source=api",
+      "postedAt": "2026-12-25T19:31:24.000Z",
+      "salary": null,
+      "tags": [
+        "Blockchain-Developer",
+        "Smart-Contract-Developer",
+        "Web3-Engineer",
+        "Software-Engineer",
+        "Blockchain-Development",
+        "Crypto-Developer",
+        "Blockchain-Software-Engineer",
+        "Backend-Blockchain-Developer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6b46c674875f",
+      "title": "Account Manager / Key Account Manager (m/w/d)",
+      "company": "Cosuno",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin/Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-key-account-manager-berlin-344513",
+      "postedAt": "2026-12-25T18:40:11.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Success I General Contractor"
       ],
       "isNew": true
     },
@@ -135,7 +213,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aa10a06205db",
@@ -155,7 +233,7 @@
       "tags": [
         "Operations"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f8050b86435e",
@@ -175,7 +253,7 @@
       "tags": [
         "Operations"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8a4690d8d0cc",
@@ -195,7 +273,7 @@
       "tags": [
         "Customer Success"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b155716dec3",
@@ -215,7 +293,7 @@
       "tags": [
         "Business Development"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c2a3a87b45df",
@@ -235,7 +313,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f44967d7871e",
@@ -255,7 +333,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6ff8130dfbf0",
@@ -275,7 +353,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a9e2595f88d2",
@@ -2144,26 +2222,6 @@
       "postedAt": "2026-12-05T01:36:54.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "e77fbd4120f6",
-      "title": "Key Accounts Director",
-      "company": "Okta",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/okta-key-accounts-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-04T18:32:03.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
       "isNew": false
     }
   ]
