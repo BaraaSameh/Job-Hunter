@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:08:34.979Z",
+  "generatedAt": "2026-12-25T17:35:13.162Z",
   "date": "2026-12-25",
   "stats": {
     "collected": 1722,
@@ -49,29 +49,231 @@
       }
     ]
   },
-  "count": 101,
-  "newCount": 5,
+  "count": 106,
+  "newCount": 9,
   "jobs": [
     {
-      "id": "c538af1154af",
-      "title": "Business Development Coordinator",
-      "company": "Camlin",
-      "role": "sales",
-      "roleLabel": "مبيعات",
+      "id": "3b2d70de96a6",
+      "title": "Performance Intelligence Thermal Subject Matter Expert",
+      "company": "GE Vernova",
+      "role": "other",
+      "roleLabel": "غير مصنف",
       "junior": false,
       "bucket": "gulf",
-      "location": "Saudi Arabia",
+      "location": "Spain, United Arab Emirates",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/camlin/jobs/business-development-coordinator?utm_source=api",
-      "postedAt": "2026-12-25T08:12:48.000Z",
+      "url": "https://himalayas.app/companies/ge-vernova/jobs/performance-intelligence-thermal-subject-matter-expert?utm_source=api",
+      "postedAt": "2026-12-25T15:58:23.000Z",
+      "salary": "50400-75600 EUR",
+      "tags": [
+        "Subject-Matter-Expert",
+        "Applications-Engineer",
+        "Technical-Consultant",
+        "Solutions-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cd2555bb6430",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-265826",
+      "postedAt": "2026-12-25T15:31:30.000Z",
       "salary": null,
       "tags": [
-        "Business-Development-Coordinator",
-        "Business-Development-Specialist",
-        "Sales-Coordinator",
-        "Sales-Operations-Coordinator"
+        "Sales",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "6e5821d36797",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-275978",
+      "postedAt": "2026-12-25T15:31:30.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "9c446d74732f",
+      "title": "Staff Software Engineer",
+      "company": "saas.group",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+      "postedAt": "2026-12-25T13:17:47.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aa10a06205db",
+      "title": "Mobile Service Engineer – South England",
+      "company": "Hozah",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote – South England",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/mobile-service-engineer-south-england-birmingham-240266",
+      "postedAt": "2026-12-25T12:40:23.000Z",
+      "salary": null,
+      "tags": [
+        "Operations"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f8050b86435e",
+      "title": "Field Service Engineer – South England",
+      "company": "Hozah",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote – South England",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/field-service-engineer-south-england-birmingham-442207",
+      "postedAt": "2026-12-25T12:40:23.000Z",
+      "salary": null,
+      "tags": [
+        "Operations"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8a4690d8d0cc",
+      "title": "Customer Success Team Lead (German-speaking)",
+      "company": "Secfix",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote - Germany",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/secfix/customer-success-team-lead-german-speaking-berlin-365133",
+      "postedAt": "2026-12-25T12:40:21.000Z",
+      "salary": null,
+      "tags": [
+        "Customer Success"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "4b155716dec3",
+      "title": "Business Development Representative",
+      "company": "Canonical",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/171502-business-development-representative-32",
+      "postedAt": "2026-12-25T12:15:38.000Z",
+      "salary": null,
+      "tags": [
+        "Business Development"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c2a3a87b45df",
+      "title": "Senior Software Engineer, Database Reliability",
+      "company": "LangChain",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+      "postedAt": "2026-12-25T09:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f44967d7871e",
+      "title": "Engineering Manager, Commercial Systems",
+      "company": "Canonical",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
+      "postedAt": "2026-12-25T08:20:51.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6ff8130dfbf0",
+      "title": "EMEA Account Executive",
+      "company": "Deepgram",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/171450-emea-account-executive-2",
+      "postedAt": "2026-12-25T08:20:27.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
       ],
       "isNew": true
     },
@@ -94,7 +296,7 @@
         "Commercial",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "70b63f7ff92d",
@@ -115,7 +317,7 @@
         "Commercial",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d1580d445462",
@@ -135,7 +337,7 @@
       "tags": [
         "Campaigns"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "48dfcd3e6adb",
@@ -155,7 +357,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c144a955b19b",
@@ -255,46 +457,6 @@
       "salary": null,
       "tags": [
         "marketing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c9e4fca2330c",
-      "title": "Full Stack Developer - Java & React (f/m/d)",
-      "company": "ecosio",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-      "postedAt": "2026-12-24T00:55:26.000Z",
-      "salary": null,
-      "tags": [
-        "Web App Development"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1d80a16a0a1d",
-      "title": "Staff AI Software Engineer",
-      "company": "Matchmatch",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
-      "postedAt": "2026-12-24T00:40:11.000Z",
-      "salary": null,
-      "tags": [
-        "Software Development"
       ],
       "isNew": false
     },
@@ -2002,60 +2164,6 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": false
-    },
-    {
-      "id": "9d8d654a2180",
-      "title": "VPE, Manager - AI Agents,Sr Staff Software Engineers, Data Scientist, FDE, PM",
-      "company": "Oscilar.com",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50763415",
-      "postedAt": "2026-12-04T16:54:16.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "3cc37f3cf512",
-      "title": "Data Engineer + Database Management Administrator",
-      "company": "GovStar",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "https: govstar.us | Remote (U.S. Eastern Central Time)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50760453",
-      "postedAt": "2026-12-04T13:29:11.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "ec415ec1f3d9",
-      "title": "Backend Software Engineer",
-      "company": "Enveritas (YC S18, non-profit)",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote (Global)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50759755",
-      "postedAt": "2026-12-04T12:14:57.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
