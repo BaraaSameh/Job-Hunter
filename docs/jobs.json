@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T02:20:44.542Z",
+  "generatedAt": "2026-12-25T10:08:34.979Z",
   "date": "2026-12-25",
   "stats": {
-    "collected": 1723,
+    "collected": 1722,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 326,
+        "count": 325,
         "error": null
       },
       {
@@ -49,211 +49,111 @@
       }
     ]
   },
-  "count": 113,
-  "newCount": 12,
+  "count": 101,
+  "newCount": 5,
   "jobs": [
     {
-      "id": "eb1a03b3dd17",
-      "title": "Software Engineer, Weather and Climate (AI Task Creation)",
-      "company": "G2i Inc.",
-      "role": "data",
-      "roleLabel": "Data / AI",
+      "id": "c538af1154af",
+      "title": "Business Development Coordinator",
+      "company": "Camlin",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api",
-      "postedAt": "2026-12-25T01:00:39.000Z",
+      "url": "https://himalayas.app/companies/camlin/jobs/business-development-coordinator?utm_source=api",
+      "postedAt": "2026-12-25T08:12:48.000Z",
       "salary": null,
       "tags": [
-        "Meteorological-Software-Engineering",
-        "Software-AI-Engineer",
-        "AI-ML-Software-Engineer",
-        "Software-Engineer",
-        "Developer",
-        "AI-Engineer",
-        "Generative-AI-Engineer"
+        "Business-Development-Coordinator",
+        "Business-Development-Specialist",
+        "Sales-Coordinator",
+        "Sales-Operations-Coordinator"
       ],
       "isNew": true
     },
     {
-      "id": "6b73bcb339e1",
-      "title": "Senior Marketing Manager",
-      "company": "Hire Hangar",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Argentina, Belize, Bolivia, Colombia, Dominican Republic, Egypt, Guatemala, Honduras, Mexico, Paraguay, Peru, Philippines, South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/hire-hangar/jobs/senior-marketing-manager-2734673583?utm_source=api",
-      "postedAt": "2026-12-25T00:49:59.000Z",
-      "salary": "1500-3000 USD",
-      "tags": [
-        "Marketing-Manager",
-        "Marketing-Management",
-        "Marketing",
-        "Marketing-Executive"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "932a5ca14911",
-      "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
-      "company": "G2i Inc.",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api",
-      "postedAt": "2026-12-25T00:45:41.000Z",
-      "salary": null,
-      "tags": [
-        "AI-Graphics-Engineer",
-        "AI-and-Creative-Technology-Engineer",
-        "Graphics-AI-Engineer",
-        "Graphics-Software-Engineer",
-        "Software-Engineer",
-        "Computer-Vision-Developer",
-        "AI-Engineer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "d86c8e02035e",
-      "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
-      "company": "G2i Inc.",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api",
-      "postedAt": "2026-12-25T00:41:02.000Z",
-      "salary": null,
-      "tags": [
-        "Software-AI-Engineer",
-        "Cheminformatics-Engineer",
-        "Chemistry-AI-Researcher",
-        "AI-ML-Software-Engineer",
-        "Scientific-Software-Engineer",
-        "Computational-Chemistry-Data-Scientist",
-        "Cheminformatics-Scientist",
-        "Software-Engineer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "53cece1fb437",
-      "title": "Brand Content & Social Media Manager",
-      "company": "Hire Hangar",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Algeria, Argentina, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Kenya, Mexico, Nicaragua, Panama, Paraguay, Peru, South Africa, Uruguay",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/hire-hangar/jobs/brand-content-social-media-manager?utm_source=api",
-      "postedAt": "2026-12-25T00:33:23.000Z",
-      "salary": "1000-1800 USD",
-      "tags": [
-        "Brand-Content-Manager",
-        "Social-Media-and-Content-Marketing-Manager",
-        "Social-Media-Content-Manager",
-        "Social-Content-Manager",
-        "Social-Media-Manager-and-Content-Creator",
-        "Content-and-Social-Media-Specialist",
-        "Brand-Content-Specialist",
-        "Brand-And-Content-Specialist"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "c32f638ce9c4",
-      "title": "Software Engineer, Embedded Systems (AI Task Creation)",
-      "company": "G2i Inc.",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api",
-      "postedAt": "2026-12-25T00:23:56.000Z",
-      "salary": null,
-      "tags": [
-        "Embedded-AI-Engineer",
-        "Embedded-Software-Engineer",
-        "Embedded-Systems-Engineer",
-        "Embedded-Software-Developer",
-        "Embedded-Firmware-Engineer",
-        "Embedded-Developer",
-        "Software-Engineer"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "c6b51c13d620",
-      "title": "Senior Backend Engineer II (.NET)",
-      "company": "M-KOPA",
-      "role": "backend",
-      "roleLabel": "Backend",
+      "id": "a9e2595f88d2",
+      "title": "CLINICAL ACCOUNT MANAGER (H/F) Dispositif médical innovant – Obstétrique - Nord-Est France",
+      "company": "Maternal Newborn Health Innovations",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Ghana, Kenya, Nigeria, South Africa, Uganda",
+      "location": "Remote job",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/m-kopa/jobs/senior-backend-engineer-ii-net-8673749486?utm_source=api",
-      "postedAt": "2026-12-25T00:18:12.000Z",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/maternal-newborn-health-innovations/remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-nord-est-france-annecy-274241",
+      "postedAt": "2026-12-25T06:31:29.000Z",
       "salary": null,
       "tags": [
-        ".Net-Backend-Engineer",
-        ".NET-Developer",
-        "Backend-Engineering",
-        "Senior-C#-.NET-Software-Engineer",
-        ".NET-Engineering",
-        ".NET-Backend-Developer",
-        ".Net-Core-Developer",
-        "Backend-Development"
+        "Commercial",
+        "Remote"
       ],
       "isNew": true
     },
     {
-      "id": "5a94232da71d",
-      "title": "Solutions Architect",
-      "company": "BlackStone eIT",
-      "role": "other",
-      "roleLabel": "غير مصنف",
+      "id": "70b63f7ff92d",
+      "title": "CLINICAL ACCOUNT MANAGER (H/F) Dispositif médical innovant – Obstétrique - Ouest France",
+      "company": "Maternal Newborn Health Innovations",
+      "role": "sales",
+      "roleLabel": "مبيعات",
       "junior": false,
-      "bucket": "egypt",
-      "location": "Egypt",
+      "bucket": "worldwide",
+      "location": "Remote job",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/blackstone-eit/jobs/solutions-architect?utm_source=api",
-      "postedAt": "2026-12-25T00:00:00.000Z",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/maternal-newborn-health-innovations/remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-ouest-france-nantes-331714",
+      "postedAt": "2026-12-25T06:31:29.000Z",
       "salary": null,
       "tags": [
-        "Solutions-Architect",
-        "Cloud-Architect",
-        "Enterprise-Architect",
-        "Technical-Architect"
+        "Commercial",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d1580d445462",
+      "title": "Junior Campaign Manager, Influencer Marketing, CPG (Freelance, German Based)",
+      "company": "Kyra",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": true,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/kyra/remote-junior-campaign-manager-influencer-marketing-cpg-freelance-german-based-100307",
+      "postedAt": "2026-12-25T03:40:16.000Z",
+      "salary": null,
+      "tags": [
+        "Campaigns"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "48dfcd3e6adb",
+      "title": "Account Executive - Outbound Partnership Integrations",
+      "company": "saas.group",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations",
+      "postedAt": "2026-12-25T02:11:20.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
       ],
       "isNew": true
     },
@@ -275,7 +175,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "108316142d30",
@@ -295,7 +195,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5456dec72925",
@@ -315,26 +215,6 @@
       "tags": [
         "Product",
         "Remote"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "01cf7ff4ca82",
-      "title": "Enterprise Account Executive (London)",
-      "company": "Replit",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote - United Kingdom",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/replit/enterprise-account-executive-london-471317",
-      "postedAt": "2026-12-24T12:40:14.000Z",
-      "salary": null,
-      "tags": [
-        "GTM"
       ],
       "isNew": false
     },
@@ -376,7 +256,7 @@
       "tags": [
         "marketing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c9e4fca2330c",
@@ -415,47 +295,6 @@
       "salary": null,
       "tags": [
         "Software Development"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c6cc05f396a5",
-      "title": "AI Engineer (m/w/d)",
-      "company": "Natuvion GmbH",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
-      "postedAt": "2026-12-23T21:31:49.000Z",
-      "salary": null,
-      "tags": [
-        "Product Development",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4212e3310ea2",
-      "title": "Senior Solutions Engineer - DACH",
-      "company": "Amplitude",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote-Germany",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/amplitude/remote-senior-solutions-engineer-dach-481101",
-      "postedAt": "2026-12-23T18:40:17.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
       ],
       "isNew": false
     },
@@ -546,26 +385,6 @@
         "customer support",
         "dev",
         "exec"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "eaaa197b47e5",
-      "title": "Senior Manager, Software Engineering",
-      "company": "Freenome",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Worldwide",
-      "remote": true,
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-      "postedAt": "2026-12-21T00:00:10.000Z",
-      "salary": null,
-      "tags": [
-        "programming"
       ],
       "isNew": false
     },
@@ -1627,26 +1446,6 @@
       "isNew": false
     },
     {
-      "id": "01c6d51d6947",
-      "title": "Customer Success Account Manager",
-      "company": "Samsara",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-07T18:33:12.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
       "id": "c00c1d060675",
       "title": "Senior Software Engineer, Identity",
       "company": "Upstart",
@@ -2257,86 +2056,6 @@
       "postedAt": "2026-12-04T12:14:57.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "9e7c6fb10f7b",
-      "title": "Associate Forward Deployed Engineer (FDE)",
-      "company": "Databricks",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-04T06:04:10.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9eeb3bd8c7d5",
-      "title": "Digital Customer Success Manager, AI & Automation",
-      "company": "Samsara",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-04T06:03:49.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "04a1fc8e15c8",
-      "title": "Customer Success Manager, Scale",
-      "company": "Samsara",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-scale?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-04T06:03:35.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "064f2a3925a3",
-      "title": "Senior Renewals Account Manager",
-      "company": "Ping Identity",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-renewals-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-04T06:02:22.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
       "isNew": false
     }
   ]
