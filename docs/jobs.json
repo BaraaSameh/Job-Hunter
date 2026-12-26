@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:41:35.229Z",
+  "generatedAt": "2026-12-26T02:52:02.639Z",
   "date": "2026-12-26",
   "stats": {
     "collected": 1718,
@@ -49,87 +49,206 @@
       }
     ]
   },
-  "count": 108,
-  "newCount": 4,
+  "count": 113,
+  "newCount": 9,
   "jobs": [
     {
-      "id": "15a618bd4a87",
-      "title": "Brand & Marketing Lead",
-      "company": "HeyDelegate",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Côte d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Réunion, Saint Helena, Ascension and Tristan da Cunha, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Tanzania, Togo, Tunisia, Uganda, Western Sahara, Zambia, Zimbabwe",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/heydelegate/jobs/brand-marketing-lead?utm_source=api",
-      "postedAt": "2026-12-25T19:31:29.000Z",
-      "salary": null,
-      "tags": [
-        "Brand-Marketing-Lead",
-        "Brand-Strategist",
-        "Brand-Manager",
-        "Marketing-Manager",
-        "Integrated-Marketing-Manager",
-        "Brand-Marketing-Manager",
-        "Brand-Lead",
-        "Marketing-Brand-Manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a677a08342ef",
-      "title": "Full-Cycle Sales Executive (BPO and Outsourcing)",
-      "company": "HeyDelegate",
-      "role": "sales",
-      "roleLabel": "مبيعات",
+      "id": "a65f94351c55",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Kenya, South Africa",
+      "location": "Remote",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/heydelegate/jobs/full-cycle-sales-executive-bpo-and-outsourcing?utm_source=api",
-      "postedAt": "2026-12-25T19:31:28.000Z",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+      "postedAt": "2026-12-26T00:55:25.000Z",
       "salary": null,
       "tags": [
-        "Sales-Executive",
-        "Account-Executive",
-        "B2B-Sales-Executive",
-        "Business-Development-Executive",
-        "BPO-Sales-Executive",
-        "BPO-Sales",
-        "Services-Sales-Executive",
-        "Sales-Business-Development-Executive"
+        "Enterprise Data & Analytics"
       ],
       "isNew": true
     },
     {
-      "id": "2aa40b15091e",
-      "title": "Blockchain Developer",
-      "company": "Kognitiv Academy Ltd",
+      "id": "0bcd0a200a9b",
+      "title": "Data analyst",
+      "company": "SEARADAR",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
+      "postedAt": "2026-12-26T00:33:32.000Z",
+      "salary": null,
+      "tags": [
+        "Data-Analyst",
+        "Business-Intelligence-Analyst",
+        "Product-Analyst",
+        "Analytics-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "433ba18d910a",
+      "title": "Join Our Talent Network",
+      "company": "Paradox",
       "role": "other-tech",
       "roleLabel": "تقني (عام)",
       "junior": false,
       "bucket": "gulf",
-      "location": "United Arab Emirates, United Kingdom",
+      "location": "France, Portugal, United Arab Emirates",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/kognitiv-academy-ltd/jobs/blockchain-developer?utm_source=api",
-      "postedAt": "2026-12-25T19:31:24.000Z",
+      "url": "https://himalayas.app/companies/paradox/jobs/join-our-talent-network-6868999235?utm_source=api",
+      "postedAt": "2026-12-25T23:41:06.000Z",
       "salary": null,
       "tags": [
-        "Blockchain-Developer",
-        "Smart-Contract-Developer",
-        "Web3-Engineer",
-        "Software-Engineer",
-        "Blockchain-Development",
-        "Crypto-Developer",
-        "Blockchain-Software-Engineer",
-        "Backend-Blockchain-Developer"
+        "Talent-Network-Registration",
+        "Talent-Sourcer",
+        "Talent-Acquisition-Specialist",
+        "Recruiter"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ac1eb75cb3bf",
+      "title": "Strategic Pursuits Account Executive, DACH",
+      "company": "gitlab",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
+      "postedAt": "2026-12-25T21:55:30.000Z",
+      "salary": null,
+      "tags": [
+        "EMEA - Enterprise"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "69706bd9351a",
+      "title": "New Business Account Executive - DACH",
+      "company": "gitlab",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
+      "postedAt": "2026-12-25T21:55:29.000Z",
+      "salary": null,
+      "tags": [
+        "New Business - EMEA"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b5de994ea4e1",
+      "title": "DevOps Engineer W/M (remote) 🇪🇺",
+      "company": "Pennylane SAS",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+      "postedAt": "2026-12-25T21:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Tech"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "addf2776f4a8",
+      "title": "Commercial Account Executive",
+      "company": "Zip",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote - Germany",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/zip/commercial-account-executive-munich-138799",
+      "postedAt": "2026-12-25T21:40:11.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d26e38a3c6bc",
+      "title": "Senior AI Engineer - Professional Services - KSA",
+      "company": "DataRobot",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/datarobot/jobs/senior-ai-engineer-professional-services-ksa?utm_source=api",
+      "postedAt": "2026-12-25T21:31:42.000Z",
+      "salary": null,
+      "tags": [
+        "AI-Engineering",
+        "Machine-Learning-Engineering",
+        "Professional-Services",
+        "Generative-AI",
+        "MLOps",
+        "Senior-AI-ML-Professional",
+        "Senior-Lead-AI-Engineer",
+        "Artificial-Intelligence-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0a05933c54a1",
+      "title": "QA Engineer",
+      "company": "Motorola Solutions",
+      "role": "qa",
+      "roleLabel": "QA",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/motorola-solutions/jobs/qa-engineer?utm_source=api",
+      "postedAt": "2026-12-25T21:31:41.000Z",
+      "salary": null,
+      "tags": [
+        "QA-Engineer",
+        "Software-QA-Engineer",
+        "Test-Engineer",
+        "Data-Quality-Engineer",
+        "Automation-Testing",
+        "QA-Test-Engineer",
+        "Quality-Assurance-Engineer",
+        "SQA-Engineer"
       ],
       "isNew": true
     },
@@ -151,7 +270,7 @@
       "tags": [
         "Customer Success I General Contractor"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cd2555bb6430",
@@ -2204,24 +2323,6 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": false
-    },
-    {
-      "id": "3121c5d31a75",
-      "title": "Software Engineer (AI Automation)",
-      "company": "DocsDocs Technologies",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (US or India) | Full-time | US: $20 hr + equity; India: USD 1,500 month",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50769237",
-      "postedAt": "2026-12-05T01:36:54.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
