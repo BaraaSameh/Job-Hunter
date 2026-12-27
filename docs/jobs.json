@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T19:33:28.150Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T23:38:53.951Z",
+  "date": "2026-12-28",
   "stats": {
     "collected": 1690,
     "sourcesOk": 7,
@@ -49,9 +49,254 @@
       }
     ]
   },
-  "count": 85,
-  "newCount": 4,
+  "count": 90,
+  "newCount": 11,
   "jobs": [
+    {
+      "id": "8ab1220ce24c",
+      "title": "Sales Engineer",
+      "company": "RapidDev",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer?utm_source=api",
+      "postedAt": "2026-12-27T21:57:18.000Z",
+      "salary": null,
+      "tags": [
+        "Sales-Engineer",
+        "Solutions-Engineer",
+        "Solutions-Architect",
+        "Technical-Sales-Engineer",
+        "Pre-Sales-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "baeb7b86a35f",
+      "title": "Media Buyer (GCC Market) – Remote",
+      "company": "Borders & Gates",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/borders-gates/jobs/media-buyer-gcc-market-remote?utm_source=api",
+      "postedAt": "2026-12-27T21:49:22.000Z",
+      "salary": null,
+      "tags": [
+        "Media-Buying",
+        "Performance-Marketing",
+        "Digital-Marketing",
+        "PPC-Advertising",
+        "Paid-Social",
+        "Media-Buyer",
+        "Paid-Media-Buyer",
+        "Media-Buying-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2bec8960b8e8",
+      "title": "Executive Assistant (Business Support)",
+      "company": "Assist World",
+      "role": "admin",
+      "roleLabel": "أدمن ومكتب",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Philippines, South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/assist-world/jobs/executive-assistant-business-support?utm_source=api",
+      "postedAt": "2026-12-27T21:49:22.000Z",
+      "salary": "1300-1500 USD",
+      "tags": [
+        "Executive-Assistant",
+        "Business-Operations-Support",
+        "Virtual-Assistant",
+        "Administrative-Support",
+        "Executive-Operations",
+        "Executive-Admin-Assistant",
+        "Executive-Support-Specialist",
+        "Executive-Administrative-Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "2687d0207d51",
+      "title": "Procurement Officer (Remote - Egypt)",
+      "company": "Mozn",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/mozn-ai/jobs/procurement-officer-remote-egypt?utm_source=api",
+      "postedAt": "2026-12-27T21:49:06.000Z",
+      "salary": null,
+      "tags": [
+        "Procurement-Officer",
+        "Procurement-Specialist",
+        "Sourcing-Specialist",
+        "Supply-Chain-Specialist",
+        "Purchasing-Officer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ad8a2e53cb7b",
+      "title": "Enterprise Account Executive II - UAE",
+      "company": "Camunda",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
+      "postedAt": "2026-12-27T21:40:27.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5df73a48715f",
+      "title": "Enterprise Account Executive III - Nordic",
+      "company": "Camunda",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
+      "postedAt": "2026-12-27T21:40:27.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "cb63de62e0e3",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Camunda",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
+      "postedAt": "2026-12-27T21:40:27.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0cd2c6c1173c",
+      "title": "Senior Analytics Engineer - Marketing & Growth",
+      "company": "Pergolux",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin | Global Team",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915",
+      "postedAt": "2026-12-27T21:40:17.000Z",
+      "salary": null,
+      "tags": [
+        "Data & BI"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b18f09e51390",
+      "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
+      "company": "Npv",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+      "postedAt": "2026-12-27T21:40:16.000Z",
+      "salary": null,
+      "tags": [
+        "PulsePoint"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1dd0180c9c50",
+      "title": "Regional Sales Manager, Saudi Arabia",
+      "company": "Crowdstrike",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Saudi Arabia",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/crowdstrike/jobs/regional-sales-manager-saudi-arabia-3513942908?utm_source=api",
+      "postedAt": "2026-12-27T21:35:23.000Z",
+      "salary": null,
+      "tags": [
+        "Regional-Sales-Manager",
+        "Enterprise-Sales-Manager",
+        "Cybersecurity-Sales-Manager",
+        "Account-Executive"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "e93f93014a49",
+      "title": "Senior Value Engineer - Public Sector",
+      "company": "celonis",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+      "postedAt": "2026-12-27T18:55:42.000Z",
+      "salary": null,
+      "tags": [
+        "Value Engineering"
+      ],
+      "isNew": true
+    },
     {
       "id": "796185e421b0",
       "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
@@ -70,7 +315,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0176f80423bc",
@@ -90,7 +335,7 @@
       "tags": [
         "G&A"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "855e4a8156f6",
@@ -110,7 +355,7 @@
       "tags": [
         "Marketing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "94174abacb32",
@@ -130,7 +375,7 @@
       "tags": [
         "Finance"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f83887809c7a",
@@ -170,30 +415,6 @@
       "tags": [
         "Software Engineering",
         "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "8e5fb2a64e19",
-      "title": "Metal Sales Executive – Steel & Aluminum (Part-Time / Commission-Based)",
-      "company": "FOURESS SYNERGY",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based?utm_source=api",
-      "postedAt": "2026-12-27T07:15:09.000Z",
-      "salary": null,
-      "tags": [
-        "Sales-Executive",
-        "Metals-Sales-Executive",
-        "International-Sales-Representative",
-        "Commodities-Sales-Specialist",
-        "Import-Export-Sales-Specialist"
       ],
       "isNew": false
     },
@@ -295,108 +516,6 @@
       "salary": null,
       "tags": [
         "Software Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d19e842afefd",
-      "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
-      "company": "Datadog",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
-      "postedAt": "2026-12-26T18:55:20.000Z",
-      "salary": null,
-      "tags": [
-        "Enterprise Sales Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "763ea9e49c00",
-      "title": "Cloud Engineering Manager",
-      "company": "Canonical",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2",
-      "postedAt": "2026-12-26T13:30:44.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "dc7f8511f8d2",
-      "title": "Alliances Field Engineer",
-      "company": "Canonical",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
-      "postedAt": "2026-12-26T13:30:34.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2f57717c318d",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
-      "postedAt": "2026-12-26T06:52:09.000Z",
-      "salary": null,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "de561d2bf21b",
-      "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-      "company": "epilot GmbH",
-      "role": "fullstack",
-      "roleLabel": "Full stack",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "postedAt": "2026-12-26T06:51:58.000Z",
-      "salary": null,
-      "tags": [
-        "Tech",
-        "Remote"
       ],
       "isNew": false
     },
