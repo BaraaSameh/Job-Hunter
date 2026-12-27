@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T14:22:01.805Z",
+  "generatedAt": "2026-12-27T19:33:28.150Z",
   "date": "2026-12-27",
   "stats": {
-    "collected": 1696,
+    "collected": 1690,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 300,
+        "count": 294,
         "error": null
       },
       {
@@ -49,9 +49,89 @@
       }
     ]
   },
-  "count": 96,
-  "newCount": 3,
+  "count": 85,
+  "newCount": 4,
   "jobs": [
+    {
+      "id": "796185e421b0",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
+      "company": "Pennylane",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Germany (remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
+      "postedAt": "2026-12-27T15:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0176f80423bc",
+      "title": "Senior Application Security Engineer",
+      "company": "Pennylane SAS",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "All France (remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
+      "postedAt": "2026-12-27T15:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "G&A"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "855e4a8156f6",
+      "title": "(Junior) Growth Associate",
+      "company": "Ostrom",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": true,
+      "bucket": "worldwide",
+      "location": "Berlin / Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
+      "postedAt": "2026-12-27T15:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Marketing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "94174abacb32",
+      "title": "C&I Sales Lead (Commercial & Industrial Energy)",
+      "company": "Ostrom",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin / Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "postedAt": "2026-12-27T15:40:12.000Z",
+      "salary": null,
+      "tags": [
+        "Finance"
+      ],
+      "isNew": true
+    },
     {
       "id": "f83887809c7a",
       "title": "Enterprise Account Executive (f/m/d)",
@@ -70,7 +150,7 @@
       "tags": [
         "Enterprise"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ecc399a7b275",
@@ -115,7 +195,7 @@
         "Commodities-Sales-Specialist",
         "Import-Export-Sales-Specialist"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9164ec53db75",
@@ -135,7 +215,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "10f22b51cb37",
@@ -239,47 +319,6 @@
       "isNew": false
     },
     {
-      "id": "6002c48bfa22",
-      "title": "Join our trusted contractor network",
-      "company": "The Config Team",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
-      "postedAt": "2026-12-26T18:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "44ea375e2e6e",
-      "title": "Technical & Solution Architect (Distributed Ledger / Regulated Financial Services)",
-      "company": "Delta Capita",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/delta-capita/remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
-      "postedAt": "2026-12-26T18:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "MACH",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
       "id": "763ea9e49c00",
       "title": "Cloud Engineering Manager",
       "company": "Canonical",
@@ -316,26 +355,6 @@
       "salary": null,
       "tags": [
         "DevOps & Infrastructure"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f5762ff40a34",
-      "title": "Forward Deployed Engineer - Curveglass",
-      "company": "AE Studio",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "UAE",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/171791-forward-deployed-engineer-curveglass",
-      "postedAt": "2026-12-26T09:25:57.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering"
       ],
       "isNew": false
     },
@@ -378,67 +397,6 @@
       "tags": [
         "Tech",
         "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5f09c7f170ae",
-      "title": "Account Executive, Commercial - Public Accounts",
-      "company": "veeamsoftware",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
-      "postedAt": "2026-12-26T03:55:19.000Z",
-      "salary": null,
-      "tags": [
-        "Field Sales",
-        "Central 1000030"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a35686cc2d1e",
-      "title": "AI Process Forward Deployed Engineer",
-      "company": "Camunda",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
-      "postedAt": "2026-12-26T03:40:20.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ef2bfdaea43b",
-      "title": "GTM Engineer - Sales Operations CRM Management",
-      "company": "Pergolux",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Berlin | Global Team",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
-      "postedAt": "2026-12-26T03:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
       ],
       "isNew": false
     },
@@ -510,46 +468,6 @@
       "isNew": false
     },
     {
-      "id": "ac1eb75cb3bf",
-      "title": "Strategic Pursuits Account Executive, DACH",
-      "company": "gitlab",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
-      "postedAt": "2026-12-25T21:55:30.000Z",
-      "salary": null,
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "69706bd9351a",
-      "title": "New Business Account Executive - DACH",
-      "company": "gitlab",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
-      "postedAt": "2026-12-25T21:55:29.000Z",
-      "salary": null,
-      "tags": [
-        "New Business - EMEA"
-      ],
-      "isNew": false
-    },
-    {
       "id": "b5de994ea4e1",
       "title": "DevOps Engineer W/M (remote) 🇪🇺",
       "company": "Pennylane SAS",
@@ -566,68 +484,6 @@
       "salary": null,
       "tags": [
         "Tech"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "addf2776f4a8",
-      "title": "Commercial Account Executive",
-      "company": "Zip",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote - Germany",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/zip/commercial-account-executive-munich-138799",
-      "postedAt": "2026-12-25T21:40:11.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "a9e2595f88d2",
-      "title": "CLINICAL ACCOUNT MANAGER (H/F) Dispositif médical innovant – Obstétrique - Nord-Est France",
-      "company": "Maternal Newborn Health Innovations",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/maternal-newborn-health-innovations/remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-nord-est-france-annecy-274241",
-      "postedAt": "2026-12-25T06:31:29.000Z",
-      "salary": null,
-      "tags": [
-        "Commercial",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "70b63f7ff92d",
-      "title": "CLINICAL ACCOUNT MANAGER (H/F) Dispositif médical innovant – Obstétrique - Ouest France",
-      "company": "Maternal Newborn Health Innovations",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/maternal-newborn-health-innovations/remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-ouest-france-nantes-331714",
-      "postedAt": "2026-12-25T06:31:29.000Z",
-      "salary": null,
-      "tags": [
-        "Commercial",
-        "Remote"
       ],
       "isNew": false
     },
@@ -1898,84 +1754,6 @@
         "helpdesk",
         "onboarding"
       ],
-      "isNew": false
-    },
-    {
-      "id": "bbd4d479b6ea",
-      "title": "Senior Security Engineer, Network & Zero Trust",
-      "company": "Sezzle",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-06T18:33:44.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ee8427b17c00",
-      "title": "Offensive Security Engineer",
-      "company": "Stripe",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-06T18:33:16.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "35c94619abcc",
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-      "company": "Dropbox",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-06T18:31:44.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "81c4a80710ef",
-      "title": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
-      "company": "AI Sound Lab (4M music producers)",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE | Full-time (Contractor)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50785111",
-      "postedAt": "2026-12-06T16:31:42.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
