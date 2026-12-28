@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T05:50:39.270Z",
+  "generatedAt": "2026-12-28T16:08:37.625Z",
   "date": "2026-12-28",
   "stats": {
-    "collected": 1692,
+    "collected": 1690,
     "sourcesOk": 7,
     "sources": [
       {
         "name": "remotive",
         "label": "Remotive",
-        "count": 11,
+        "count": 10,
         "error": null
       },
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 296,
+        "count": 295,
         "error": null
       },
       {
@@ -49,108 +49,66 @@
       }
     ]
   },
-  "count": 91,
-  "newCount": 8,
+  "count": 79,
+  "newCount": 3,
   "jobs": [
     {
-      "id": "e3e2f1b44537",
-      "title": "Strategic Account Manager - KSA",
-      "company": "WebEngage",
+      "id": "0054e68d3552",
+      "title": "Platform Engineer - Database",
+      "company": "Supabase",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+      "postedAt": "2026-12-28T08:15:52.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "869997a6f832",
+      "title": "Database Support Engineer (EMEA)",
+      "company": "Supabase",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/172418-database-support-engineer-emea-2",
+      "postedAt": "2026-12-28T08:13:06.000Z",
+      "salary": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "9e9f7375e10c",
+      "title": "Senior Account Executive (Education) - ROMENA",
+      "company": "Instructure",
       "role": "sales",
       "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "gulf",
-      "location": "Saudi Arabia",
+      "location": "UAE",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/webengage/jobs/strategic-account-manager-ksa?utm_source=api",
-      "postedAt": "2026-12-28T03:27:20.000Z",
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/172375-senior-account-executive-education-romena-2",
+      "postedAt": "2026-12-28T04:57:26.000Z",
       "salary": null,
       "tags": [
-        "Strategic-Account-Manager",
-        "Enterprise-Account-Manager",
-        "Account-Manager",
-        "Key-Account-Manager",
-        "SaaS-Account-Manager",
-        "Strategic-Account-Leader",
-        "Strategic-Account-Specialist",
-        "Strategic-Account-Solutions-Manager"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "0e7231834c2f",
-      "title": "Strategic Account Manager",
-      "company": "WebEngage",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/webengage/jobs/strategic-account-manager?utm_source=api",
-      "postedAt": "2026-12-28T03:27:20.000Z",
-      "salary": null,
-      "tags": [
-        "Strategic-Account-Manager",
-        "Enterprise-Account-Manager",
-        "Account-Manager",
-        "Customer-Success-Manager",
-        "B2B-Sales",
-        "Strategic-Account-Leader",
-        "Strategic-Account-Director",
-        "Strategic-Accounts-Director"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "e291e357da1a",
-      "title": "Customer Success Manager- Arabic Speaker",
-      "company": "WebEngage",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "Saudi Arabia",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/webengage/jobs/customer-success-manager-arabic-speaker?utm_source=api",
-      "postedAt": "2026-12-28T03:27:17.000Z",
-      "salary": null,
-      "tags": [
-        "Customer-Success-Manager",
-        "Customer-Success",
-        "Account-Manager",
-        "SaaS-Customer-Success",
-        "Customer-Success-Account-Manager",
-        "Customer-Success-Manager-EMEA"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "c130f6dc43ed",
-      "title": "Technical Customer Support Engineer, EMEA (Weekend Coverage)",
-      "company": "Hercules",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-emea-weekend-coverage-7078136095?utm_source=api",
-      "postedAt": "2026-12-28T03:01:13.000Z",
-      "salary": "60000-120000 USD",
-      "tags": [
-        "Technical-Customer-Service-Engineer",
-        "Technical-Support-Engineer",
-        "Customer-Support-Engineer",
-        "Support-Engineer"
+        "Sales"
       ],
       "isNew": true
     },
@@ -172,7 +130,7 @@
       "tags": [
         "Business Development"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ebd403b55172",
@@ -192,7 +150,7 @@
       "tags": [
         "Customer Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "33487fba4026",
@@ -212,7 +170,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0493c0e508dd",
@@ -232,7 +190,7 @@
       "tags": [
         "Customer Success"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ad8a2e53cb7b",
@@ -355,26 +313,6 @@
       "isNew": false
     },
     {
-      "id": "796185e421b0",
-      "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
-      "company": "Pennylane",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Germany (remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
-      "postedAt": "2026-12-27T15:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
       "id": "0176f80423bc",
       "title": "Senior Application Security Engineer",
       "company": "Pennylane SAS",
@@ -391,6 +329,26 @@
       "salary": null,
       "tags": [
         "G&A"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "796185e421b0",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
+      "company": "Pennylane",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Germany (remote)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
+      "postedAt": "2026-12-27T15:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
       ],
       "isNew": false
     },
@@ -435,26 +393,6 @@
       "isNew": false
     },
     {
-      "id": "f83887809c7a",
-      "title": "Enterprise Account Executive (f/m/d)",
-      "company": "Cosuno",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Berlin/Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/enterprise-account-executive-berlin-192373",
-      "postedAt": "2026-12-27T12:40:29.000Z",
-      "salary": null,
-      "tags": [
-        "Enterprise"
-      ],
-      "isNew": false
-    },
-    {
       "id": "ecc399a7b275",
       "title": "Software Test Engineer",
       "company": "SwissPeak Partners GmbH",
@@ -476,26 +414,6 @@
       "isNew": false
     },
     {
-      "id": "9164ec53db75",
-      "title": "Head of Product Engineering",
-      "company": "Secfix",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote - Munich",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/secfix/head-of-product-engineering-munich-58472",
-      "postedAt": "2026-12-27T06:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
-      ],
-      "isNew": false
-    },
-    {
       "id": "10f22b51cb37",
       "title": "Developer Advocate (France)",
       "company": "Adapty.io",
@@ -512,47 +430,6 @@
       "salary": null,
       "tags": [
         "Adapty"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4428268fe05b",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "postedAt": "2026-12-27T00:51:46.000Z",
-      "salary": null,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d071a00205cf",
-      "title": "Software Engineer, Operations Research",
-      "company": "Circuithub",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-      "postedAt": "2026-12-26T21:40:12.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering"
       ],
       "isNew": false
     },
@@ -856,26 +733,6 @@
       "postedAt": "2026-12-14T13:25:11.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "d80bf37f5d2b",
-      "title": "Customer Success Professionals — Explore an Independent Role",
-      "company": "LiveHappy Initiative",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/livehappy-initiative-customer-success-professionals-explore-an-independent-role?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-14T08:40:22.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
       "isNew": false
     },
     {
@@ -1763,126 +1620,6 @@
       "postedAt": "2026-12-07T18:30:15.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "51b7b6e788fb",
-      "title": "Engineering Manager, Architecture Engineering: Async",
-      "company": "GitLab",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-07T06:05:17.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d7d183fbb688",
-      "title": "Support Account Manager",
-      "company": "Ping Identity",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-support-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-07T06:04:46.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f0c1a589be67",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Sezzle",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-07T06:04:13.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1730a9b9503e",
-      "title": "Senior Federal Sales Executive",
-      "company": "Keeper Security",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-sales-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-07T06:03:11.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1fe621185ee9",
-      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "company": "Dropbox",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-07T06:02:53.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "633f823ce7c2",
-      "title": "Principal Site Reliability Engineer",
-      "company": "Zscaler",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-07T06:01:17.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
       "isNew": false
     }
   ]
