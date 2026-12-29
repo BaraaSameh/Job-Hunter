@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T16:23:03.948Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T22:39:03.574Z",
+  "date": "2026-12-30",
   "stats": {
-    "collected": 1677,
+    "collected": 1672,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 283,
+        "count": 278,
         "error": null
       },
       {
@@ -49,60 +49,86 @@
       }
     ]
   },
-  "count": 68,
-  "newCount": 5,
+  "count": 63,
+  "newCount": 4,
   "jobs": [
     {
-      "id": "87b2670c1d1b",
-      "title": "Media Buyer & Planner",
-      "company": "VAme Ltd",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
+      "id": "98f4495e0a19",
+      "title": "Senior Software Engineer, Card Authorization",
+      "company": "Lithic",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/vame-ltd/jobs/media-buyer-planner?utm_source=api",
-      "postedAt": "2026-12-29T12:22:14.000Z",
+      "bucket": "worldwide",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063",
+      "postedAt": "2026-12-29T21:55:35.000Z",
       "salary": null,
       "tags": [
-        "Search-Media-Buyer",
-        "Media-Buyer",
-        "Media-Planner",
-        "Media-Planning-and-Buying",
-        "Media-Buying-Manager",
-        "Media-Buying-Specialist",
-        "Media-Planning-Manager",
-        "Media-Planning-Specialist"
+        "Engineering"
       ],
       "isNew": true
     },
     {
-      "id": "0212e3d872ee",
-      "title": "B2B Marketing Specialist – Demand Generation & Outbound Campaigns",
-      "company": "VAme Ltd",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
+      "id": "c54c58925687",
+      "title": "Systems Engineering Manager, UK Government and Public Sector.",
+      "company": "purestorage",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
+      "bucket": "worldwide",
+      "location": "Remote",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/vame-ltd/jobs/b2b-marketing-specialist-demand-generation-outbound-campaigns?utm_source=api",
-      "postedAt": "2026-12-29T12:21:57.000Z",
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-systems-engineering-manager-uk-government-and-public-sector-443736",
+      "postedAt": "2026-12-29T21:55:28.000Z",
       "salary": null,
       "tags": [
-        "B2B-Marketing-Specialist",
-        "Outbound-Marketing-Specialist",
-        "B2B-Demand-Generation-Manager",
-        "Demand-Generation-Specialist",
-        "B2B-Lead-Generation-Specialist",
-        "Demand-Generation-Marketer",
-        "B2B-Outreach-Specialist",
-        "Marketing-Specialist"
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "643ec8d24b6d",
+      "title": "Sales Overlay, Offsite Discovery (Global)",
+      "company": "Constructor",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-overlay-offsite-discovery-global-munich-13569",
+      "postedAt": "2026-12-29T18:40:15.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "78bac66a097b",
+      "title": "Sales Engineering Director - Emerging Markets",
+      "company": "Zscaler",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "UAE",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/173143-sales-engineering-director-emerging-markets",
+      "postedAt": "2026-12-29T14:25:32.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
       ],
       "isNew": true
     },
@@ -125,7 +151,7 @@
         "Sales",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d981eac243d7",
@@ -145,7 +171,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fd5b3589a79f",
@@ -165,7 +191,7 @@
       "tags": [
         "Technical Support"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cf2ce3abd7b2",
@@ -385,26 +411,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0176f80423bc",
-      "title": "Senior Application Security Engineer",
-      "company": "Pennylane SAS",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "All France (remote)",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
-      "postedAt": "2026-12-27T15:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "G&A"
       ],
       "isNew": false
     },
@@ -1302,129 +1308,6 @@
       "sourceName": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "postedAt": "2026-12-09T06:02:29.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "7a562f1528f5",
-      "title": "Inside Sales Contractor",
-      "company": "Credit Wellness, LLC",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Worldwide",
-      "remote": true,
-      "source": "remotive",
-      "sourceName": "Remotive",
-      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-      "postedAt": "2026-12-08T21:48:02.000Z",
-      "salary": "OTE $25k - $35k",
-      "tags": [
-        "CRM",
-        "google sheets",
-        "financial services",
-        "Inside Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d60ad9cd292d",
-      "title": "Staff Site Reliability Engineer",
-      "company": "Okta",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-08T18:34:33.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c6ebb74387cc",
-      "title": "Senior Developer Support Engineer, Object Storage",
-      "company": "Dropbox",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-08T18:34:10.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1090fff77286",
-      "title": "Manager, Software Engineering (Code Standards)",
-      "company": "Affirm",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-08T18:33:59.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9ff15cefa1a4",
-      "title": "Customer Success Engineer, MEA",
-      "company": "GitLab",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-08T18:33:26.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1b7cb3f7f5a6",
-      "title": "Enterprise Sales Engineer - Benelux",
-      "company": "Datadog",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-benelux?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-08T18:33:03.000Z",
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
