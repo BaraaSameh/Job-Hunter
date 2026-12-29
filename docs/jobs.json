@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:00:59.089Z",
+  "generatedAt": "2026-12-29T16:23:03.948Z",
   "date": "2026-12-29",
   "stats": {
     "collected": 1677,
@@ -49,9 +49,124 @@
       }
     ]
   },
-  "count": 77,
-  "newCount": 1,
+  "count": 68,
+  "newCount": 5,
   "jobs": [
+    {
+      "id": "87b2670c1d1b",
+      "title": "Media Buyer & Planner",
+      "company": "VAme Ltd",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/vame-ltd/jobs/media-buyer-planner?utm_source=api",
+      "postedAt": "2026-12-29T12:22:14.000Z",
+      "salary": null,
+      "tags": [
+        "Search-Media-Buyer",
+        "Media-Buyer",
+        "Media-Planner",
+        "Media-Planning-and-Buying",
+        "Media-Buying-Manager",
+        "Media-Buying-Specialist",
+        "Media-Planning-Manager",
+        "Media-Planning-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0212e3d872ee",
+      "title": "B2B Marketing Specialist – Demand Generation & Outbound Campaigns",
+      "company": "VAme Ltd",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/vame-ltd/jobs/b2b-marketing-specialist-demand-generation-outbound-campaigns?utm_source=api",
+      "postedAt": "2026-12-29T12:21:57.000Z",
+      "salary": null,
+      "tags": [
+        "B2B-Marketing-Specialist",
+        "Outbound-Marketing-Specialist",
+        "B2B-Demand-Generation-Manager",
+        "Demand-Generation-Specialist",
+        "B2B-Lead-Generation-Specialist",
+        "Demand-Generation-Marketer",
+        "B2B-Outreach-Specialist",
+        "Marketing-Specialist"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "b1ca7e9c6c9e",
+      "title": "Senior Sales Engineer (m/w/d)",
+      "company": "Natuvion GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sales-engineer-berlin-348174",
+      "postedAt": "2026-12-29T09:31:27.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "d981eac243d7",
+      "title": "Strategic Account Executive - UAE",
+      "company": "Elevenlabs",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "UAE",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/173036-strategic-account-executive-uae-2",
+      "postedAt": "2026-12-29T07:41:12.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fd5b3589a79f",
+      "title": "Technical Account Manager",
+      "company": "HackerOne",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/172993-technical-account-manager",
+      "postedAt": "2026-12-29T05:17:30.000Z",
+      "salary": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "isNew": true
+    },
     {
       "id": "cf2ce3abd7b2",
       "title": "Senior Product Engineer (m/f/x)",
@@ -70,26 +185,6 @@
       "tags": [
         "Product",
         "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d989edd93528",
-      "title": "Senior Software Engineer, Database Query Performance (SmithDB)",
-      "company": "LangChain",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
-      "postedAt": "2026-12-28T21:40:14.000Z",
-      "salary": null,
-      "tags": [
-        "Engineering"
       ],
       "isNew": false
     },
@@ -274,66 +369,6 @@
       "isNew": false
     },
     {
-      "id": "0054e68d3552",
-      "title": "Platform Engineer - Database",
-      "company": "Supabase",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
-      "postedAt": "2026-12-28T08:15:52.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "869997a6f832",
-      "title": "Database Support Engineer (EMEA)",
-      "company": "Supabase",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "EMEA",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/172418-database-support-engineer-emea-2",
-      "postedAt": "2026-12-28T08:13:06.000Z",
-      "salary": null,
-      "tags": [
-        "Technical Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9e9f7375e10c",
-      "title": "Senior Account Executive (Education) - ROMENA",
-      "company": "Instructure",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "UAE",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/172375-senior-account-executive-education-romena-2",
-      "postedAt": "2026-12-28T04:57:26.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
       "id": "ebd403b55172",
       "title": "Remote Event Operations Specialist",
       "company": "LC GROUP",
@@ -350,166 +385,6 @@
       "salary": null,
       "tags": [
         "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "33487fba4026",
-      "title": "Sales Development Representative - LATAM",
-      "company": "Constructor",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-development-representative-latam-munich-209220",
-      "postedAt": "2026-12-28T00:40:11.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0493c0e508dd",
-      "title": "Senior Customer Success Manager - DACH",
-      "company": "Constructor",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote - Germany",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-customer-success-manager-dach-munich-176315",
-      "postedAt": "2026-12-28T00:40:11.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Success"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ad8a2e53cb7b",
-      "title": "Enterprise Account Executive II - UAE",
-      "company": "Camunda",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
-      "postedAt": "2026-12-27T21:40:27.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "5df73a48715f",
-      "title": "Enterprise Account Executive III - Nordic",
-      "company": "Camunda",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
-      "postedAt": "2026-12-27T21:40:27.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "cb63de62e0e3",
-      "title": "Senior Forward Deployed Engineer",
-      "company": "Camunda",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
-      "postedAt": "2026-12-27T21:40:27.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0cd2c6c1173c",
-      "title": "Senior Analytics Engineer - Marketing & Growth",
-      "company": "Pergolux",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Berlin | Global Team",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915",
-      "postedAt": "2026-12-27T21:40:17.000Z",
-      "salary": null,
-      "tags": [
-        "Data & BI"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "b18f09e51390",
-      "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
-      "company": "Npv",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
-      "postedAt": "2026-12-27T21:40:16.000Z",
-      "salary": null,
-      "tags": [
-        "PulsePoint"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "e93f93014a49",
-      "title": "Senior Value Engineer - Public Sector",
-      "company": "celonis",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
-      "postedAt": "2026-12-27T18:55:42.000Z",
-      "salary": null,
-      "tags": [
-        "Value Engineering"
       ],
       "isNew": false
     },
@@ -551,26 +426,6 @@
       "tags": [
         "Software Engineering",
         "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "10f22b51cb37",
-      "title": "Developer Advocate (France)",
-      "company": "Adapty.io",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
-      "postedAt": "2026-12-27T03:40:13.000Z",
-      "salary": null,
-      "tags": [
-        "Adapty"
       ],
       "isNew": false
     },
@@ -666,7 +521,7 @@
         "exec",
         "full time"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "93bf0a63ac14",
@@ -1574,24 +1429,6 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": false
-    },
-    {
-      "id": "5d5cc870fbbc",
-      "title": "Serendy | Two roles: Senior Mobile Engineer (React Native Expo) + Senior Backend Engineer",
-      "company": "Serendy",
-      "role": "mobile",
-      "roleLabel": "Mobile",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50807781",
-      "postedAt": "2026-12-08T13:12:30.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
