@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T11:43:19.547Z",
+  "generatedAt": "2026-12-30T19:20:06.215Z",
   "date": "2026-12-30",
   "stats": {
-    "collected": 1666,
+    "collected": 1662,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 272,
+        "count": 268,
         "error": null
       },
       {
@@ -49,77 +49,221 @@
       }
     ]
   },
-  "count": 53,
-  "newCount": 4,
+  "count": 55,
+  "newCount": 8,
   "jobs": [
     {
-      "id": "1359b6c2c27c",
-      "title": "Truvay Travel - Travel Operations Manager",
-      "company": "JobRack",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
+      "id": "b6d08c30ff8a",
+      "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
+      "company": "Modsquad",
+      "role": "customer-support",
+      "roleLabel": "دعم عملاء",
       "junior": false,
       "bucket": "worldwide",
-      "location": "South Africa",
+      "location": "Anywhere in the World",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/jobrack/jobs/truvay-travel-travel-operations-manager?utm_source=api",
-      "postedAt": "2026-12-30T10:52:32.000Z",
-      "salary": "2500-3500 USD",
-      "tags": [
-        "Travel-Operations-Manager",
-        "Tour-Operations-Manager",
-        "Travel-Manager",
-        "Travel-Agency-Management"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "a754c7620883",
-      "title": "Account Director, Client Solutions",
-      "company": "McGaw",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/mcgaw/jobs/account-director-client-solutions?utm_source=api",
-      "postedAt": "2026-12-30T10:42:36.000Z",
-      "salary": "80000-150000 USD",
-      "tags": [
-        "Account-Director",
-        "Client-Solutions-Director",
-        "Client-Partner",
-        "Strategic-Account-Director",
-        "Client-Success-Director"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "21f2015427a4",
-      "title": "Senior Vulnerability Researcher",
-      "company": "Cellebrite",
-      "role": "other",
-      "roleLabel": "غير مصنف",
-      "junior": false,
-      "bucket": "egypt",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/cellebrite/jobs/senior-vulnerability-researcher?utm_source=api",
-      "postedAt": "2026-12-30T08:52:17.000Z",
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "postedAt": "2026-12-30T19:11:10.000Z",
       "salary": null,
       "tags": [
-        "Vulnerability-Research",
-        "Security-Research",
-        "Mobile-Forensics",
-        "Reverse-Engineering",
-        "Cybersecurity"
+        "Customer Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "576bcbc5401a",
+      "title": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)",
+      "company": "Powerprozesse",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Egypt, Estonia, Hungary, Latvia, Lithuania, Morocco, North Macedonia, Romania, Serbia, Slovakia, Slovenia, Tunisia, Turkey",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/powerprozesse/jobs/senior-ai-agent-engineer-multi-agent-systems-100-remote-4441620736?utm_source=api",
+      "postedAt": "2026-12-30T18:53:51.000Z",
+      "salary": "2500-5000 USD",
+      "tags": [
+        "AI-Engineer",
+        "Software-Engineer",
+        "Machine-Learning-Engineer",
+        "Automation-Engineer",
+        "DevOps-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "3499ab12d067",
+      "title": "AI Engineer",
+      "company": "Call a Human",
+      "role": "data",
+      "roleLabel": "Data / AI",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api",
+      "postedAt": "2026-12-30T18:46:03.000Z",
+      "salary": "1000-12000 USD",
+      "tags": [
+        "AI-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "AI-ML-Engineer",
+        "AI-Engineering-Specialist",
+        "AI-Engineering",
+        "Artificial-Intelligence-Engineering",
+        "Python-AI-Engineer",
+        "AI-Agent-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ba58c9e2b87d",
+      "title": "Senior Account-Based Marketing (ABM) Manager",
+      "company": "Fieldguide",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-senior-account-based-marketing-abm-manager-278160",
+      "postedAt": "2026-12-30T12:40:10.000Z",
+      "salary": null,
+      "tags": [
+        "Sales & Marketing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "68127a006062",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-463978",
+      "postedAt": "2026-12-30T12:31:34.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "c3f76f5a0b4b",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-256543",
+      "postedAt": "2026-12-30T12:31:34.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "b0d3a4de1b89",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
+      "postedAt": "2026-12-30T12:31:34.000Z",
+      "salary": null,
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "52cbaf9177e7",
+      "title": "Account Executive EMEA",
+      "company": "AppTweak",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/apptweak/remote-account-executive-emea-london-216489",
+      "postedAt": "2026-12-30T12:31:28.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "802857e766f9",
+      "title": "Senior DevOps Engineer (Azure)",
+      "company": "Proxify AB",
+      "role": "devops",
+      "roleLabel": "DevOps / Cloud",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "source": "weworkremotely",
+      "sourceName": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "postedAt": "2026-12-30T11:55:44.000Z",
+      "salary": null,
+      "tags": [
+        "DevOps and Sysadmin"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "8c302c0dd49d",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "postedAt": "2026-12-30T11:17:10.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering"
       ],
       "isNew": true
     },
@@ -142,7 +286,7 @@
         "AE",
         "Hybrid"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "98f4495e0a19",
@@ -205,6 +349,33 @@
       "isNew": false
     },
     {
+      "id": "fb6f235b5605",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "remote-unknown",
+      "location": "",
+      "remote": true,
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "postedAt": "2026-12-29T16:01:06.000Z",
+      "salary": "$150k - $200k",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec"
+      ],
+      "isNew": true
+    },
+    {
       "id": "78bac66a097b",
       "title": "Sales Engineering Director - Emerging Markets",
       "company": "Zscaler",
@@ -218,26 +389,6 @@
       "sourceName": "Jobicy",
       "url": "https://jobicy.com/jobs/173143-sales-engineering-director-emerging-markets",
       "postedAt": "2026-12-29T14:25:32.000Z",
-      "salary": null,
-      "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d981eac243d7",
-      "title": "Strategic Account Executive - UAE",
-      "company": "Elevenlabs",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "gulf",
-      "location": "UAE",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/173036-strategic-account-executive-uae-2",
-      "postedAt": "2026-12-29T07:41:12.000Z",
       "salary": null,
       "tags": [
         "Sales"
@@ -1022,106 +1173,6 @@
       "postedAt": "2026-12-10T16:38:47.000Z",
       "salary": null,
       "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "0618e535cd32",
-      "title": "Technical Support Specialist II (12 month FTC)",
-      "company": "Smartsheet",
-      "role": "support",
-      "roleLabel": "دعم فني / IT",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-09T18:34:35.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "2a95388bc088",
-      "title": "Senior Sales Engineer, Identity Security",
-      "company": "Keeper Security",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-09T18:32:09.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "f8bfbf7543ea",
-      "title": "AI Staff Application Security Engineer | Ireland | Remote",
-      "company": "Grafana Labs",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-09T18:31:42.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "fada8e47b82d",
-      "title": "AI Staff Application Security Engineer | Germany | Remote",
-      "company": "Grafana Labs",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-09T18:31:36.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "d0519812a681",
-      "title": "Staff Security Software Engineer, Detection & Response",
-      "company": "Pinterest",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-09T18:30:46.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
       "isNew": false
     }
   ]
