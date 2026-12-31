@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T16:13:56.988Z",
-  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T22:34:59.940Z",
+  "date": "2027-01-01",
   "stats": {
-    "collected": 1659,
+    "collected": 1653,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 266,
+        "count": 260,
         "error": null
       },
       {
@@ -49,29 +49,151 @@
       }
     ]
   },
-  "count": 64,
-  "newCount": 3,
+  "count": 54,
+  "newCount": 6,
   "jobs": [
     {
-      "id": "94a1f8de09bd",
-      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
-      "company": "micro1",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "e238766b6897",
+      "title": "Data Engineer",
+      "company": "Spectrum Life",
+      "role": "data",
+      "roleLabel": "Data / AI",
       "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
+      "bucket": "worldwide",
+      "location": "Remote - UK",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spectrum-life/remote-data-engineer-115536",
+      "postedAt": "2026-12-31T21:32:35.000Z",
+      "salary": null,
+      "tags": [],
+      "isNew": true
+    },
+    {
+      "id": "a6486cb2b0c3",
+      "title": "Spanish Business Development Executive (US market)",
+      "company": "Future Group",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Egypt",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
-      "postedAt": "2026-12-31T13:00:03.000Z",
-      "salary": "90-155 USD",
+      "url": "https://himalayas.app/companies/future-group/jobs/spanish-business-development-executive-us-market?utm_source=api",
+      "postedAt": "2026-12-31T19:37:25.000Z",
+      "salary": null,
       "tags": [
-        "Mechanical-Design-Engineer",
-        "Mechanical-Engineer",
-        "Mechanical-Product-Engineer",
-        "Design-Engineer"
+        "Business-Development-Executive",
+        "Business-Development-Manager",
+        "Sales-Executive",
+        "Account-Executive"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "eada2d450996",
+      "title": "Field Marketing Manager, EMEA",
+      "company": "SiTime",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
+      "junior": false,
+      "bucket": "egypt",
+      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/sitime/jobs/field-marketing-manager-emea?utm_source=api",
+      "postedAt": "2026-12-31T19:35:36.000Z",
+      "salary": null,
+      "tags": [
+        "Field-Marketing-Manager",
+        "Regional-Marketing-Manager",
+        "Channel-Marketing-Manager",
+        "Growth-Marketing-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "03459f29b2e7",
+      "title": "Sr. Sales Engineer - Europe (Remote)",
+      "company": "Fossa",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote - United Kingdom",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fossa/sr-sales-engineer-europe-remote-146095",
+      "postedAt": "2026-12-31T18:40:14.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "31d7cdbec537",
+      "title": "Senior Partnerships Sales Manager (Eastern Europe)",
+      "company": "Parloa",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Germany Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/parloa/remote-senior-partnerships-sales-manager-eastern-europe-154164",
+      "postedAt": "2026-12-31T18:40:11.000Z",
+      "salary": null,
+      "tags": [
+        "Partnerships"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5b6827800c99",
+      "title": "Senior Backend Engineer - IoT (all genders)",
+      "company": "Tonies",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Germany - Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-backend-engineer-iot-all-genders-473837",
+      "postedAt": "2026-12-31T18:40:11.000Z",
+      "salary": null,
+      "tags": [
+        "CXO"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "1d3504d5a68a",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
+      "postedAt": "2026-12-31T18:31:33.000Z",
+      "salary": null,
+      "tags": [
+        "Software Engineering",
+        "Remote"
       ],
       "isNew": false
     },
@@ -93,7 +215,7 @@
       "tags": [
         "Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2532f31801c7",
@@ -114,7 +236,7 @@
         "Technology",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ef6bf0bf4339",
@@ -176,7 +298,7 @@
       "tags": [
         "Software Engineering"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "514a48f7cd2a",
@@ -215,27 +337,6 @@
       "salary": null,
       "tags": [
         "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "77463b69242f",
-      "title": "Technical Quality Assurance Manager",
-      "company": "Bromcom Computers Plc",
-      "role": "qa",
-      "roleLabel": "QA",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-technical-quality-assurance-manager-bromley-362552",
-      "postedAt": "2026-12-31T06:31:45.000Z",
-      "salary": null,
-      "tags": [
-        "Software & QA",
-        "Remote"
       ],
       "isNew": false
     },
@@ -300,42 +401,22 @@
       "isNew": false
     },
     {
-      "id": "50abe0931ec4",
-      "title": "Sponsorship Sales Executive",
-      "company": "Pmmalliance",
-      "role": "sales",
-      "roleLabel": "مبيعات",
+      "id": "58b4980756de",
+      "title": "Field Marketing Manager",
+      "company": "Artemis",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
       "bucket": "worldwide",
-      "location": "Hybrid or Fully Remote",
-      "remote": false,
+      "location": "Remote",
+      "remote": true,
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/sponsorship-sales-executive-dalston-316869",
-      "postedAt": "2026-12-31T03:40:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319",
+      "postedAt": "2026-12-31T00:40:14.000Z",
       "salary": null,
       "tags": [
-        "Sales"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "28650786b1e0",
-      "title": "Key Account Manager Mid Market",
-      "company": "360Learning",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Paris, Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-key-account-manager-mid-market-18787",
-      "postedAt": "2026-12-30T21:07:39.000Z",
-      "salary": null,
-      "tags": [
-        "Account Management"
+        "Marketing"
       ],
       "isNew": false
     },
@@ -380,89 +461,6 @@
       "isNew": false
     },
     {
-      "id": "ba58c9e2b87d",
-      "title": "Senior Account-Based Marketing (ABM) Manager",
-      "company": "Fieldguide",
-      "role": "marketing",
-      "roleLabel": "تسويق وسوشيال",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-senior-account-based-marketing-abm-manager-278160",
-      "postedAt": "2026-12-30T12:40:10.000Z",
-      "salary": null,
-      "tags": [
-        "Sales & Marketing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "68127a006062",
-      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-463978",
-      "postedAt": "2026-12-30T12:31:34.000Z",
-      "salary": null,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c3f76f5a0b4b",
-      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "sales",
-      "roleLabel": "مبيعات",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-256543",
-      "postedAt": "2026-12-30T12:31:34.000Z",
-      "salary": null,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "b0d3a4de1b89",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "role": "backend",
-      "roleLabel": "Backend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Remote job",
-      "remote": true,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
-      "postedAt": "2026-12-30T12:31:34.000Z",
-      "salary": null,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "isNew": false
-    },
-    {
       "id": "802857e766f9",
       "title": "Senior DevOps Engineer (Azure)",
       "company": "Proxify AB",
@@ -479,26 +477,6 @@
       "salary": null,
       "tags": [
         "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "8c302c0dd49d",
-      "title": "Software Engineer II, Risk Engineering",
-      "company": "Flex",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere",
-      "remote": true,
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-      "postedAt": "2026-12-30T11:17:10.000Z",
-      "salary": null,
-      "tags": [
-        "Software Engineering"
       ],
       "isNew": false
     },
@@ -1175,182 +1153,6 @@
       "sourceName": "HN Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50848537",
       "postedAt": "2026-12-11T04:20:41.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "991cd93fdbff",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Fastly",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:34:35.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "c3528cb86f95",
-      "title": "Executive Assistant",
-      "company": "Ping Identity",
-      "role": "admin",
-      "roleLabel": "أدمن ومكتب",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:33:53.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "3f2032389054",
-      "title": "AI Staff Application Security Engineer | Sweden | Remote",
-      "company": "Grafana Labs",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:33:40.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "4b92cc25e263",
-      "title": "Senior Manager, Customer Success",
-      "company": "Twilio",
-      "role": "customer-support",
-      "roleLabel": "دعم عملاء",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "postedAt": "2026-12-10T18:33:40.000Z",
-      "salary": null,
-      "tags": [
-        "Customer Support"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ac1e4d41701f",
-      "title": "AI Staff Application Security Engineer | Spain | Remote",
-      "company": "Grafana Labs",
-      "role": "data",
-      "roleLabel": "Data / AI",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:33:36.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "67e87db720e7",
-      "title": "Technical Implementation Specialist, Air-Gapped Solutions",
-      "company": "Keeper Security",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist-air-gapped-solutions?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "9d106eb0f768",
-      "title": "Technical Analyst Relations Manager",
-      "company": "Keeper Security",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "source": "weworkremotely",
-      "sourceName": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-analyst-relations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "postedAt": "2026-12-10T18:31:40.000Z",
-      "salary": null,
-      "tags": [
-        "DevOps and Sysadmin"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "ea24791e6c3e",
-      "title": "Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time)",
-      "company": "Taskdesk",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (US or anywhere) | Full-time and part-time",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50841946",
-      "postedAt": "2026-12-10T18:20:19.000Z",
-      "salary": null,
-      "tags": [],
-      "isNew": false
-    },
-    {
-      "id": "271bf208b5c7",
-      "title": "Technical Co-Founder",
-      "company": "Stealth AI agents startup (Brazil)",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50840520",
-      "postedAt": "2026-12-10T16:38:47.000Z",
       "salary": null,
       "tags": [],
       "isNew": false
