@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T20:46:02.928Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T01:53:49.459Z",
+  "date": "2027-01-02",
   "stats": {
     "collected": 1630,
     "sourcesOk": 7,
@@ -49,30 +49,123 @@
       }
     ]
   },
-  "count": 40,
+  "count": 41,
   "newCount": 4,
   "jobs": [
     {
-      "id": "40074f6d6e41",
-      "title": "Remote Dynamics CRM Contractor (Project-Based)",
-      "company": "Surgo PTY Ltd",
-      "role": "other",
-      "roleLabel": "غير مصنف",
+      "id": "f3f7e77196d6",
+      "title": "Enterprise Account Executive",
+      "company": "Kong",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "United Arab Emirates",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/kong/jobs/enterprise-account-executive-7375634530?utm_source=api",
+      "postedAt": "2027-01-02T00:15:27.000Z",
+      "salary": null,
+      "tags": [
+        "Enterprise-Account-Executive",
+        "Enterprise-Sales-Account-Executive",
+        "Strategic-Enterprise-Account-Executive",
+        "Large-Enterprise-Account-Executive",
+        "Account-Executive",
+        "Enterprise-Sales-Executive"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "0e643e046f64",
+      "title": "Operations Manager",
+      "company": "ReWorks Solutions",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
       "junior": false,
       "bucket": "worldwide",
       "location": "South Africa",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/surgo-pty-ltd/jobs/remote-dynamics-crm-contractor-project-based?utm_source=api",
-      "postedAt": "2027-01-01T17:47:32.000Z",
+      "url": "https://himalayas.app/companies/reworks-solutions/jobs/operations-manager-4182418703?utm_source=api",
+      "postedAt": "2027-01-01T22:20:37.000Z",
       "salary": null,
       "tags": [
-        "CRM-Consultant",
-        "Microsoft-Dynamics-CRM-Consultant",
-        "Dynamics-365-Consultant",
-        "CRM-Administrator",
-        "CRM-Technical-Consultant"
+        "Operations-Manager",
+        "ABA-Operations-Manager",
+        "Behavioral-Health-Operations",
+        "Clinical-Operations-Manager"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "68d40b93639e",
+      "title": "Outbound Sales Specialist",
+      "company": "Exclusively Remote",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "South Africa",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/exclusively-remote/jobs/outbound-sales-specialist?utm_source=api",
+      "postedAt": "2027-01-01T21:41:50.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Outbound-Sales-Specialist",
+        "Telesales-Representative",
+        "Lead-Generation-Specialist",
+        "Business-Development-Representative"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "ae34c8b2da85",
+      "title": "Splunk Implementation Engineer",
+      "company": "Taozeef",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "gulf",
+      "location": "Oman",
+      "remote": true,
+      "source": "himalayas",
+      "sourceName": "Himalayas",
+      "url": "https://himalayas.app/companies/taozeef/jobs/splunk-implementation-engineer?utm_source=api",
+      "postedAt": "2027-01-01T21:35:15.000Z",
+      "salary": null,
+      "tags": [
+        "Splunk-Engineer",
+        "Security-Engineer",
+        "SIEM-Engineer",
+        "Cybersecurity-Implementation-Specialist",
+        "Network-Security-Engineer"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "746b15da2b26",
+      "title": "Account Executive DACH",
+      "company": "Aikido Security",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/aikido-security/remote-account-executive-dach-munich-98880",
+      "postedAt": "2027-01-01T21:31:34.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
       ],
       "isNew": true
     },
@@ -94,55 +187,7 @@
       "tags": [
         "Remote"
       ],
-      "isNew": true
-    },
-    {
-      "id": "b874ab326d53",
-      "title": "Head of Technical Content",
-      "company": "Tameson",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Algeria, Brazil, Bulgaria, Chile, Colombia, Croatia, Czechia, Hungary, Mexico, Peru, Poland, Portugal, Romania, Serbia, Slovakia, South Africa, Spain",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/tameson/jobs/head-of-technical-content?utm_source=api",
-      "postedAt": "2027-01-01T15:47:13.000Z",
-      "salary": null,
-      "tags": [
-        "Technical-Content-Lead",
-        "Content-Director",
-        "Technical-Content-Manager",
-        "Technical-Writer",
-        "SEO-Specialist"
-      ],
       "isNew": false
-    },
-    {
-      "id": "db14bf957e57",
-      "title": "Senior Frontend Developer (Webflow & Framer) (m/w/d)",
-      "company": "Santana Consulting GmbH",
-      "role": "frontend",
-      "roleLabel": "Frontend",
-      "junior": false,
-      "bucket": "remote-unknown",
-      "location": "",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api",
-      "postedAt": "2027-01-01T15:47:11.000Z",
-      "salary": "40000-68000 EUR",
-      "tags": [
-        "Front-End-Developer",
-        "Webflow-Developer",
-        "Frontend-Engineer",
-        "Web-Developer",
-        "Frontend-Development"
-      ],
-      "isNew": true
     },
     {
       "id": "4247488deb47",
@@ -162,7 +207,7 @@
       "tags": [
         "Sales"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7492322509d3",
@@ -201,26 +246,6 @@
       "salary": null,
       "tags": [
         "Engineering"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "1ed2408595fe",
-      "title": "Senior Software Engineer (Front-End) - Pay Web",
-      "company": "Olo",
-      "role": "frontend",
-      "roleLabel": "Frontend",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "Belfast, Northern Ireland, Remote",
-      "remote": false,
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-senior-software-engineer-front-end-pay-web-437526",
-      "postedAt": "2027-01-01T06:07:31.000Z",
-      "salary": null,
-      "tags": [
-        "Development"
       ],
       "isNew": false
     },
