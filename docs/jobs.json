@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T01:53:49.459Z",
+  "generatedAt": "2027-01-02T08:57:59.512Z",
   "date": "2027-01-02",
   "stats": {
-    "collected": 1630,
+    "collected": 1625,
     "sourcesOk": 7,
     "sources": [
       {
@@ -38,7 +38,7 @@
       {
         "name": "weworkremotely",
         "label": "We Work Remotely",
-        "count": 237,
+        "count": 232,
         "error": null
       },
       {
@@ -49,102 +49,293 @@
       }
     ]
   },
-  "count": 41,
-  "newCount": 4,
+  "count": 50,
+  "newCount": 13,
   "jobs": [
     {
-      "id": "f3f7e77196d6",
-      "title": "Enterprise Account Executive",
-      "company": "Kong",
+      "id": "3a32d60a87b5",
+      "title": "Senior Sales Engineer, Enterprise",
+      "company": "Fivetran",
       "role": "sales",
       "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/fivetran/remote-senior-sales-engineer-enterprise-289438",
+      "postedAt": "2027-01-02T06:55:14.000Z",
+      "salary": null,
+      "tags": [
+        "Sales Department"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "489bab8b4d1f",
+      "title": "Senior Product Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-108121",
+      "postedAt": "2027-01-02T06:51:49.000Z",
+      "salary": null,
+      "tags": [
+        "Product",
+        "Remote"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "a8e4f0095032",
+      "title": "Staff Android Engineer",
+      "company": "DNA.inc",
+      "role": "mobile",
+      "roleLabel": "Mobile",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/dnainc/remote-staff-android-engineer-amsterdam-223056",
+      "postedAt": "2027-01-02T06:51:48.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "5720fca2b151",
+      "title": "Account Executive Deutschland",
+      "company": "Innova Market Insights",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote job",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/innova-market-insights/remote-account-executive-deutschland-dusseldorf-52339",
+      "postedAt": "2027-01-02T06:51:41.000Z",
+      "salary": null,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "c0797a70f5cb",
+      "title": "Senior Backend Engineer - Search Features & APIs (SABR)",
+      "company": "Constructor",
+      "role": "backend",
+      "roleLabel": "Backend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-backend-engineer-search-features-apis-sabr-munich-70359",
+      "postedAt": "2027-01-02T06:40:24.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "7719d402b28f",
+      "title": "Information Security Engineer - Application Security",
+      "company": "Camunda",
+      "role": "other-tech",
+      "roleLabel": "تقني (عام)",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Remote",
+      "remote": true,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610",
+      "postedAt": "2027-01-02T06:40:14.000Z",
+      "salary": null,
+      "tags": [
+        "Products"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6ce8740c300d",
+      "title": "Senior Software Engineer (Frontend focus)",
+      "company": "Ecosia",
+      "role": "frontend",
+      "roleLabel": "Frontend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin / fully remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
+      "postedAt": "2027-01-02T06:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "6bc788c1288f",
+      "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+      "company": "Ecosia",
+      "role": "frontend",
+      "roleLabel": "Frontend",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Berlin / fully remote",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+      "postedAt": "2027-01-02T06:40:13.000Z",
+      "salary": null,
+      "tags": [
+        "Engineering"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "855f6dd86d15",
+      "title": "Account Executive (German-Speaking)",
+      "company": "Supabase",
+      "role": "sales",
+      "roleLabel": "مبيعات",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174519-account-executive-german-speaking-2",
+      "postedAt": "2027-01-02T05:45:31.000Z",
+      "salary": null,
+      "tags": [
+        "Sales"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "0609ab75d592",
+      "title": "Support Engineer (EMEA)",
+      "company": "Supabase",
+      "role": "support",
+      "roleLabel": "دعم فني / IT",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "EMEA",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174517-support-engineer-emea-2",
+      "postedAt": "2027-01-02T05:45:28.000Z",
+      "salary": null,
+      "tags": [
+        "Technical Support"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "f38d16e74a02",
+      "title": "IT Major Incident Manager – Digital Payments & FinTech",
+      "company": "XAD Technologies",
+      "role": "other",
+      "roleLabel": "غير مصنف",
       "junior": false,
       "bucket": "gulf",
       "location": "United Arab Emirates",
       "remote": true,
       "source": "himalayas",
       "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/kong/jobs/enterprise-account-executive-7375634530?utm_source=api",
-      "postedAt": "2027-01-02T00:15:27.000Z",
+      "url": "https://himalayas.app/companies/xad-technologies/jobs/it-major-incident-manager-digital-payments-fintech?utm_source=api",
+      "postedAt": "2027-01-02T05:33:50.000Z",
       "salary": null,
       "tags": [
-        "Enterprise-Account-Executive",
-        "Enterprise-Sales-Account-Executive",
-        "Strategic-Enterprise-Account-Executive",
-        "Large-Enterprise-Account-Executive",
-        "Account-Executive",
-        "Enterprise-Sales-Executive"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "0e643e046f64",
-      "title": "Operations Manager",
-      "company": "ReWorks Solutions",
-      "role": "operations",
-      "roleLabel": "عمليات ولوجستيك",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "South Africa",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/reworks-solutions/jobs/operations-manager-4182418703?utm_source=api",
-      "postedAt": "2027-01-01T22:20:37.000Z",
-      "salary": null,
-      "tags": [
-        "Operations-Manager",
-        "ABA-Operations-Manager",
-        "Behavioral-Health-Operations",
-        "Clinical-Operations-Manager"
+        "Major-Incident-Manager",
+        "IT-Service-Management-Manager",
+        "Incident-Manager",
+        "Technology-Operations-Manager",
+        "Site-Reliability-Engineering-Manager"
       ],
       "isNew": true
     },
     {
-      "id": "68d40b93639e",
-      "title": "Outbound Sales Specialist",
-      "company": "Exclusively Remote",
+      "id": "5d93c35442cb",
+      "title": "Account Manager - OpenRAN (Africa)",
+      "company": "Parallel Wireless",
       "role": "sales",
       "roleLabel": "مبيعات",
       "junior": false,
       "bucket": "worldwide",
-      "location": "South Africa",
+      "location": "EMEA",
       "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/exclusively-remote/jobs/outbound-sales-specialist?utm_source=api",
-      "postedAt": "2027-01-01T21:41:50.000Z",
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174503-account-manager-openran-africa",
+      "postedAt": "2027-01-02T04:41:55.000Z",
       "salary": null,
       "tags": [
-        "Sales",
-        "Outbound-Sales-Specialist",
-        "Telesales-Representative",
-        "Lead-Generation-Specialist",
-        "Business-Development-Representative"
+        "Sales"
       ],
       "isNew": true
     },
     {
-      "id": "ae34c8b2da85",
-      "title": "Splunk Implementation Engineer",
-      "company": "Taozeef",
-      "role": "other-tech",
-      "roleLabel": "تقني (عام)",
+      "id": "7cbfacfcc555",
+      "title": "Copywriter",
+      "company": "Pergolux",
+      "role": "marketing",
+      "roleLabel": "تسويق وسوشيال",
       "junior": false,
-      "bucket": "gulf",
-      "location": "Oman",
-      "remote": true,
-      "source": "himalayas",
-      "sourceName": "Himalayas",
-      "url": "https://himalayas.app/companies/taozeef/jobs/splunk-implementation-engineer?utm_source=api",
-      "postedAt": "2027-01-01T21:35:15.000Z",
+      "bucket": "worldwide",
+      "location": "Berlin | Global Team",
+      "remote": false,
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/copywriter-berlin-15548",
+      "postedAt": "2027-01-02T03:40:34.000Z",
       "salary": null,
       "tags": [
-        "Splunk-Engineer",
-        "Security-Engineer",
-        "SIEM-Engineer",
-        "Cybersecurity-Implementation-Specialist",
-        "Network-Security-Engineer"
+        "Marketing"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "93122861d18d",
+      "title": "Sr. Security Operations Manager",
+      "company": "Carrot",
+      "role": "operations",
+      "roleLabel": "عمليات ولوجستيك",
+      "junior": false,
+      "bucket": "worldwide",
+      "location": "Anywhere",
+      "remote": true,
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+      "postedAt": "2027-01-02T00:07:57.000Z",
+      "salary": null,
+      "tags": [
+        "Cybersecurity"
       ],
       "isNew": true
     },
@@ -167,7 +358,7 @@
         "Sales",
         "Remote"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b8a3a3b88c6c",
@@ -890,24 +1081,6 @@
       "tags": [
         "DevOps and Sysadmin"
       ],
-      "isNew": false
-    },
-    {
-      "id": "7b1d8db52684",
-      "title": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
-      "company": "APPLICATIONS CLOSED Stradem",
-      "role": "devops",
-      "roleLabel": "DevOps / Cloud",
-      "junior": false,
-      "bucket": "worldwide",
-      "location": "REMOTE (6+ hours overlap with CET)",
-      "remote": true,
-      "source": "hn",
-      "sourceName": "HN Who is hiring",
-      "url": "https://news.ycombinator.com/item?id=50862074",
-      "postedAt": "2026-12-12T02:45:56.000Z",
-      "salary": null,
-      "tags": [],
       "isNew": false
     }
   ]
